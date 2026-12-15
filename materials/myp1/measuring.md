@@ -5,6 +5,9 @@ grade: MYP 1
 gid: myp1
 unit: Getting started
 why: "A nurse reads a thermometer and a cook reads a measuring jug. Read the scale wrong, and every result after that is wrong too."
+photo: /assets/img/myp1/measuring-top.jpg
+photo_alt: "Close-up of water in a glass measuring cylinder near the 60 mark. The water surface curves up where it touches the glass."
+photo_caption: "Where do you read the scale when the water surface is curved? Photo: antonio massara, Unsplash"
 ---
 
 ## Key ideas

@@ -5,6 +5,9 @@ grade: MYP 4
 gid: myp4
 unit: Getting started
 why: "A new medicine is only approved after tests that are both valid and reliable. In every evaluation you judge your own method on the same two points."
+photo: /assets/img/myp4/reliability-and-validity-top.jpg
+photo_alt: "Four arrows close together in the yellow centre of an archery target, with holes from other shots around them."
+photo_caption: "Arrows that land close together are reliable; arrows that also land in the centre are accurate. Photo: Quilia, Unsplash"
 ---
 
 ## Key ideas

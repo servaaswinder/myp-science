@@ -5,6 +5,9 @@ grade: MYP 5
 gid: myp5
 unit: Getting started
 why: "Criterion C asks you to evaluate your method, not just describe it. Naming the weakness that affected your result most, and how to remove it, is what lifts a report from average to strong."
+photo: /assets/img/myp5/evaluating-a-method-top.jpg
+photo_alt: "An effervescent tablet fizzes at the bottom of a glass of water while small bubbles rise."
+photo_caption: "Judging by eye when the tablet has completely gone is a source of random error. Photo: Engin Akyurt, Pexels"
 ---
 
 ## Key ideas

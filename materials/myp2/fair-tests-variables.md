@@ -5,6 +5,9 @@ grade: MYP 2
 gid: myp2
 unit: Getting started
 why: "Adverts say one shampoo works better than another. Only a fair test can show if that is true. This year you will plan fair tests yourself."
+photo: /assets/img/myp2/fair-tests-variables-top.jpg
+photo_alt: "Four young tomato plants in four identical black pots on a windowsill."
+photo_caption: "To test what helps a plant grow, what would you change, and what must stay the same? Photo: Judith Knight, Pexels"
 ---
 
 ## Key ideas

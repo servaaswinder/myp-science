@@ -5,6 +5,9 @@ grade: MYP 2
 gid: myp2
 unit: Getting started
 why: "A graph shows a pattern in one look. A list of numbers hides it. Every practical this year ends with a table and a graph."
+photo: /assets/img/myp2/tables-and-line-graphs-top.jpg
+photo_alt: "Water runs from a tap into a plastic measuring jug with a scale on the side."
+photo_caption: "How much water comes out of a tap in 10 s, in 20 s, in 30 s? Photo: Annushka Ahuja, Pexels"
 ---
 
 ## Key ideas

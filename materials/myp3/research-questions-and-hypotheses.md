@@ -5,6 +5,9 @@ grade: MYP 3
 gid: myp3
 unit: Getting started
 why: "Every investigation starts with a question. A vague question gives results that answer nothing, so a sharp one saves you work. It is also the first thing criterion B looks at."
+photo: /assets/img/myp3/research-questions-and-hypotheses-top.jpg
+photo_alt: "A smartwatch on a wrist shows a heart rate of 82 beats per minute."
+photo_caption: "How does the number of star jumps affect the number on this watch? Photo: Jens Mahnke, Pexels"
 ---
 
 ## Key ideas
