@@ -16,7 +16,7 @@ On a graph this is an **error bar**, from mean − uncertainty to mean + uncerta
 
 This page follows one set of data from the raw readings to a gradient with its uncertainty. A group heated a beaker of water with an electric heater and read the temperature every minute. They did the whole run three times, with fresh water each time.
 
-| Time *t* (min) | Temperatures *T* (°C) | Mean *T* (°C) | Uncertainty (°C) |
+| Time t (min) | Temperatures T (°C) | Mean T (°C) | Uncertainty (°C) |
 |---|---|---|---|
 | 1 | 24.2, 24.7, 23.3 | 24.1 | ± 0.7 |
 | 2 | 29.4, 29.9, 30.6 | 30.0 | ± 0.6 |
@@ -112,7 +112,7 @@ In an MYP 5 lab report all of this belongs under “processed data with uncertai
     1. Calculate the gradient of the line of best fit, with a unit, and state what it tells you.
     2. Write the gradient as value ± uncertainty.
 6. Two groups timed the same fall. One found (2.35 ± 0.04) s, the other (2.41 ± 0.03) s. Do their results agree? Explain.
-7. The line of best fit on this page is *T* = 19.0 + 5.4 *t* (*T* in °C, *t* in min). Use it to predict the temperature of the water after 20 minutes. Explain why this prediction cannot be right, and what that tells you about the straight-line model.
+7. The line of best fit on this page is T = 19.0 + 5.4 t (T in °C, t in min). Use it to predict the temperature of the water after 20 minutes. Explain why this prediction cannot be right, and what that tells you about the straight-line model.
 
 <details markdown="1">
 <summary>Answers</summary>

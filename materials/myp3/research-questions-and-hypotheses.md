@@ -20,7 +20,7 @@ A **hypothesis** is a prediction with a scientific reason.
 
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" font-size="16" fill="currentColor" role="img" aria-label="The research question How does the number of star jumps affect your heart rate straight afterwards, with two parts marked. The number of star jumps is underlined once: the independent variable, what you change. Your heart rate is underlined twice: the dependent variable, what you measure." style="display:block;width:100%;max-width:520px;height:auto;margin:16px 0"><text x="6" y="28" font-size="17" textLength="77" lengthAdjust="spacingAndGlyphs">How does</text><text x="88.0" y="28" font-size="17" font-weight="bold" textLength="202" lengthAdjust="spacingAndGlyphs">the number of star jumps</text><line x1="88.0" y1="35" x2="290.0" y2="35" stroke="currentColor" stroke-width="1.5"/><text x="88.0" y="55" font-size="14">independent variable: what you change</text><text x="6" y="98" font-size="17" textLength="46" lengthAdjust="spacingAndGlyphs">affect</text><text x="57.0" y="98" font-size="17" font-weight="bold" textLength="121" lengthAdjust="spacingAndGlyphs">your heart rate</text><path d="M57.0,105h121M57.0,109h121" stroke="currentColor" stroke-width="1.5"/><text x="183.0" y="98" font-size="17" textLength="156" lengthAdjust="spacingAndGlyphs">straight afterwards?</text><text x="57.0" y="129" font-size="14">dependent variable: what you measure</text></svg><figcaption>A testable research question names both variables.</figcaption></figure>
 
-Most testable questions fit one pattern: *How does* [the independent variable] *affect* [the dependent variable]*?* When a question does not fit yet, one of these three things is usually wrong with it.
+Most testable questions fit one pattern: **How does** [the independent variable] **affect** [the dependent variable]**?** When a question does not fit yet, one of these three things is usually wrong with it.
 
 | Question | What is wrong | Testable version |
 |---|---|---|
@@ -32,7 +32,7 @@ Next, decide which values you will use and how you will measure. In the star jum
 
 ### Writing the hypothesis
 
-A hypothesis has the shape *If …, then …, because …*. Take this one: *If you do more star jumps, then your heart rate will be higher.* So far it is only a prediction. The *because* part turns it into a hypothesis, but only when the reason uses science that you know.
+A hypothesis has the shape “If …, then …, because …”. Take this one: “If you do more star jumps, then your heart rate will be higher.” So far it is only a prediction. The **because** part turns it into a hypothesis, but only when the reason uses science that you know.
 
 | … because | Good enough? |
 |---|---|
@@ -55,7 +55,7 @@ When a hypothesis turns out to be wrong, you say so in your conclusion, and you 
     2. How does the thickness of a blanket affect how fast a hot water bottle cools down?
     3. Why is the sky blue?
     4. Will it snow in Haugesund on 17 May next year?
-3. Research question: *How does the speed of the wind affect the time a wet cloth takes to dry?* Three pupils write a hypothesis. Which one is the strongest? Say what is missing in the other two.
+3. Research question: “How does the speed of the wind affect the time a wet cloth takes to dry?” Three pupils write a hypothesis. Which one is the strongest? Say what is missing in the other two.
     1. The cloth will dry in 20 minutes.
     2. If the wind is faster, then the cloth dries in less time.
     3. If the wind is faster, then the cloth dries in less time, because moving air carries away the water particles that leave the cloth.
@@ -64,7 +64,7 @@ When a hypothesis turns out to be wrong, you say so in your conclusion, and you 
 
 {:start="4"}
 4. "Does a ball bounce better on grass?" Rewrite this as a testable research question. Then name the independent variable, the dependent variable and two control variables.
-5. Write a hypothesis for the research question *How does the temperature of the air around an ice cube affect the time it takes to melt?* Use *If …, then …, because …*.
+5. Write a hypothesis for the research question “How does the temperature of the air around an ice cube affect the time it takes to melt?” Use “If …, then …, because …”.
 
 ### Challenging
 
@@ -78,9 +78,9 @@ When a hypothesis turns out to be wrong, you say so in your conclusion, and you 
 1. a. Independent: the length of the wire; dependent: its resistance. b. Independent: the temperature of the water; dependent: the mass of salt that dissolves. c. Independent: the angle of the ramp; dependent: the speed at the bottom.
 2. Only b can be answered with an experiment. a: taste is an opinion, and "best" cannot be measured. c: it asks for an explanation; as it stands, it does not say what to change or what to measure. d: it is about the future, so you can only wait and see.
 3. c is the strongest: it says how the drying time changes when the wind changes, and it gives a scientific reason. a does not mention the wind at all, so it does not say what happens when you change the independent variable, and it has no reason. b is a good prediction, but the reason is missing.
-4. For example: *How does the type of surface (grass, sand, concrete, carpet) affect the bounce height of a ball dropped from 1.0 m?* Independent: the type of surface. Dependent: the bounce height in cm. Control: the same ball, the same drop height, letting the ball go without throwing it.
+4. For example: “How does the type of surface (grass, sand, concrete, carpet) affect the bounce height of a ball dropped from 1.0 m?” Independent: the type of surface. Dependent: the bounce height in cm. Control: the same ball, the same drop height, letting the ball go without throwing it.
 5. For example: If the air is warmer, then the ice cube melts in less time, because warmer air passes more heat to the ice every second.
-6. No. Her results agree with her prediction, so they support her hypothesis. But another reason could also explain the same results, so the experiment does not prove her reason. Scientists say the results *support* a hypothesis, not that they *prove* it.
-7. For example: *How does the colour of a surface affect the time it takes for snow on it to melt under a lamp?* Hypothesis: If the surface is darker, then the snow on it melts faster, because a dark surface absorbs more of the light energy and warms up more, while a white surface reflects most of the light.
+6. No. Her results agree with her prediction, so they support her hypothesis. But another reason could also explain the same results, so the experiment does not prove her reason. Scientists say the results **support** a hypothesis, not that they **prove** it.
+7. For example: “How does the colour of a surface affect the time it takes for snow on it to melt under a lamp?” Hypothesis: If the surface is darker, then the snow on it melts faster, because a dark surface absorbs more of the light energy and warms up more, while a white surface reflects most of the light.
 
 </details>

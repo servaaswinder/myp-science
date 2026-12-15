@@ -24,8 +24,6 @@ A **variable** is something in an experiment that can change. “The bridge” i
 
 A strip of paper lies across two piles of books. You put coins on it, one at a time, until the bridge falls. Does the width of the gap change how many coins the bridge holds?
 
-<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="70 36 380 154" font-size="18" fill="currentColor" role="img" aria-label="Side view of the test. A strip of paper lies like a bridge across two piles of three books. A small pile of coins lies in the middle of the paper. An arrow under the bridge shows the width of the gap between the piles of books." style="display:block;width:100%;max-width:480px;height:auto;margin:16px 0"><line x1="75" y1="130" x2="445" y2="130" stroke="currentColor" stroke-width="1.5"/><rect x="110" y="88" width="80" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="107" y="102" width="83" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="110" y="116" width="80" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="330" y="88" width="80" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="330" y="102" width="83" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="330" y="116" width="80" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><line x1="140" y1="86" x2="380" y2="86" stroke="currentColor" stroke-width="3"/><rect x="246" y="79" width="28" height="5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="246" y="74" width="28" height="5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="246" y="69" width="28" height="5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><line x1="190" y1="130" x2="190" y2="158" stroke="currentColor" stroke-width="1"/><line x1="330" y1="130" x2="330" y2="158" stroke="currentColor" stroke-width="1"/><line x1="190" y1="150" x2="330" y2="150" stroke="currentColor" stroke-width="1.2"/><polygon points="190.0,150.0 197.3,153.3 197.3,146.7"/><polygon points="330.0,150.0 322.7,146.7 322.7,153.3"/><text x="260" y="178" text-anchor="middle">width of the gap</text><text x="260" y="58" text-anchor="middle">coins</text><text x="296" y="76">paper</text><text x="150" y="152" text-anchor="middle">books</text><text x="370" y="152" text-anchor="middle">books</text></svg><figcaption>You change the width of the gap. You count the coins on the bridge.</figcaption></figure>
-
 You make the gap 10 cm wide, then 15 cm, then 20 cm. Each time you count the coins. That number depends on the width of the gap, and this is where the name dependent variable comes from.
 
 Now suppose you also take thinner paper for the wide gap, and the bridge holds fewer coins. Was it the gap or the paper? You cannot tell any more. So everything else has to stay the same.
@@ -36,7 +34,7 @@ Now suppose you also take thinner paper for the wide gap, and the bridge holds f
 | Dependent: you measure it | the number of coins the bridge holds |
 | Control: you keep them the same | the kind of paper, the size of the strip, the kind of coin, where you put the coins |
 
-In a lab report you also write *how* you keep each control variable the same. For the place of the coins: “I put every coin flat on the middle of the bridge.”
+In a lab report you also write **how** you keep each control variable the same. For the place of the coins: “I put every coin flat on the middle of the bridge.”
 
 ## Check your understanding
 

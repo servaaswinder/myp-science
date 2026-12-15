@@ -62,7 +62,7 @@ Why not from dot to dot? No measurement is perfect, so the points never lie exac
 
 A graph is not finished without a sentence about the pattern. Use numbers if you can. For Noor’s tap:
 
-*When the time increases, the volume of water increases. On the line, twice the time gives twice the volume. The tap gives about 8 mL of water every second.*
+“When the time increases, the volume of water increases. On the line, twice the time gives twice the volume. The tap gives about 8 mL of water every second.”
 
 ## Check your understanding
 

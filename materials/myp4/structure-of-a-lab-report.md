@@ -12,7 +12,7 @@ why: "Scientists share their results in a fixed structure, so that anyone can ch
 <div class="key" markdown="1">
 A lab report has seven parts, always in this order: research question, hypothesis, variables, method, processed data, conclusion, evaluation.
 
-In MYP 4 it is not enough to *state* what happened. You **explain** it with theory, and you **evaluate** how far your results can be trusted.
+In MYP 4 it is not enough to **state** what happened. You **explain** it with theory, and you **evaluate** how far your results can be trusted.
 </div>
 
 The order follows the reader. A reader first wants to know what you set out to find and what you expected. Then comes how you tested it, and finally what you found and what it means. Below, each part is written out for one investigation: magnesium ribbon reacting with hydrochloric acid.
@@ -33,7 +33,7 @@ This is a prediction with a reason, and the reason comes from your background th
 
 ### 3. Variables: why and how you control them
 
-In earlier years a list of [control variables]({{ site.baseurl }}/materials/myp3/research-questions-and-hypotheses) was enough. Now each one needs a *why* (what would it do to the result?) and a *how* (which instrument, which value?).
+In earlier years a list of [control variables]({{ site.baseurl }}/materials/myp3/research-questions-and-hypotheses) was enough. Now each one needs a **why** (what would it do to the result?) and a **how** (which instrument, which value?).
 
 > Independent: the concentration (0.5, 1.0, 1.5 and 2.0 mol/dm³). Dependent: the time until the ribbon has disappeared, with a stopwatch. Control variables: the length of the ribbon, 3.0 cm measured with a ruler, because a longer piece takes longer to react. Also the temperature of the acid, checked with a thermometer and kept at room temperature, because warmer acid reacts faster.
 {: .eg}
@@ -83,7 +83,7 @@ The evaluation looks back twice. Was the hypothesis supported? And what in the m
 
 {:start="3"}
 3. Improve this hypothesis to MYP 4 level: “I think hot water dissolves sugar faster because it is hot.”
-4. A group investigates how the concentration of acid affects the time marble chips take to react. Under *Variables* they write: “Control variables: same temperature.” Rewrite this so that it explains why and how the temperature is controlled.
+4. A group investigates how the concentration of acid affects the time marble chips take to react. Under **Variables** they write: “Control variables: same temperature.” Rewrite this so that it explains why and how the temperature is controlled.
 5. A method says: “Put some magnesium in acid and time the reaction.” Name four things that another group would need to know before they could repeat it.
 6. An evaluation says: “Our results were good, so our method was fine.” Explain why this is not an evaluation at MYP 4 level.
 
