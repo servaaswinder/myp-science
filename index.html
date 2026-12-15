@@ -50,7 +50,7 @@ button{font:inherit;color:inherit}
 .nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:6px;text-decoration:none;font-weight:600}
 .nav a:hover{background:var(--lime)}
 .nav a[aria-current]{background:light-dark(#2d3d5f,#dce180);color:light-dark(#fff,#2d3d5f)}
-@media(max-width:480px){.nav{gap:0}.nav a{padding:0 7px;font-size:15px}}
+@media(max-width:600px){.nav{gap:0}.nav a{padding:0 5px;font-size:15px}.nav .home{display:none}}@media(max-width:380px){.nav a{font-size:14px}}
 .soft{color:var(--soft)}
 .lead{font-size:18px;max-width:34em}
 .scroll{overflow-x:auto}
@@ -91,6 +91,7 @@ td.off{color:var(--soft);font-style:italic}
 .plan tr.det td{background:var(--lime);padding:14px 16px 16px}.plan tr.det .mat{margin-top:10px}.plan tr.det .dt{font-size:18px;line-height:1.35;margin:2px 0 0}
 .kc .ex{display:block;margin-top:3px;font-size:15px;color:var(--soft)}
 .lab.sah{margin-top:24px}.sa{list-style:none;padding:0;margin:0}.sa li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}.sa b{font-weight:700}
+.libl{margin:16px 0 0;font-size:15px;color:var(--soft)}.libl a{color:var(--ink);font-weight:600}
 .cuh{margin:26px 0 2px}.cu{list-style:none;padding:0;margin:0;display:grid;gap:0 32px}@media(min-width:700px){.cu{grid-template-columns:repeat(2,minmax(0,1fr))}}.cu li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}.cu time{display:block;font-size:14px;color:var(--soft)}
 .hol{padding:28px;border:1px solid var(--line);font-size:18px}
 /* rhythm */
@@ -210,7 +211,7 @@ footer b{color:var(--on);font-size:18px}
 <header class="top"><div class="in">
   <a class="brand" href="#">Science MYP 1–5<span>Haugesund International School · Servaas Winder</span></a>
   <nav class="nav" aria-label="Grades">
-    <a href="#">Home</a><a href="#myp1">MYP 1</a><a href="#myp2">MYP 2</a><a href="#myp3">MYP 3</a><a href="#myp4">MYP 4</a><a href="#myp5">MYP 5</a>
+    <a class="home" href="#">Home</a><a href="#myp1">MYP 1</a><a href="#myp2">MYP 2</a><a href="#myp3">MYP 3</a><a href="#myp4">MYP 4</a><a href="#myp5">MYP 5</a><a href="library/">Library</a>
   </nav>
 </div></header>
 <main id="main"><p class="band">Loading the week plan…</p></main>
@@ -350,6 +351,7 @@ function home(){
     <h1>Science, MYP&nbsp;1–5</h1>
     <p class="lead">Here you can see what we do in each lesson and find the materials you need. Pick your grade.</p>
     <ul class="gl">${G.map(g=>`<li><a href="#${g.replace(' ','').toLowerCase()}"><span><b>${g}</b><span class="soft">Grade ${GR[g]}</span></span><em aria-hidden="true">→</em><small></small></a></li>`).join('')}</ul>
+    <p class="libl">Need a page from another week? All explanation pages are in the <a href="library/">Library</a>.</p>
   </div>
   <div>
     <div class="wh"><h2><span id="wkl" class="soft" style="display:block;font-size:15px;font-weight:600"></span><span id="wkh"></span></h2>
@@ -516,7 +518,7 @@ function grade(g){
   curG=g;
   const gi=G.indexOf(g),days=[...new Set(TT[g])].map(d=>DAYS[d]);
   main.innerHTML='<section class="band" style="padding-bottom:clamp(20px,3vw,40px)"><div class="in"><h1>'+g+'</h1><div class="gmeta"><span>Grade '+GR[g]+'</span><span>Spring semester 2027</span><span>4 lessons a week: '+(g==='MYP 2'?'two on Monday, Wednesday, Thursday':days.join(', '))+'</span></div>'
-   +'<div class="jump"><button data-go="u1">Units and week plan</button><button data-go="assess">Assessment</button><button data-go="lab">Lab report</button></div>'+strip(g)+'</div></section>'
+   +'<div class="jump"><button data-go="u1">Units and week plan</button><button data-go="assess">Assessment</button><button data-go="lab">Lab report</button><a class="btn" href="library/#'+gid(g)+'">Library: all explanation pages</a></div>'+strip(g)+'</div></section>'
    +M[g].units.map(u=>unitBand(g,u)).join('')+assess(g)
    +'<section class="band lime" id="lab"><div class="in"><h2>Your lab report in '+g+'</h2><p style="max-width:52em">'+'Every lab report has the same seven parts. This is how deep we expect you to go in '+g+'. Hand in through Toddle.</p>'+stairs(REQI(gi))+'</div></section>';
   const nx=CUR?M[g].ls.find(l=>l.w>=CUR):null;showL(nx?nx.n-1:0);

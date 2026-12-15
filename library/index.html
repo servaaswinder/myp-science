@@ -1,0 +1,308 @@
+---
+permalink: /library/
+---
+{%- comment -%}
+Library: every explanation page (layout `material`) in one place. Everything below is built
+from the pages themselves, the week plans in _data/myp1.yml ... myp5.yml (order and unit)
+and _data/library.yml (topics), so a new page shows up here on the next build.
+The search text comes from search.json in this folder.
+{%- endcomment -%}
+{%- assign mats = site.pages | where: "layout", "material" -%}
+{%- assign lib = site.data.library -%}
+{%- assign gids = "myp1,myp2,myp3,myp4,myp5" | split: "," -%}
+{%- assign home = "/" | relative_url -%}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Library · Science MYP 1–5</title>
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/favicon-32.png' | relative_url }}">
+<link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/favicon-192.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');document.documentElement.dataset.view=location.hash==='#topic'?'topic':'grade'</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141b2a);--ink:light-dark(#2d3d5f,#e7ebf4);--soft:light-dark(#56617d,#a9b3c8);--line:light-dark(#d6dce8,#2f3b54);--lime:light-dark(#f1f3cc,#20261a);--hi:#dce180;--pinkfill:#ce737a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Kumbh Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+p{margin:0 0 .8em}
+:focus-visible{outline:3px solid var(--pinkfill);outline-offset:2px}
+.in{max-width:1240px;margin-inline:auto}
+/* header, as on the home page */
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}
+.brand{text-decoration:none;font-weight:700;font-size:21px;line-height:1.15}
+.brand span{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.nav{display:flex;gap:2px;overflow-x:auto}
+.nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:6px;text-decoration:none;font-weight:600}
+.nav a:hover{background:var(--lime)}
+.nav a[aria-current]{background:light-dark(#2d3d5f,#dce180);color:light-dark(#fff,#2d3d5f)}
+@media(max-width:600px){.nav{gap:0}.nav a{padding:0 5px;font-size:15px}.nav .home{display:none}}@media(max-width:380px){.nav a{font-size:14px}}
+/* page */
+main{padding:clamp(28px,4vw,56px) max(5vw,16px) 72px}
+h1{font-size:clamp(36px,4.6vw,52px);line-height:1.05;margin:0 0 .3em}
+.lead{font-size:18px;max-width:34em;margin-bottom:24px}
+.tools{display:none}.js .tools{display:block}
+.tools label{display:block;font-weight:600;margin:0 0 6px}
+#q{display:block;width:100%;max-width:36rem;margin:0;padding:10px 12px;border:2px solid var(--ink);border-radius:0;background:var(--bg);color:var(--ink);font:inherit;font-size:20px;-webkit-appearance:none;appearance:none}
+#q::placeholder{color:var(--soft);opacity:1}
+.count{font-size:15px;color:var(--soft);margin:8px 0 0;min-height:1.55em}
+.views{display:flex;gap:28px;margin:26px 0 0}
+.views button{min-height:44px;padding:6px 0;border:0;border-bottom:3px solid transparent;background:none;color:var(--soft);font:inherit;font-size:18px;font-weight:600;cursor:pointer}
+.views button:hover{color:var(--ink)}
+.views button[aria-pressed=true]{color:var(--ink);border-bottom-color:currentColor}
+.view{margin-top:28px}
+.view>h2{font-size:clamp(26px,3vw,36px);line-height:1.1;margin:28px 0 .5em}
+.js .view>h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+.js[data-view=grade] #by-topic,.js[data-view=topic] #by-grade{display:none}
+.sec{display:grid;gap:12px clamp(28px,4vw,64px);padding:16px 0 10px;border-top:2px solid var(--ink)}
+@media(min-width:900px){.sec{grid-template-columns:minmax(0,3fr) minmax(0,9fr)}}
+.sh h3{font-size:clamp(24px,2.4vw,30px);line-height:1.1;margin:0 0 6px}
+.sh p{font-size:15px;color:var(--soft);margin:0;max-width:24em}
+.sh p a{color:var(--ink);font-weight:600}
+.cols{columns:2 17rem;column-gap:48px}
+.grp{break-inside:avoid;padding-bottom:22px}
+.grp h4{font-size:16px;line-height:1.3;margin:0 0 6px}
+.pl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.pl li{border-bottom:1px solid var(--line)}
+.pl a{display:block;min-height:44px;padding:10px 4px;text-decoration:none;font-size:17px;line-height:1.35}
+.pl a:hover{background:var(--lime)}.pl a:hover .t{text-decoration:underline}
+.r{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px}
+.g{flex:none;font-size:15px;color:var(--soft)}
+.sn{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:var(--soft)}
+mark{background:var(--hi);color:#2d3d5f}
+.empty{color:var(--soft);margin:0}
+.none{font-size:15px;color:var(--soft);padding-top:14px;border-top:2px solid var(--ink);margin:12px 0 0}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand" href="{{ home }}">Science MYP 1–5<span>Haugesund International School · Servaas Winder</span></a>
+  <nav class="nav" aria-label="Grades">
+    <a class="home" href="{{ home }}">Home</a>{% for gid in gids %}<a href="{{ home }}#{{ gid }}">{{ site.data[gid].grade }}</a>{% endfor %}<a href="{{ '/library/' | relative_url }}" aria-current="page">Library</a>
+  </nav>
+</div></header>
+<main><div class="in">
+<h1>Library</h1>
+<p class="lead">All the explanation pages of all grades in one place. Search for a word, or look through the pages by grade or by topic.</p>
+<div class="tools">
+  <label for="q">Search</label>
+  <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="For example: graph" data-src="{{ '/library/search.json' | relative_url }}">
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="views" id="views" role="group" aria-label="Show the pages">
+    <button type="button" data-view="grade" aria-pressed="true">By grade</button>
+    <button type="button" data-view="topic" aria-pressed="false">By topic</button>
+  </div>
+</div>
+
+<section class="view" id="by-grade" aria-labelledby="hg">
+<h2 id="hg">By grade</h2>
+{%- assign all_p = "" -%}
+{%- for gid in gids -%}
+{%- include grade-pages.html gid=gid -%}
+{%- for path in gp_paths -%}
+  {%- assign needle = "|" | append: path | append: "|" -%}
+  {%- assign probe = "|" | append: all_p -%}
+  {%- unless probe contains needle -%}{%- assign all_p = all_p | append: path | append: "|" -%}{%- endunless -%}
+{%- endfor %}
+<section class="sec" id="{{ gid }}">
+  <div class="sh"><h3>{{ site.data[gid].grade }}</h3><p>Grade {{ gid | remove: "myp" | plus: 5 }} · <a href="{{ home }}#{{ gid }}">Week plan</a></p></div>
+  <div class="cols">
+  {%- if gp_paths.size == 0 %}
+    <p class="empty">No pages yet.</p>
+  {%- endif -%}
+  {%- assign unit = "" -%}
+  {%- for path in gp_paths -%}
+    {%- assign u = gp_units[forloop.index0] -%}
+    {%- if u != unit -%}
+      {%- unless forloop.first %}</ul></div>{% endunless %}
+    <div class="grp" data-u="{{ u | escape }}"><h4>{{ u }}</h4><ul class="pl">
+      {%- assign unit = u -%}
+    {%- endif -%}
+    {%- assign p = mats | where: "path", path | first %}
+      {% include library-item.html p=p %}
+    {%- if forloop.last %}
+    </ul></div>
+    {%- endif -%}
+  {%- endfor %}
+  </div>
+</section>
+{%- endfor -%}
+{%- comment -%} Pages that belong to no grade: listed here too, so none gets lost. {%- endcomment -%}
+{%- assign extra = "" -%}
+{%- for m in mats -%}
+  {%- assign needle = "|" | append: m.path | append: "|" -%}
+  {%- assign probe = "|" | append: all_p -%}
+  {%- unless probe contains needle -%}
+    {%- assign all_p = all_p | append: m.path | append: "|" -%}
+    {%- capture extra %}{{ extra }}
+      {% include library-item.html p=m grade=true %}{% endcapture -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- if extra != "" %}
+<section class="sec">
+  <div class="sh"><h3>Other pages</h3></div>
+  <div class="cols"><div class="grp" data-u="Other pages"><ul class="pl">{{ extra }}
+  </ul></div></div>
+</section>
+{%- endif %}
+</section>
+{%- assign all_paths = all_p | split: "|" -%}
+
+<section class="view" id="by-topic" aria-labelledby="ht">
+<h2 id="ht">By topic</h2>
+{%- assign known = "|" -%}
+{%- for t in lib.topics -%}
+  {%- assign known = known | append: t.name | append: "|" -%}
+  {%- for gname in t.groups -%}{%- assign known = known | append: gname | append: "|" -%}{%- endfor -%}
+{%- endfor -%}
+{%- assign empty_topics = "" -%}
+{%- for t in lib.topics -%}
+  {%- capture body -%}
+    {%- include library-group.html name=t.name -%}
+    {%- if li_out != "" %}
+    <div class="grp" data-u="{{ t.name | escape }}"><ul class="pl">{{ li_out }}
+    </ul></div>
+    {%- endif -%}
+    {%- for gname in t.groups -%}
+      {%- include library-group.html name=gname -%}
+      {%- if li_out != "" %}
+    <div class="grp" data-u="{{ gname | escape }}"><h4>{{ gname }}</h4><ul class="pl">{{ li_out }}
+    </ul></div>
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- if body == "" -%}
+    {%- assign empty_topics = empty_topics | append: t.name | append: "|" -%}
+  {%- else %}
+<section class="sec">
+  <div class="sh"><h3>{{ t.name }}</h3>{% if t.text %}<p>{{ t.text }}</p>{% endif %}</div>
+  <div class="cols">{{ body }}
+  </div>
+</section>
+  {%- endif -%}
+{%- endfor -%}
+{%- comment -%} Pages without a known topic or group in _data/library.yml. {%- endcomment -%}
+{%- assign other = "" -%}
+{%- for path in all_paths -%}
+  {%- assign key = path | remove: ".md" -%}
+  {%- assign names = lib.pages[key] | join: "|" | split: "|" -%}
+  {%- assign placed = false -%}
+  {%- for n in names -%}
+    {%- assign needle = "|" | append: n | append: "|" -%}
+    {%- if known contains needle -%}{%- assign placed = true -%}{%- endif -%}
+  {%- endfor -%}
+  {%- unless placed -%}
+    {%- assign p = mats | where: "path", path | first -%}
+    {%- capture other %}{{ other }}
+      {% include library-item.html p=p grade=true %}{% endcapture -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- if other != "" %}
+<section class="sec">
+  <div class="sh"><h3>Other</h3><p>Pages that do not have a topic yet.</p></div>
+  <div class="cols"><div class="grp" data-u="Other"><ul class="pl">{{ other }}
+  </ul></div></div>
+</section>
+{%- endif -%}
+{%- assign empty_topics = empty_topics | split: "|" -%}
+{%- if empty_topics.size > 0 %}
+<p class="none">No pages yet for {% for n in empty_topics %}{{ n | downcase }}{% unless forloop.last %}{% if forloop.rindex == 2 %} and {% else %}, {% endif %}{% endunless %}{% endfor %}. They come with the units.</p>
+{%- endif %}
+</section>
+</div></main>
+<script>
+{
+const root=document.documentElement,q=document.getElementById('q'),count=document.getElementById('count');
+const items=[...document.querySelectorAll('.pl li')];
+const total=new Set(items.map(li=>li.dataset.k)).size;
+const btns=[...document.querySelectorAll('[data-view]')];
+
+/* views: By grade (default) and By topic (#topic); #myp1 ... #myp5 open a grade */
+function setView(v){root.dataset.view=v;btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===v)))}
+btns.forEach(b=>b.addEventListener('click',()=>{
+  setView(b.dataset.view);
+  history.replaceState(null,'',b.dataset.view==='topic'?'#topic':location.pathname+location.search);
+  const v=document.getElementById('views');if(v.getBoundingClientRect().top<0)v.scrollIntoView();
+}));
+function fromHash(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  if(h==='topic'){setView('topic');return}
+  setView('grade');
+  const el=h&&document.getElementById(h);if(el&&el.closest('#by-grade'))el.scrollIntoView();
+}
+addEventListener('hashchange',fromHash);
+fromHash();
+const nav=document.querySelector('.nav');nav.scrollLeft=nav.scrollWidth;
+
+/* search: title, grade, unit, topic and the text of each page (search.json, loaded on first use) */
+let idx=null,req=null;
+const fold=s=>String(s||'').toLowerCase();
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const W='[\\p{L}\\p{N}]';
+function load(){
+  if(!req)req=fetch(q.dataset.src).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+    .then(a=>{idx={};for(const e of a){e.h=fold([e.t,e.g,e.g.replace(' ',''),e.u,e.p,e.x].join(' '));idx[e.k]=e}},()=>{idx={}})
+    .then(run);
+  return req;
+}
+function own(li){
+  const t=li.querySelector('.t').textContent,g=li.dataset.g||'',u=li.closest('[data-u]')?.dataset.u||'';
+  return {t,g,x:'',h:fold([t,g,g.replace(' ',''),u].join(' '))};
+}
+function parse(s){
+  let g=null;
+  s=fold(s).replace(/\bmyp\s*([1-5])\b/g,(m,n)=>{g='MYP '+n;return ' '});
+  const ts=s.split(/[\s,;]+/).map(t=>t.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu,'')).filter(Boolean)
+    .map(t=>t.length>4?t.replace(/(ies|es|s|y)$/,''):t);
+  return {g,res:ts.map(t=>new RegExp('(^|[^\\p{L}\\p{N}])'+t.replace(/[.*+?^$()|[\]\\{}]/g,'\\$&'),'u'))};
+}
+function snip(x,res){
+  const xl=fold(x);if(xl.length!==x.length)return '';
+  let pos=-1,len=0;
+  for(const r of res){const m=r.exec(xl);if(m){pos=m.index+m[1].length;len=m[0].length-m[1].length;break}}
+  if(pos<0)return '';
+  let a=Math.max(0,pos-50),b=Math.min(x.length,pos+len+90);
+  if(a>0){const sp=x.indexOf(' ',a);if(sp>-1&&sp<pos)a=sp+1}
+  if(b<x.length){const sp=x.lastIndexOf(' ',b);if(sp>pos+len)b=sp}
+  const part=x.slice(a,b),pl=xl.slice(a,b),marks=[];
+  for(const r of res){const re=new RegExp(r.source,'gu');let m;
+    while((m=re.exec(pl))){let s=m.index+m[1].length,e=m.index+m[0].length;while(e<pl.length&&new RegExp(W,'u').test(pl[e]))e++;marks.push([s,e]);if(!m[0].length)re.lastIndex++}}
+  marks.sort((p,r)=>p[0]-r[0]);
+  let out='',i=0;
+  for(const [s,e] of marks){if(s<i)continue;out+=esc(part.slice(i,s))+'<mark>'+esc(part.slice(s,e))+'</mark>';i=e}
+  return (a>0?'… ':'')+out+esc(part.slice(i))+(b<x.length?' …':'');
+}
+function run(){
+  const raw=q.value.trim(),on=raw!=='',{g,res}=parse(raw),hit=new Set();
+  for(const li of items){
+    const e=(idx&&idx[li.dataset.k])||own(li);
+    const ok=!on||((!g||e.g===g)&&res.every(r=>r.test(e.h)));
+    li.hidden=!ok;
+    const s=ok&&on&&res.length&&e.x&&!res.every(r=>r.test(fold(e.t)))?snip(e.x,res):'';
+    let sn=li.querySelector('.sn');
+    if(s){if(!sn){sn=document.createElement('span');sn.className='sn';li.firstElementChild.appendChild(sn)}sn.innerHTML=s}
+    else if(sn)sn.remove();
+    if(ok)hit.add(li.dataset.k);
+  }
+  document.querySelectorAll('.grp').forEach(el=>el.hidden=!el.querySelector('li:not([hidden])'));
+  document.querySelectorAll('.sec').forEach(el=>el.hidden=on&&!el.querySelector('li:not([hidden])'));
+  document.querySelectorAll('.none').forEach(el=>el.hidden=on);
+  count.textContent=!on?total+(total===1?' page':' pages')+' so far.'
+    :hit.size?hit.size+(hit.size===1?' page':' pages')+' found.':'No pages found. Try another word.';
+}
+q.addEventListener('focus',load);
+q.addEventListener('input',()=>{run();if(!idx)load()});
+if(q.value)load();
+run();
+}
+</script>
+</body>
+</html>

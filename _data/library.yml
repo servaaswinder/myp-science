@@ -1,0 +1,44 @@
+# Library page (/library/), view "By topic". The view "By grade" follows the week plans in
+# _data/myp1.yml ... myp5.yml by itself.
+#
+# topics: the topics in the order of the page, each with its groups in order. A topic
+#   without pages is left out of the lists and only named in one line at the end.
+# pages: each explanation page (its path without .md, the same as `ki` in the week plan)
+#   with the name of its group, or of its topic when that topic has no groups.
+#   A page can go in more than one group: [Measuring and uncertainty, Tables and graphs].
+#   Group names must differ from each other.
+# A page that is missing here, or has a name that is not in topics, shows under "Other",
+# so a new page never gets lost.
+topics:
+  - name: Skills
+    text: "How scientists work. You use these skills in every practical, in every grade."
+    groups:
+      - Safety
+      - Observing and inquiring
+      - Measuring and uncertainty
+      - Tables and graphs
+      - Lab reports and evaluation
+      - Models
+  - name: Physics
+    groups: []
+  - name: Chemistry
+    groups: []
+  - name: Biology
+    groups: []
+  - name: Earth science
+    groups: []
+
+pages:
+  materials/myp1/what-is-science-lab-safety: Safety
+  materials/myp1/observing-and-inferring: Observing and inquiring
+  materials/myp1/measuring: Measuring and uncertainty
+  materials/myp2/fair-tests-variables: Observing and inquiring
+  materials/myp2/tables-and-line-graphs: Tables and graphs
+  materials/myp3/research-questions-and-hypotheses: Observing and inquiring
+  materials/myp3/repeats-averages-anomalies: Measuring and uncertainty
+  materials/myp4/reliability-and-validity: Measuring and uncertainty
+  materials/myp4/uncertainties: Measuring and uncertainty
+  materials/myp4/structure-of-a-lab-report: Lab reports and evaluation
+  materials/myp5/models-and-evidence: Models
+  materials/myp5/uncertainties-best-fit-lines: [Measuring and uncertainty, Tables and graphs]
+  materials/myp5/evaluating-a-method: Lab reports and evaluation

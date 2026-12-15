@@ -15,7 +15,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Kumbh Sans",system-ui,sans-serif}
 .in{max-width:44rem;margin:0 auto;padding:20px 20px 72px}
 a{color:inherit}
-.back{font-size:15px;margin:0 0 28px}
+.back{display:flex;flex-wrap:wrap;gap:4px 28px;font-size:15px;margin:0 0 28px}
 .meta{color:var(--soft);font-size:15px;margin:0}
 h1{font-size:clamp(30px,6vw,44px);line-height:1.1;margin:4px 0 28px}
 h2{font-size:24px;margin:44px 0 12px;padding-top:14px;border-top:2px solid var(--ink)}
@@ -25,19 +25,41 @@ table{border-collapse:collapse;width:100%;margin:12px 0;font-size:16px}
 th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
 th{border-bottom:2px solid var(--ink)}
 .key{background:var(--lime);padding:14px 18px;margin:16px 0}
-.key p{margin:0}
+.key p{margin:0}.key p+p{margin-top:.6em}
 details{margin-top:28px;border-top:1px solid var(--line);padding-top:12px}
 summary{cursor:pointer;font-weight:600}
 figure{margin:20px 0}figure img{display:block;width:100%;height:auto}figcaption{color:var(--soft);font-size:14px;margin-top:6px}
-@media print{.back{display:none}details{display:block}details>*{display:block}}
+.pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:56px;padding-top:14px;border-top:2px solid var(--ink)}
+.pn a{line-height:1.35;text-decoration:none}.pn b{font-weight:600}.pn a:hover b{text-decoration:underline}
+.pn span{display:block;margin-bottom:2px;font-size:15px;color:var(--soft)}
+.pn .next{grid-column:2;text-align:right}
+@media print{.back,.pn{display:none}details{display:block}details>*{display:block}}
 </style>
 </head>
 <body>
 <main class="in">
-<p class="back"><a href="{{ site.baseurl }}/#{{ page.gid }}">← {{ page.grade }} week plan</a></p>
+<p class="back"><a href="{{ site.baseurl }}/#{{ page.gid }}">← {{ page.grade }} week plan</a><a href="{{ site.baseurl }}/library/">Library</a></p>
 <p class="meta">{{ page.grade }} · {{ page.unit }}</p>
 <h1>{{ page.title }}</h1>
 {{ content }}
+{%- comment -%} Previous and next page of the same grade, in the order of the week plan. {%- endcomment -%}
+{%- include grade-pages.html gid=page.gid -%}
+{%- assign pn_prev = nil -%}{%- assign pn_next = nil -%}{%- assign pn_found = false -%}
+{%- for pn_path in gp_paths -%}
+  {%- assign pn_p = gp_all | where: "path", pn_path | first -%}
+  {%- if pn_p.gid == page.gid -%}
+    {%- if pn_found -%}{%- assign pn_next = pn_p -%}{%- break -%}
+    {%- elsif pn_path == page.path -%}{%- assign pn_found = true -%}
+    {%- else -%}{%- assign pn_prev = pn_p -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- unless pn_found -%}{%- assign pn_prev = nil -%}{%- endunless -%}
+{%- if pn_prev or pn_next %}
+<nav class="pn" aria-label="More {{ page.grade }} pages">
+{%- if pn_prev %}<a class="prev" href="{{ pn_prev.url | relative_url }}" rel="prev"><span>← Previous</span><b>{{ pn_prev.title }}</b></a>{% endif -%}
+{%- if pn_next %}<a class="next" href="{{ pn_next.url | relative_url }}" rel="next"><span>Next →</span><b>{{ pn_next.title }}</b></a>{% endif %}
+</nav>
+{%- endif %}
 </main>
 </body>
 </html>

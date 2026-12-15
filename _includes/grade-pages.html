@@ -1,0 +1,45 @@
+{%- comment -%}
+The explanation pages of one grade, in the order of the week plan.
+Use: {% include grade-pages.html gid="myp1" %}
+Sets gp_paths (source paths of the pages, e.g. materials/myp1/measuring.md) and gp_units
+(the unit of each page, same order). Order and unit come from the lessons with `ki` in
+_data/<gid>.yml; a link to a page that does not exist yet is skipped. Pages of the grade
+that no lesson links to come last, under "More pages", so none gets lost.
+{%- endcomment -%}
+{%- assign gp_all = site.pages | where: "layout", "material" -%}
+{%- assign gp_p = "" -%}
+{%- assign gp_u = "" -%}
+{%- assign gp_n = 0 -%}
+{%- for gp_unit in site.data[include.gid].units -%}
+  {%- if gp_unit.kind == "subj" -%}
+    {%- assign gp_n = gp_n | plus: 1 -%}
+    {%- capture gp_label -%}Unit {{ gp_n }}: {{ gp_unit.title }}{%- endcapture -%}
+  {%- else -%}
+    {%- assign gp_label = gp_unit.title | default: "Pages" -%}
+  {%- endif -%}
+  {%- for gp_l in gp_unit.lessons -%}
+    {%- if gp_l.ki -%}
+      {%- assign gp_path = gp_l.ki | remove: ".html" | append: ".md" -%}
+      {%- assign gp_needle = "|" | append: gp_path | append: "|" -%}
+      {%- assign gp_probe = "|" | append: gp_p -%}
+      {%- unless gp_probe contains gp_needle -%}
+        {%- assign gp_hit = gp_all | where: "path", gp_path | first -%}
+        {%- if gp_hit -%}
+          {%- assign gp_p = gp_p | append: gp_path | append: "|" -%}
+          {%- assign gp_u = gp_u | append: gp_label | append: "|" -%}
+        {%- endif -%}
+      {%- endunless -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- assign gp_rest = gp_all | where: "gid", include.gid | sort: "title" -%}
+{%- for gp_r in gp_rest -%}
+  {%- assign gp_needle = "|" | append: gp_r.path | append: "|" -%}
+  {%- assign gp_probe = "|" | append: gp_p -%}
+  {%- unless gp_probe contains gp_needle -%}
+    {%- assign gp_p = gp_p | append: gp_r.path | append: "|" -%}
+    {%- assign gp_u = gp_u | append: "More pages|" -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- assign gp_paths = gp_p | split: "|" -%}
+{%- assign gp_units = gp_u | split: "|" -%}
