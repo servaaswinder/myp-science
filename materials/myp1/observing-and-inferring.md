@@ -19,11 +19,27 @@ An **inference** is an idea about what is going on, or why. You base it on obser
 - To find out which inference is right, a scientist makes new observations.
 - In a lab report you keep the two apart: first what you observed, then what you think it means.
 
+**Example 1.** You drop a fizzy tablet into a cup of water. Next to the cup stands a bottle of water with a thermometer in it.
+
 | Observation | Inference |
 |---|---|
 | There are bubbles in the water. | The tablet makes a gas. |
 | The tablet gets smaller. | The tablet dissolves in the water. |
-| The thermometer shows 4 °C. | The bottle came out of the fridge. |
+| The thermometer in the bottle shows 4 °C. | The bottle came out of the fridge. |
+
+You see bubbles. You do not see “a gas”: that is your idea about what the bubbles are.
+
+**Example 2.** Look at the photo.
+
+<figure><img src="{{ site.baseurl }}/assets/img/myp1/observing-and-inferring-tracks.jpg" alt="Seen from above: two feet in blue shoes stand in the snow. Around them are small prints with three thin toes. In one corner lie many light crumbs. Next to one shoe is a big print with a pattern of lines." loading="lazy"><figcaption>What happened here? Photo: Jonathan Cosens Photography, Unsplash</figcaption></figure>
+
+| Observation | Inference |
+|---|---|
+| There are small prints with three thin toes in the snow. | Birds walked here. |
+| There are light crumbs, most of them in one corner. | Someone threw bread for the birds. |
+| Next to one shoe is a big print with lines. It does not look like the blue shoes. | A second person stood here. |
+
+There is no bird in the photo, so “birds walked here” is an inference. It is a strong one: what else makes prints like these? The bread is less sure. Maybe the crumbs fell from a sandwich, and the birds found them later. New observations can help you decide. Which prints lie on top of the crumbs? Is there a bag of bread close by?
 
 ## Check your understanding
 
@@ -51,7 +67,7 @@ An **inference** is an idea about what is going on, or why. You base it on obser
 <details markdown="1">
 <summary>Answers</summary>
 
-1. Observations: a, c and e. Inferences: b and d.
+1. Observations: a, c and e. Inferences: b and d. You can see a tail move and a wet road. You cannot see “happy” or last night’s rain: those are ideas that explain what you see.
 2. For example. Observations: the puddle is clear; it is cold; there is water dripping from the freezer door; the freezer is humming. Inferences: the freezer is broken and the ice is melting; someone spilled a glass of water.
 3. An inference. It could come from: the leaves hang down, the soil is dry and light, the leaves are brown and crispy.
 4. Yes, both can be right: warm air and salt both make ice melt faster. Observation that helps: taste is not allowed, but you can look for salt crystals, or measure the temperature of the room.

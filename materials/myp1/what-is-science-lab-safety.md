@@ -17,6 +17,7 @@ A **hazard** is something that can hurt you, like a flame, hot water or broken g
 
 ### Science questions
 
+- Observing is noticing things carefully: you look, listen, smell or feel. Measuring gives you a number with a unit, like 12 cm.
 - “Which colour is the most beautiful?” asks for an opinion. Five people can give five answers, and no measurement can say who is right.
 - You can often change a question into a science question. Say exactly what you will measure.
 - Counting is a kind of measuring. “Which food do most people in our class like best?” is a science question: you ask everyone and count.
@@ -47,6 +48,8 @@ This semester your lab reports have seven parts. They follow the way scientists 
 - A burn: cool it under cool running water for 20 minutes. Something in your eye: rinse it at the eyewash for at least 10 minutes. In both cases, tell your teacher at once.
 
 A safety plan for heating water in a glass beaker:
+
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="90 20 340 270" font-size="16" fill="currentColor" role="img" aria-label="Drawing of a glass beaker with water and a thermometer on a tripod, above the flame of a burner. Labels: thermometer, glass, hot water, flame." style="display:block;width:100%;max-width:380px;height:auto;margin:16px 0"><line x1="95" y1="280" x2="425" y2="280" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="270" width="60" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="172" y="202" width="16" height="68" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M180,200 C166,186 173,170 180,156 C187,170 194,186 180,200 Z" fill-opacity="0.2" stroke="currentColor" stroke-width="1.5"/><line x1="118" y1="150" x2="242" y2="150" stroke="currentColor" stroke-width="2.5"/><line x1="124" y1="150" x2="110" y2="280" stroke="currentColor" stroke-width="1.5"/><line x1="236" y1="150" x2="250" y2="280" stroke="currentColor" stroke-width="1.5"/><rect x="145" y="96" width="70" height="51" fill-opacity="0.13"/><path d="M142,64 L145,69 L145,147 L215,147 L215,69 L218,64" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="145" y1="96" x2="215" y2="96" stroke="currentColor" stroke-width="1"/><rect x="191" y="34" width="5" height="98" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="193.5" cy="134" r="4"/><line x1="216" y1="80" x2="292" y2="80" stroke="currentColor" stroke-width="0.8"/><text x="298" y="85">glass</text><line x1="206" y1="122" x2="292" y2="122" stroke="currentColor" stroke-width="0.8"/><text x="298" y="127">hot water</text><line x1="188" y1="180" x2="292" y2="180" stroke="currentColor" stroke-width="0.8"/><text x="298" y="185">flame</text><line x1="191" y1="46" x2="292" y2="46" stroke="currentColor" stroke-width="0.8"/><text x="298" y="51">thermometer</text></svg><figcaption>Heating water in a glass beaker. Three labels are hazards from the safety plan: the glass, the hot water and the flame.</figcaption></figure>
 
 | Hazard | What could happen? | How do we stay safe? |
 |---|---|---|
