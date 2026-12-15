@@ -21,21 +21,21 @@ The order follows the reader, who first wants to know what you set out to find a
 The question names both variables and the range you will test. The background gives the science that a reader needs for the rest of the report.
 
 > How does the concentration of hydrochloric acid (0.5 to 2.0 mol/dm³) affect the time a 3.0 cm piece of magnesium ribbon takes to react completely? Magnesium reacts with the acid and forms magnesium chloride and hydrogen gas. Particles only react when they collide with enough energy.
-{: style="margin:12px 0;padding:2px 0 2px 16px;border-left:3px solid var(--line)"}
+{: .eg}
 
 ### 2. A hypothesis explained with theory
 
 This is a prediction with a reason, and the reason comes from your background theory.
 
 > If the concentration is higher, the ribbon will react in less time, because the same volume of acid contains more acid particles, so they collide with the magnesium more often.
-{: style="margin:12px 0;padding:2px 0 2px 16px;border-left:3px solid var(--line)"}
+{: .eg}
 
 ### 3. Variables: why and how you control them
 
 In earlier years a list of controlled variables was enough. Now each one needs a *why* (what would it do to the result?) and a *how* (which instrument, which value?).
 
 > Independent: the concentration (0.5, 1.0, 1.5 and 2.0 mol/dm³). Dependent: the time until the ribbon has disappeared, with a stopwatch. Controlled: the length of the ribbon, 3.0 cm measured with a ruler, because a longer piece takes longer to react. Also the temperature of the acid, checked with a thermometer and kept at room temperature, because warmer acid reacts faster.
-{: style="margin:12px 0;padding:2px 0 2px 16px;border-left:3px solid var(--line)"}
+{: .eg}
 
 ### 4. A method you design on your own
 
@@ -59,14 +59,14 @@ Raw measurements are not processed data. Give the means with their uncertainties
 Answer the research question with numbers from your data, then explain the pattern with the theory from part 1.
 
 > As the concentration rose from 0.5 to 2.0 mol/dm³, the time fell from 152 ± 6 s to 37 ± 2 s. Doubling the concentration roughly halved the time. None of the ranges overlap, so each step is a real difference. With twice as many acid particles in the same volume, there are about twice as many collisions with the magnesium each second.
-{: style="margin:12px 0;padding:2px 0 2px 16px;border-left:3px solid var(--line)"}
+{: .eg}
 
 ### 7. An evaluation of hypothesis and method, with improvements and extensions
 
 The evaluation looks back twice. Was the hypothesis supported? And what in the method weakened the results, and how would you improve it? “It went well” evaluates nothing. An extension is a new question that you could investigate next.
 
 > The hypothesis is supported. The reaction gives off heat, so the strongest acid warmed up during the test and part of the speed-up may come from that. A water bath would keep the temperature steady. Extension: investigate how the temperature of the acid affects the same reaction.
-{: style="margin:12px 0;padding:2px 0 2px 16px;border-left:3px solid var(--line)"}
+{: .eg}
 
 ## Check your understanding
 

@@ -26,6 +26,7 @@ th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px soli
 th{border-bottom:2px solid var(--ink)}
 .key{background:var(--lime);padding:14px 18px;margin:16px 0}
 .key p{margin:0}.key p+p{margin-top:.6em}
+.eg{margin:12px 0 12px 1.4em;font-style:italic}
 details{margin-top:28px;border-top:1px solid var(--line);padding-top:12px}
 summary{cursor:pointer;font-weight:600}
 figure{margin:20px 0}figure img{display:block;width:100%;height:auto}figcaption{color:var(--soft);font-size:14px;margin-top:6px}
@@ -33,7 +34,28 @@ figure{margin:20px 0}figure img{display:block;width:100%;height:auto}figcaption{
 .pn a{line-height:1.35;text-decoration:none}.pn b{font-weight:600}.pn a:hover b{text-decoration:underline}
 .pn span{display:block;margin-bottom:2px;font-size:15px;color:var(--soft)}
 .pn .next{grid-column:2;text-align:right}
-@media print{.back,.pn{display:none}details{display:block}details>*{display:block}}
+/* Print (A4): no navigation, light colours, answers on a new page with the answers open. */
+@page{size:A4;margin:18mm 18mm 20mm;@bottom-center{content:counter(page);font:9pt "Kumbh Sans",system-ui,sans-serif;color:#555}}
+@media print{
+:root{color-scheme:light;--bg:#fff;--ink:#000;--soft:#444;--line:#999;--lime:#fff}
+body{font-size:11pt;line-height:1.45}
+.in{max-width:none;padding:0}
+.back,.pn{display:none}
+a{text-decoration:none}
+.meta,figcaption{font-size:9.5pt}
+h1{font-size:24pt;margin:2pt 0 14pt}
+h2{font-size:15pt;margin:20pt 0 8pt;padding-top:8pt;border-top-width:1.5pt}
+h3{font-size:12pt;margin:14pt 0 4pt}
+table{font-size:10.5pt}th,td{padding:4pt 6pt}
+.key{border:1pt solid #000;padding:8pt 12pt}
+p,li{orphans:3;widows:3}
+h1,h2,h3,summary{break-after:avoid}
+figure,svg,img,table,tr,.key,main div,blockquote,ol ol,ol>li{break-inside:avoid}
+details{display:block;break-before:page;margin:0;padding:0;border:0}
+details::details-content{display:block;content-visibility:visible}
+summary{display:block;list-style:none;font-size:15pt;font-weight:700;padding-top:8pt;border-top:1.5pt solid #000;margin-bottom:8pt}
+summary::-webkit-details-marker{display:none}
+}
 </style>
 </head>
 <body>
@@ -61,5 +83,12 @@ figure{margin:20px 0}figure img{display:block;width:100%;height:auto}figcaption{
 </nav>
 {%- endif %}
 </main>
+<script>
+/* Closed answers do not print in every browser, so open them for printing and close them again afterwards. */
+(function(){var opened=[];
+addEventListener('beforeprint',function(){document.querySelectorAll('details:not([open])').forEach(function(d){d.open=true;opened.push(d)})});
+addEventListener('afterprint',function(){opened.forEach(function(d){d.open=false});opened=[]});
+})();
+</script>
 </body>
 </html>
