@@ -47,6 +47,18 @@ figure{margin:20px 0}figure img{display:block;width:100%;height:auto}figcaption{
 .pn a{line-height:1.35;text-decoration:none}.pn b{font-weight:600}.pn a:hover b{text-decoration:underline}
 .pn span{display:block;margin-bottom:2px;font-size:.85rem;color:var(--soft)}
 .pn .next{grid-column:2;text-align:right}
+/* Site header, as on the home page and the Library */
+html{scroll-padding-top:90px}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.topin{max-width:1240px;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;letter-spacing:normal;word-spacing:normal;font-family:"Kumbh Sans",system-ui,sans-serif;line-height:1.3}
+.brand{text-decoration:none;font-weight:700;font-size:21px;line-height:1.15}
+.brand span{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.nav{display:flex;gap:2px;overflow-x:auto}
+.nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:6px;text-decoration:none;font-weight:600;font-size:16px}
+.nav a:hover{background:var(--lime)}
+.nav a[aria-current]{background:light-dark(#2d3d5f,#dce180);color:light-dark(#fff,#2d3d5f)}
+@media(max-width:600px){.nav{gap:0}.nav a{padding:0 5px;font-size:15px}.nav .home{display:none}}@media(max-width:380px){.nav a{font-size:14px}}
+.in{padding-top:28px}
 /* Reading settings and "On this page" */
 .rd{margin-left:auto}.rd summary{list-style:none;cursor:pointer;font-weight:600;padding:0 2px;border-bottom:1px solid currentColor}.rd summary::-webkit-details-marker{display:none}
 .rd[open]{flex-basis:100%;margin-left:0}
@@ -57,7 +69,7 @@ figure{margin:20px 0}figure img{display:block;width:100%;height:auto}figcaption{
 .rdp button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
 .toc{margin:0 0 28px;color:var(--soft)}
 .why{margin:-12px 0 24px;font-size:1.05rem}.hero{margin:-8px 0 20px}.hero img{max-height:33vh;object-fit:cover}.toc a{color:var(--ink)}.toc ol{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-wrap:wrap;gap:2px 18px}.toc li{margin:0}
-@media print{.rd,.toc{display:none}html,html[data-size]{font-size:11pt}html[data-easy] body{letter-spacing:normal;word-spacing:normal}}
+@media print{.rd,.toc,.top{display:none}html,html[data-size]{font-size:11pt}html[data-easy] body{letter-spacing:normal;word-spacing:normal}}
 /* Print (A4): no navigation, light colours, answers on a new page with the answers open. */
 @page{size:A4;margin:18mm 18mm 20mm;@bottom-center{content:counter(page);font:9pt "Kumbh Sans",system-ui,sans-serif;color:#555}}
 @media print{
@@ -83,9 +95,15 @@ summary::-webkit-details-marker{display:none}
 </style>
 </head>
 <body>
+{%- assign home = "/" | relative_url -%}{%- assign hgids = "myp1,myp2,myp3,myp4,myp5" | split: "," %}
+<header class="top"><div class="topin">
+  <a class="brand" href="{{ home }}">Science MYP 1–5<span>Haugesund International School · Servaas Winder</span></a>
+  <nav class="nav" aria-label="Grades">
+    <a class="home" href="{{ home }}">Home</a>{% for gid in hgids %}<a href="{{ home }}#{{ gid }}"{% if gid == page.gid %} aria-current="true"{% endif %}>{{ site.data[gid].grade }}</a>{% endfor %}<a href="{{ '/library/' | relative_url }}">Library</a>
+  </nav>
+</div></header>
 <main class="in">
-<div class="back"><a href="{{ site.baseurl }}/#{{ page.gid }}">← {{ page.grade }} week plan</a><a href="{{ site.baseurl }}/library/">Library</a>
-<details class="rd"><summary aria-label="Reading settings">Aa Reading settings</summary>
+<div class="back"><a href="{{ site.baseurl }}/#{{ page.gid }}">← {{ page.grade }} week plan</a><details class="rd"><summary aria-label="Reading settings">Aa Reading settings</summary>
 <div class="rdp">
 <div class="row" role="group" aria-label="Text size"><span class="lb">Text size</span><button data-k="size" data-v="">A</button><button data-k="size" data-v="2" style="font-size:1.15em">A</button><button data-k="size" data-v="3" style="font-size:1.3em">A</button></div>
 <div class="row" role="group" aria-label="Easier reading"><span class="lb">Easier reading</span><button data-k="easy" data-v="">Off</button><button data-k="easy" data-v="1">On</button></div>
