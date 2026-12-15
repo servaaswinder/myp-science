@@ -8,9 +8,9 @@ units:
     title: "Getting started"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
     lessons:
-      - {k: nos, t: "What is science? Lab safety", n: 2}
+      - {k: nos, t: "What is science? Lab safety", n: 2, ki: "materials/myp1/what-is-science-lab-safety"}
       - {k: nos, t: "Observing vs inferring", ki: "materials/myp1/observing-and-inferring"}
-      - {k: nos, t: "Measuring"}
+      - {k: nos, t: "Measuring", ki: "materials/myp1/measuring"}
       - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 3, f: "formative"}
   - kind: subj
     subject: "Earth science"
