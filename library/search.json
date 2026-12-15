@@ -1,0 +1,33 @@
+---
+permalink: /library/search.json
+---
+{%- comment -%}
+Search index for the Library page: one entry per explanation page with key (path without
+.md), title, grade, unit, topic names and the page text without HTML and figures.
+{%- endcomment -%}
+{%- assign mats = site.pages | where: "layout", "material" -%}
+{%- assign lib = site.data.library -%}
+[
+{%- for p in mats -%}
+{%- assign key = p.path | remove: ".md" -%}
+{%- assign probe = lib.pages[key] | join: "|" | prepend: "|" | append: "|" -%}
+{%- capture topics -%}
+  {%- for t in lib.topics -%}
+    {%- assign needle = "|" | append: t.name | append: "|" -%}
+    {%- if probe contains needle %} {{ t.name }}{% endif -%}
+    {%- for gname in t.groups -%}
+      {%- assign needle = "|" | append: gname | append: "|" -%}
+      {%- if probe contains needle %} {{ t.name }} {{ gname }}{% endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign parts = p.content | markdownify | split: "<svg" -%}
+{%- capture text -%}
+  {%- for part in parts -%}
+    {%- if forloop.first -%}{{ part }}{%- else -%}{{ part | append: " " | split: "</svg>" | last }}{%- endif %} {% endfor -%}
+{%- endcapture -%}
+{%- assign text = text | replace: "</td>", " · </td>" | replace: "</th>", " · </th>" | replace: "</h2>", " · </h2>" | replace: "</h3>", " · </h3>" | replace: "</h4>", " · </h4>" | replace: "</summary>", " · </summary>" | strip_html | replace: "&nbsp;", " " | replace: "&lt;", "<" | replace: "&gt;", ">" | replace: "&quot;", '"' | replace: "&#39;", "'" | replace: "&amp;", "&" | normalize_whitespace | strip -%}
+{%- unless forloop.first %},{% endunless %}
+{"k":{{ key | jsonify }},"t":{{ p.title | jsonify }},"g":{{ p.grade | jsonify }},"u":{{ p.unit | jsonify }},"p":{{ topics | strip | jsonify }},"x":{{ text | jsonify }}}
+{%- endfor %}
+]

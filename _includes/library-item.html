@@ -1,0 +1,2 @@
+{%- comment -%}One page in a Library list. Use: {% include library-item.html p=page_object grade=true %}{%- endcomment -%}
+<li data-k="{{ include.p.path | remove: '.md' }}" data-g="{{ include.p.grade }}"><a href="{{ include.p.url | relative_url }}"><span class="r"><span class="t">{{ include.p.title | escape_once }}</span>{% if include.grade %}<span class="g">{{ include.p.grade }}</span>{% endif %}</span></a></li>

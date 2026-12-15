@@ -10,33 +10,151 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script>
+/* Reading settings (text size, easier reading, font), saved in this browser for all pages. */
+try{var rs=JSON.parse(localStorage.getItem('reading')||'{}');var de=document.documentElement;if(rs.size)de.dataset.size=rs.size;if(rs.easy)de.dataset.easy='1';if(rs.font)de.dataset.font=rs.font}catch(e){}
+</script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#141b2a);--ink:light-dark(#2d3d5f,#e7ebf4);--soft:light-dark(#56617d,#a9b3c8);--line:light-dark(#d6dce8,#2f3b54);--lime:light-dark(#f1f3cc,#20261a)}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Kumbh Sans",system-ui,sans-serif}
+@font-face{font-family:"OpenDyslexic";src:url("{{ site.baseurl }}/assets/fonts/opendyslexic/opendyslexic-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"OpenDyslexic";src:url("{{ site.baseurl }}/assets/fonts/opendyslexic/opendyslexic-latin-700-normal.woff2") format("woff2");font-weight:600 700;font-display:swap}
+html{font-size:18px}html[data-size="2"]{font-size:21px}html[data-size="3"]{font-size:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "Kumbh Sans",system-ui,sans-serif}
+html[data-font=od] body{font-family:"OpenDyslexic","Kumbh Sans",sans-serif;line-height:1.7}
+html[data-easy] body{letter-spacing:.08em;word-spacing:.18em;line-height:1.85}
+html[data-easy]{--bg:light-dark(#fbf7e9,#141b2a)}
+html[data-easy] .in p,html[data-easy] .in li{margin-bottom:.9em}
 .in{max-width:44rem;margin:0 auto;padding:20px 20px 72px}
 a{color:inherit}
-.back{font-size:15px;margin:0 0 28px}
-.meta{color:var(--soft);font-size:15px;margin:0}
+.back{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 28px;font-size:.85rem;margin:0 0 28px}
+.meta{color:var(--soft);font-size:.85rem;margin:0}
 h1{font-size:clamp(30px,6vw,44px);line-height:1.1;margin:4px 0 28px}
-h2{font-size:24px;margin:44px 0 12px;padding-top:14px;border-top:2px solid var(--ink)}
-h3{font-size:18px;margin:28px 0 6px}
+h2{font-size:1.35rem;margin:44px 0 12px;padding-top:14px;border-top:2px solid var(--ink)}
+h3{font-size:1.05rem;margin:28px 0 6px}
 ul,ol{padding-left:1.3em}ol ol{list-style:lower-alpha}li{margin:.3em 0}
-table{border-collapse:collapse;width:100%;margin:12px 0;font-size:16px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.92rem}
 th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
 th{border-bottom:2px solid var(--ink)}
+.in{overflow-wrap:anywhere}
+.toc{font-size:.88rem;line-height:1.4}.toc li{margin:0 0 4px}
 .key{background:var(--lime);padding:14px 18px;margin:16px 0}
-.key p{margin:0}
+.key p{margin:0}.key p+p{margin-top:.6em}
+.eg{margin:12px 0 12px 1.4em}
 details{margin-top:28px;border-top:1px solid var(--line);padding-top:12px}
 summary{cursor:pointer;font-weight:600}
-@media print{.back{display:none}details{display:block}details>*{display:block}}
+figure{margin:20px 0}figure img{display:block;width:100%;height:auto}figcaption{color:var(--soft);font-size:.82rem;margin-top:6px}
+.pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:56px;padding-top:14px;border-top:2px solid var(--ink)}
+.pn a{line-height:1.35;text-decoration:none}.pn b{font-weight:600}.pn a:hover b{text-decoration:underline}
+.pn span{display:block;margin-bottom:2px;font-size:.85rem;color:var(--soft)}
+.pn .next{grid-column:2;text-align:right}
+/* Site header, as on the home page and the Library */
+html{scroll-padding-top:90px}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.topin{max-width:1240px;margin-inline:auto;display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;letter-spacing:normal;word-spacing:normal;font-family:"Kumbh Sans",system-ui,sans-serif;line-height:1.3}
+.brand{text-decoration:none;font-weight:700;font-size:21px;line-height:1.15}
+.brand span{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.nav{display:flex;gap:2px;overflow-x:auto}
+.nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:6px;text-decoration:none;font-weight:600;font-size:16px}
+.nav a:hover{background:var(--lime)}
+.nav a[aria-current]{background:light-dark(#2d3d5f,#dce180);color:light-dark(#fff,#2d3d5f)}
+@media(max-width:600px){.nav{gap:0}.nav a{padding:0 5px;font-size:15px}.nav .home{display:none}}@media(max-width:380px){.nav a{font-size:14px}}
+.in{padding-top:28px}
+/* Reading settings and "On this page" */
+.rd{margin-left:auto}.rd summary{list-style:none;cursor:pointer;font-weight:600;padding:0 2px;border-bottom:1px solid currentColor}.rd summary::-webkit-details-marker{display:none}
+.rd[open]{flex-basis:100%;margin-left:0}
+.rd details,.rd{border:0;margin-top:0;padding-top:0}
+.rdp{display:grid;gap:10px;margin:12px 0 4px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rdp .row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}.rdp .lb{min-width:7.5em;color:var(--soft)}
+.rdp button{font:inherit;color:inherit;background:none;border:1px solid var(--line);padding:4px 12px;cursor:pointer}
+.rdp button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.toc{margin:0 0 28px;color:var(--soft)}
+.why{margin:-12px 0 24px;font-size:1.05rem}.hero{margin:-8px 0 20px}.hero img{max-height:33vh;object-fit:cover}.toc a{color:var(--ink)}.toc ol{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-wrap:wrap;gap:2px 18px}.toc li{margin:0}
+@media print{.rd,.toc,.top{display:none}html,html[data-size]{font-size:11pt}html[data-easy] body{letter-spacing:normal;word-spacing:normal}}
+/* Print (A4): no navigation, light colours, answers on a new page with the answers open. */
+@page{size:A4;margin:18mm 18mm 20mm;@bottom-center{content:counter(page);font:9pt "Kumbh Sans",system-ui,sans-serif;color:#555}}
+@media print{
+:root{color-scheme:light;--bg:#fff;--ink:#000;--soft:#444;--line:#999;--lime:#fff}
+body{font-size:11pt;line-height:1.45}
+.in{max-width:none;padding:0}
+.back,.pn{display:none}
+a{text-decoration:none}
+.meta,figcaption{font-size:9.5pt}
+h1{font-size:24pt;margin:2pt 0 14pt}
+h2{font-size:15pt;margin:20pt 0 8pt;padding-top:8pt;border-top-width:1.5pt}
+h3{font-size:12pt;margin:14pt 0 4pt}
+table{font-size:10.5pt}th,td{padding:4pt 6pt}
+.key{border:1pt solid #000;padding:8pt 12pt}
+p,li{orphans:3;widows:3}
+h1,h2,h3,summary{break-after:avoid}
+figure,svg,img,table,tr,.key,main div,blockquote,ol ol,ol>li{break-inside:avoid}
+details{display:block;break-before:page;margin:0;padding:0;border:0}
+details::details-content{display:block;content-visibility:visible}
+summary{display:block;list-style:none;font-size:15pt;font-weight:700;padding-top:8pt;border-top:1.5pt solid #000;margin-bottom:8pt}
+summary::-webkit-details-marker{display:none}
+}
 </style>
 </head>
 <body>
+{%- assign home = "/" | relative_url -%}{%- assign hgids = "myp1,myp2,myp3,myp4,myp5" | split: "," %}
+<header class="top"><div class="topin">
+  <a class="brand" href="{{ home }}">Science MYP 1–5<span>Haugesund International School · Servaas Winder</span></a>
+  <nav class="nav" aria-label="Grades">
+    <a class="home" href="{{ home }}">Home</a>{% for gid in hgids %}<a href="{{ home }}#{{ gid }}"{% if gid == page.gid %} aria-current="true"{% endif %}>{{ site.data[gid].grade }}</a>{% endfor %}<a href="{{ '/library/' | relative_url }}">Library</a>
+  </nav>
+</div></header>
 <main class="in">
-<p class="back"><a href="{{ site.baseurl }}/#{{ page.gid }}">← {{ page.grade }} week plan</a></p>
+<div class="back"><a href="{{ site.baseurl }}/#{{ page.gid }}">← {{ page.grade }} week plan</a><details class="rd"><summary aria-label="Reading settings">Aa Reading settings</summary>
+<div class="rdp">
+<div class="row" role="group" aria-label="Text size"><span class="lb">Text size</span><button data-k="size" data-v="">A</button><button data-k="size" data-v="2" style="font-size:1.15em">A</button><button data-k="size" data-v="3" style="font-size:1.3em">A</button></div>
+<div class="row" role="group" aria-label="Easier reading"><span class="lb">Easier reading</span><button data-k="easy" data-v="">Off</button><button data-k="easy" data-v="1">On</button></div>
+<div class="row" role="group" aria-label="Font"><span class="lb">Font</span><button data-k="font" data-v="">Kumbh Sans</button><button data-k="font" data-v="od" style="font-family:OpenDyslexic">OpenDyslexic</button></div>
+</div></details></div>
 <p class="meta">{{ page.grade }} · {{ page.unit }}</p>
 <h1>{{ page.title }}</h1>
+{%- if page.photo %}
+<figure class="hero"><img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt | escape }}">{% if page.photo_caption %}<figcaption>{{ page.photo_caption }}</figcaption>{% endif %}</figure>
+{%- endif %}
+{%- if page.why %}
+<p class="why"><b>Why learn this?</b> {{ page.why }}</p>
+{%- endif %}
 {{ content }}
+{%- comment -%} Previous and next page of the same grade, in the order of the week plan. {%- endcomment -%}
+{%- include grade-pages.html gid=page.gid -%}
+{%- assign pn_prev = nil -%}{%- assign pn_next = nil -%}{%- assign pn_found = false -%}
+{%- for pn_path in gp_paths -%}
+  {%- assign pn_p = gp_all | where: "path", pn_path | first -%}
+  {%- if pn_p.gid == page.gid -%}
+    {%- if pn_found -%}{%- assign pn_next = pn_p -%}{%- break -%}
+    {%- elsif pn_path == page.path -%}{%- assign pn_found = true -%}
+    {%- else -%}{%- assign pn_prev = pn_p -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- unless pn_found -%}{%- assign pn_prev = nil -%}{%- endunless -%}
+{%- if pn_prev or pn_next %}
+<nav class="pn" aria-label="More {{ page.grade }} pages">
+{%- if pn_prev %}<a class="prev" href="{{ pn_prev.url | relative_url }}" rel="prev"><span>← Previous</span><b>{{ pn_prev.title }}</b></a>{% endif -%}
+{%- if pn_next %}<a class="next" href="{{ pn_next.url | relative_url }}" rel="next"><span>Next →</span><b>{{ pn_next.title }}</b></a>{% endif %}
+</nav>
+{%- endif %}
 </main>
+<script>
+/* Reading settings */
+(function(){var de=document.documentElement,keys={size:'size',easy:'easy',font:'font'};
+function cur(){return{size:de.dataset.size||'',easy:de.dataset.easy||'',font:de.dataset.font||''}}
+function show(){var c=cur();document.querySelectorAll('.rdp button').forEach(function(b){b.setAttribute('aria-pressed',String(c[b.dataset.k]===b.dataset.v))})}
+document.querySelectorAll('.rdp button').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k,v=b.dataset.v;if(v)de.dataset[k]=v;else delete de.dataset[k];try{localStorage.setItem('reading',JSON.stringify(cur()))}catch(e){}show()})});show();
+/* On this page: the section headings, when there are three or more */
+var hs=[],cyu=false;document.querySelectorAll('main h2[id], main h3[id]').forEach(function(h){if(h.tagName==='H2'){if(/check your understanding/i.test(h.textContent)){hs.push(h);cyu=true}}else if(!cyu)hs.push(h)});var h1=document.querySelector('main h1');
+if(hs.length>=3&&h1){var nav=document.createElement('nav');nav.className='toc';nav.setAttribute('aria-label','On this page');
+nav.innerHTML='On this page<ol>'+hs.map(function(h){return '<li><a href="#'+h.id+'">'+h.textContent.replace(/[<&]/g,'')+'</a></li>'}).join('')+'</ol>';(document.querySelector('main .why')||document.querySelector('main .hero')||h1).after(nav)}
+})();
+</script>
+<script>
+/* Closed answers do not print in every browser, so open them for printing and close them again afterwards. */
+(function(){var opened=[];
+addEventListener('beforeprint',function(){document.querySelectorAll('details:not([open])').forEach(function(d){d.open=true;opened.push(d)})});
+addEventListener('afterprint',function(){opened.forEach(function(d){d.open=false});opened=[]});
+})();
+</script>
 </body>
 </html>
