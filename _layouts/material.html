@@ -27,7 +27,7 @@ html[data-easy] .in p,html[data-easy] .in li{margin-bottom:.9em}
 .in{max-width:44rem;margin:0 auto;padding:20px 20px 72px}
 a{color:inherit}
 .back{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 28px;font-size:.85rem;margin:0 0 28px}
-.meta{color:var(--soft);font-size:.85rem;margin:0}
+.meta{color:var(--soft);font-size:.85rem;margin:0}.crumbs a{color:var(--soft)}
 h1{font-size:clamp(30px,6vw,44px);line-height:1.1;margin:4px 0 28px}
 h2{font-size:1.35rem;margin:44px 0 12px;padding-top:14px;border-top:2px solid var(--ink)}
 h3{font-size:1.05rem;margin:28px 0 6px}
@@ -103,13 +103,13 @@ summary::-webkit-details-marker{display:none}
   </nav>
 </div></header>
 <main class="in">
-<div class="back"><a href="{{ site.baseurl }}/#{{ page.gid }}">← {{ page.grade }} week plan</a><details class="rd"><summary aria-label="Reading settings">Aa Reading settings</summary>
+<div class="back"><a class="bk" href="{{ site.baseurl }}/library/" hidden>← Back</a><details class="rd"><summary aria-label="Reading settings">Aa Reading settings</summary>
 <div class="rdp">
 <div class="row" role="group" aria-label="Text size"><span class="lb">Text size</span><button data-k="size" data-v="">A</button><button data-k="size" data-v="2" style="font-size:1.15em">A</button><button data-k="size" data-v="3" style="font-size:1.3em">A</button></div>
 <div class="row" role="group" aria-label="Easier reading"><span class="lb">Easier reading</span><button data-k="easy" data-v="">Off</button><button data-k="easy" data-v="1">On</button></div>
 <div class="row" role="group" aria-label="Font"><span class="lb">Font</span><button data-k="font" data-v="">Kumbh Sans</button><button data-k="font" data-v="od" style="font-family:OpenDyslexic">OpenDyslexic</button></div>
 </div></details></div>
-<p class="meta">{{ page.grade }} · {{ page.unit }}</p>
+<nav class="meta crumbs" aria-label="Breadcrumb"><a href="{{ site.baseurl }}/#{{ page.gid }}">{{ page.grade }}</a> › <a href="{{ site.baseurl }}/library/#{{ page.gid }}">Library</a> › <a href="{{ site.baseurl }}/library/#{{ page.gid }}-{{ page.unit | slugify }}">{{ page.unit }}</a></nav>
 <h1>{{ page.title }}</h1>
 {%- if page.photo %}
 <figure class="hero"><img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt | escape }}">{% if page.photo_caption %}<figcaption>{{ page.photo_caption }}</figcaption>{% endif %}</figure>
@@ -137,6 +137,19 @@ summary::-webkit-details-marker{display:none}
 </nav>
 {%- endif %}
 </main>
+<script>
+/* Back link: follows the route the pupil came by (?from=library or ?from=myp1-l5). */
+(function(){var f=new URLSearchParams(location.search).get('from')||'',b=document.querySelector('.bk'),base='{{ site.baseurl }}/',lib=base+'library/';
+var ref='';try{var r=new URL(document.referrer);if(r.origin===location.origin)ref=r.pathname}catch(e){}
+if(!f&&ref===lib)f='library';
+if(f==='library'){b.href=ref===lib?document.referrer:lib;b.textContent='← Back to the Library'}
+else if(/^myp[1-5]-l\d+$/.test(f)){b.href=base+'#'+f;b.textContent='← Back to the lesson'}
+else return;
+b.hidden=false;
+b.addEventListener('click',function(e){if((f==='library'&&ref===lib)||(f!=='library'&&ref===base)){e.preventDefault();history.back()}});
+if(f==='library')document.querySelectorAll('.pn a').forEach(function(a){a.href+= '?from=library'});
+})();
+</script>
 <script>
 /* Reading settings */
 (function(){var de=document.documentElement,keys={size:'size',easy:'easy',font:'font'};

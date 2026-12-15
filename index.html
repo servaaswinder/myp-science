@@ -427,7 +427,7 @@ function lmat(g,l){
   if(l.k==='prac')return a('Practical sheet')+'<button class="btn" data-go="lab">What goes in your lab report</button>'+a('Hand in through Toddle ↗');
   if(l.k==='d')return l.p&&l.p.startsWith('1/')?a('Criterion D task sheet')+'<span class="soft">Start searching in class and go on at home. You write the task in class next lesson.</span>':a('Criterion D task sheet')+a('Hand in through Toddle ↗');
   if(l.k==='oip')return a('Open investigation guide')+a('Hand in through Toddle ↗');
-  if(l.k==='nos')return l.ki?'<a class="btn" href="'+esc(l.ki)+'">Key ideas and practice: '+esc(l.s)+'</a>':a('Key ideas: '+l.s);
+  if(l.k==='nos')return l.ki?'<a class="btn" href="'+esc(l.ki)+'?from='+gid(g)+'-l'+l.n+'">Key ideas and practice: '+esc(l.s)+'</a>':a('Key ideas: '+l.s);
   return '<span class="soft">No new material. Catch up, or try the next level of Check your understanding.</span>';
 }
 function openL(i,sc){

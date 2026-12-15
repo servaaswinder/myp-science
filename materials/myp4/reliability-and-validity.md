@@ -36,7 +36,7 @@ A balance that always shows 2.0 g too much is the top-right target, since every 
 
 ### Worked example: rusting nails
 
-A group investigates: *How does the concentration of salt water affect how fast iron nails rust?* Their method has four problems.
+A group investigates: “How does the concentration of salt water affect how fast iron nails rust?” Their method has four problems.
 
 | Problem | Validity or reliability? | Fix |
 |---|---|---|
@@ -49,7 +49,7 @@ A group investigates: *How does the concentration of salt water affect how fast 
 
 ### Basic
 
-1. Which word fits each sentence: *valid* or *reliable*?
+1. Which word fits each sentence: **valid** or **reliable**?
     1. You repeat the test three times and get nearly the same result each time.
     2. Only the independent variable changes; everything else stays the same.
     3. The method measures what the research question is about.
