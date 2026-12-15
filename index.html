@@ -295,7 +295,9 @@ const txt=l=>{
 const cls=l=>l.k==='test'?'test':l.k==='d'?'d':l.sub;
 const today=new Date();today.setHours(12);
 const CUR=(()=>{const w=Math.floor((today-mon(1))/(7*864e5))+1;return w>=1&&w<=25?w:null})();
-let shown=CUR&&!HOL[CUR]?CUR:2;
+const WKND=today.getDay()===0||today.getDay()===6;
+let shown=CUR?(WKND&&CUR<25?CUR+1:CUR):today<mon(1)?1:25;
+while(HOL[shown]&&shown<25)shown++;
 
 /* home */
 const gid=g=>g.replace(' ','').toLowerCase();
@@ -336,7 +338,7 @@ function nowUnit(g,w){const l=(M[g].byW[w]||[])[0];if(!l)return HOL[w]?HOL[w]:'N
 function homeWeek(){
   document.getElementById('wkt').innerHTML=weekTable(shown);document.getElementById('cu').innerHTML=coming(shown);
   document.getElementById('wkh').textContent='Week '+shown+' · '+wr(shown);
-  document.getElementById('wkl').textContent=CUR===shown?'This week':CUR?'Week '+shown:'First full week of the semester';
+  document.getElementById('wkl').textContent=CUR===shown?'This week':CUR&&shown===CUR+1?'Next week':shown===1&&!CUR?'First week of the semester':'Week '+shown;
   document.getElementById('prev').disabled=shown<=1;document.getElementById('next').disabled=shown>=25;
   document.querySelectorAll('.gl small').forEach((s,i)=>s.textContent='Week '+shown+': '+nowUnit(G[i],shown));
 }
