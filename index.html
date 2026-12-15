@@ -6,7 +6,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Science MYP 1–5</title>
-<meta name="claude:search" content="Mock-up of a teacher's science website for MYP 1 to 5: a weekly overview of lessons per grade, unit pages with statement of inquiry, concepts, global context and inquiry questions, week-by-week lesson tables with materials menus, an overview of assessment criteria A to D and a growing lab report checklist. White, navy and pale lime fields with Kumbh Sans type.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="claude:search" content="Planning site of a teacher's science website for MYP 1 to 5: a weekly overview of lessons per grade, unit pages with statement of inquiry, concepts, global context and inquiry questions, week-by-week lesson tables with materials menus, an overview of assessment criteria A to D and a growing lab report checklist. White, navy and pale lime fields with Kumbh Sans type.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -237,7 +240,7 @@ for(const g of G){
   const f=SRC['myp'+g.slice(4)],lessons=[],units=[];FR[g]=[];
   f.units.forEach(u=>{
     const ls=[];
-    u.lessons.forEach(it=>{const n=it.n||1;for(let i=1;i<=n;i++){lessons.push([0,it.t,it.k,it.f||'',n>1&&['prac','oip','d'].includes(it.k)?i+'/'+n:'']);ls.push(lessons.length)}});
+    u.lessons.forEach(it=>{const n=it.n||1;for(let i=1;i<=n;i++){lessons.push([0,it.t,it.k,it.f||'',n>1&&['prac','oip','d'].includes(it.k)?i+'/'+n:'',it.ki||'']);ls.push(lessons.length)}});
     if(u.kind==='subj')FR[g].push([u.title,u.key_concept,u.related_concepts,u.global_context,u.soi,[u.questions.factual,u.questions.conceptual,u.questions.debatable],u.exploration,u.atl,u.status]);
     else if(u.kind==='start')START[g]=[u.title,u.text];else END[g]=[u.title,u.text];
     const nt=u.lessons.filter(x=>x.k==='test').reduce((a,x)=>a+(x.n||1),0);
@@ -262,7 +265,7 @@ const M={};
 for(const g of G){
   const gd=DATA.grades[g],uo={};
   gd.units.forEach((u,i)=>u.ls.forEach(n=>uo[n]=i));
-  const ls=gd.lessons.map((l,i)=>({n:i+1,w:l[0],s:l[1],k:l[2],f:l[3],p:l[4],u:uo[i+1]}));
+  const ls=gd.lessons.map((l,i)=>({n:i+1,w:l[0],s:l[1],k:l[2],f:l[3],p:l[4],ki:l[5],u:uo[i+1]}));
   const byW={};ls.forEach(l=>(byW[l.w]=byW[l.w]||[]).push(l));
   for(const w in byW){const pos=TT[g].map((d,i)=>i).filter(i=>!closed(+w,TT[g][i]));byW[w].forEach((l,j)=>{l.c=pos[j];l.d=TT[g][pos[j]]})}
   const units=gd.units.map((u,i)=>{
@@ -420,7 +423,7 @@ function lmat(g,l){
   if(l.k==='prac')return a('Practical sheet')+'<button class="btn" data-go="lab">What goes in your lab report</button>'+a('Hand in through Toddle ↗');
   if(l.k==='d')return l.p&&l.p.startsWith('1/')?a('Criterion D task sheet')+'<span class="soft">Start searching in class and go on at home. You write the task in class next lesson.</span>':a('Criterion D task sheet')+a('Hand in through Toddle ↗');
   if(l.k==='oip')return a('Open investigation guide')+a('Hand in through Toddle ↗');
-  if(l.k==='nos')return a('Key ideas: '+l.s);
+  if(l.k==='nos')return l.ki?'<a class="btn" href="'+esc(l.ki)+'">Key ideas and practice: '+esc(l.s)+'</a>':a('Key ideas: '+l.s);
   return '<span class="soft">No new material. Catch up, or try the next level of Check your understanding.</span>';
 }
 function openL(i,sc){

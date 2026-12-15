@@ -8,9 +8,9 @@ units:
     title: "Getting started"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
     lessons:
-      - {k: nos, t: "Reliability and validity"}
-      - {k: nos, t: "Uncertainties"}
-      - {k: nos, t: "Structure of a lab report"}
+      - {k: nos, t: "Reliability and validity", ki: "materials/myp4/reliability-and-validity"}
+      - {k: nos, t: "Uncertainties", ki: "materials/myp4/uncertainties"}
+      - {k: nos, t: "Structure of a lab report", ki: "materials/myp4/structure-of-a-lab-report"}
   - kind: subj
     subject: "Chemistry"
     title: "Reactions and Bonding 2"
