@@ -25,6 +25,8 @@ A friend walks into the classroom. What do you notice, and what do you think?
 
 You can see wet hair. You cannot see the rain: that is your idea. Someone else may think she comes from the swimming pool. Who is right? Look out of the window. A new observation helps you choose.
 
+“She is tired” sounds like an observation. But you only see that she yawns. Tired is your idea, so it is an inference.
+
 In a lab report you keep the two apart. First you write what you observed. Then you write what you think it means.
 
 ## Check your understanding

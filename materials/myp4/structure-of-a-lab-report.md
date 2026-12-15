@@ -14,11 +14,11 @@ A lab report has seven parts, always in this order: research question, hypothesi
 In MYP 4 it is not enough to *state* what happened. You **explain** it with theory, and you **evaluate** how far your results can be trusted.
 </div>
 
-The order follows the reader, who first wants to know what you set out to find and what you expected, then how you tested it, and finally what you found and what it means. Below, each part is written out for one investigation: magnesium ribbon reacting with hydrochloric acid.
+The order follows the reader. A reader first wants to know what you set out to find and what you expected. Then comes how you tested it, and finally what you found and what it means. Below, each part is written out for one investigation: magnesium ribbon reacting with hydrochloric acid.
 
 ### 1. A research question with background theory
 
-The question names both variables and the range you will test. The background gives the science that a reader needs for the rest of the report.
+The question names both variables and the values you will test. The background gives the science that a reader needs for the rest of the report.
 
 > How does the concentration of hydrochloric acid (0.5 to 2.0 mol/dm³) affect the time a 3.0 cm piece of magnesium ribbon takes to react completely? Magnesium reacts with the acid and forms magnesium chloride and hydrogen gas. Particles only react when they collide with enough energy.
 {: .eg}
@@ -27,14 +27,14 @@ The question names both variables and the range you will test. The background gi
 
 This is a prediction with a reason, and the reason comes from your background theory.
 
-> If the concentration is higher, the ribbon will react in less time, because the same volume of acid contains more acid particles, so they collide with the magnesium more often.
+> If the concentration is higher, the ribbon will react in less time. The same volume of acid then contains more acid particles, so they collide with the magnesium more often.
 {: .eg}
 
 ### 3. Variables: why and how you control them
 
-In earlier years a list of controlled variables was enough. Now each one needs a *why* (what would it do to the result?) and a *how* (which instrument, which value?).
+In earlier years a list of [control variables]({{ site.baseurl }}/materials/myp3/research-questions-and-hypotheses) was enough. Now each one needs a *why* (what would it do to the result?) and a *how* (which instrument, which value?).
 
-> Independent: the concentration (0.5, 1.0, 1.5 and 2.0 mol/dm³). Dependent: the time until the ribbon has disappeared, with a stopwatch. Controlled: the length of the ribbon, 3.0 cm measured with a ruler, because a longer piece takes longer to react. Also the temperature of the acid, checked with a thermometer and kept at room temperature, because warmer acid reacts faster.
+> Independent: the concentration (0.5, 1.0, 1.5 and 2.0 mol/dm³). Dependent: the time until the ribbon has disappeared, with a stopwatch. Control variables: the length of the ribbon, 3.0 cm measured with a ruler, because a longer piece takes longer to react. Also the temperature of the acid, checked with a thermometer and kept at room temperature, because warmer acid reacts faster.
 {: .eg}
 
 ### 4. A method you design on your own
@@ -43,7 +43,7 @@ Write numbered steps that another group could follow from the report alone. They
 
 ### 5. Processed data with uncertainties
 
-Raw measurements are not processed data. Give the means with their uncertainties in a table with units in the headings, and usually draw a graph as well.
+Raw measurements are not processed data. Give the means with their [uncertainties]({{ site.baseurl }}/materials/myp4/uncertainties) in a table with units in the headings, and usually draw a graph as well.
 
 | Concentration (mol/dm³) | Mean time (s) |
 |---|---|
@@ -58,14 +58,14 @@ Raw measurements are not processed data. Give the means with their uncertainties
 
 Answer the research question with numbers from your data, then explain the pattern with the theory from part 1.
 
-> As the concentration rose from 0.5 to 2.0 mol/dm³, the time fell from 152 ± 6 s to 37 ± 2 s. Doubling the concentration roughly halved the time. None of the ranges overlap, so each step is a real difference. With twice as many acid particles in the same volume, there are about twice as many collisions with the magnesium each second.
+> As the concentration rose from 0.5 to 2.0 mol/dm³, the time fell from 152 ± 6 s to 37 ± 2 s. Doubling the concentration roughly halved the time. None of these results overlap, so each step is a real difference. With twice as many acid particles in the same volume, there are about twice as many collisions with the magnesium each second.
 {: .eg}
 
 ### 7. An evaluation of hypothesis and method, with improvements and extensions
 
 The evaluation looks back twice. Was the hypothesis supported? And what in the method weakened the results, and how would you improve it? “It went well” evaluates nothing. An extension is a new question that you could investigate next.
 
-> The hypothesis is supported. The reaction gives off heat, so the strongest acid warmed up during the test and part of the speed-up may come from that. A water bath would keep the temperature steady. Extension: investigate how the temperature of the acid affects the same reaction.
+> The hypothesis is supported. The reaction gives off heat, so the strongest acid warmed up during the test. Part of the speed-up may come from that. A water bath would keep the temperature steady. Extension: investigate how the temperature of the acid affects the same reaction.
 {: .eg}
 
 ## Check your understanding
@@ -82,7 +82,7 @@ The evaluation looks back twice. Was the hypothesis supported? And what in the m
 
 {:start="3"}
 3. Improve this hypothesis to MYP 4 level: “I think hot water dissolves sugar faster because it is hot.”
-4. A group investigates how the concentration of acid affects the time marble chips take to react. Under *Variables* they write: “Controlled: same temperature.” Rewrite this so that it explains why and how the temperature is controlled.
+4. A group investigates how the concentration of acid affects the time marble chips take to react. Under *Variables* they write: “Control variables: same temperature.” Rewrite this so that it explains why and how the temperature is controlled.
 5. A method says: “Put some magnesium in acid and time the reaction.” Name four things that another group would need to know before they could repeat it.
 6. An evaluation says: “Our results were good, so our method was fine.” Explain why this is not an evaluation at MYP 4 level.
 
@@ -104,11 +104,11 @@ The evaluation looks back twice. Was the hypothesis supported? And what in the m
 <summary>Answers</summary>
 
 1. Research question, hypothesis, variables, method, processed data, conclusion, evaluation.
-2. a. Evaluation (an improvement). b. Hypothesis. c. Variables (a controlled variable, with why and how).
+2. a. Evaluation (an improvement). b. Hypothesis. c. Variables (a control variable, with why and how).
 3. For example: “If the water is warmer, the sugar will dissolve faster, because water particles move faster at a higher temperature. They hit the sugar crystal more often and with more energy, so sugar particles break away from the crystal more quickly.”
 4. For example: “Temperature of the acid: kept at room temperature (about 20 °C) and measured with a thermometer before each test, because warmer acid reacts faster and would shorten the time even at the same concentration.”
 5. For example: the volume and the concentration of the acid, the length (or mass) of the magnesium, when to start and stop the stopwatch, the number of repeats, and the safety measures.
 6. It does not look at the hypothesis at all, and it gives no evidence that the method worked: were the repeats close together, were there anomalous results, what could have gone wrong? It also suggests no improvement and no extension.
-7. Conclusion: as the temperature rose from 20 to 50 °C, the time to collect 50 mL of gas fell from 96 ± 4 s to 14 ± 2 s, so the reaction got faster. Every 10 °C step roughly halved the time, and none of the ranges overlap. At a higher temperature the particles move faster, so they collide more often and a larger share of the collisions has enough energy to react. Evaluation: for example, the acid at 50 °C cools during the test, so a water bath would improve the method; marble chips differ in size, so use the same mass of chips of a similar size. Extension: test smaller steps (for example every 5 °C) or the effect of chip size.
+7. Conclusion: as the temperature rose from 20 to 50 °C, the time to collect 50 mL of gas fell from 96 ± 4 s to 14 ± 2 s, so the reaction got faster. Every 10 °C step roughly halved the time, and none of the results overlap. At a higher temperature the particles move faster, so they collide more often and a larger share of the collisions has enough energy to react. Evaluation: for example, the acid at 50 °C cools during the test, so a water bath would improve the method; marble chips differ in size, so use the same mass of chips of a similar size. Extension: test smaller steps (for example every 5 °C) or the effect of chip size.
 
 </details>

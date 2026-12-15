@@ -8,14 +8,13 @@ unit: Getting started
 
 ## Key ideas
 
+This page has two parts: what science is, and how you stay safe in the lab.
+
+### What is science?
+
 <div class="key" markdown="1">
 A **science question** is a question you can answer by observing or measuring. Everyone who checks gets the same answer.
-
-A **hazard** is something that can hurt you, like a flame, hot water or broken glass.
-{: style="margin-top:.7em"}
 </div>
-
-### Science questions
 
 Science finds answers about the world. It does that in two ways. Observing is noticing things carefully: you look, listen, smell or feel. Measuring gives you a number with a unit, like 12 cm. Counting is measuring too.
 
@@ -30,7 +29,11 @@ You can often turn a question like that into a science question. Say exactly wha
 
 In a lab report, your science question is called the **research question**.
 
-### Staying safe in the lab
+### Lab safety
+
+<div class="key" markdown="1">
+A **hazard** is something that can hurt you, like a flame, hot water or broken glass.
+</div>
 
 Most lab rules protect your eyes, your skin and your hair.
 
@@ -53,15 +56,15 @@ Did you get hurt anyway? Tell your teacher at once, and do this:
 
 ### A safety plan
 
-Before a practical, you find the hazards and plan how to stay safe. This is a plan for heating water in a glass beaker.
+Before a practical, you find the hazards and plan how to stay safe. This is a plan for mixing vinegar and baking soda in a cup. The mix makes a lot of foam.
 
-<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="90 20 340 270" font-size="16" fill="currentColor" role="img" aria-label="Drawing of a glass beaker with water and a thermometer on a tripod, above the flame of a burner. Labels: thermometer, glass, hot water, flame." style="display:block;width:100%;max-width:380px;height:auto;margin:16px 0"><line x1="95" y1="280" x2="425" y2="280" stroke="currentColor" stroke-width="1.5"/><rect x="150" y="270" width="60" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="172" y="202" width="16" height="68" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M180,200 C166,186 173,170 180,156 C187,170 194,186 180,200 Z" fill-opacity="0.2" stroke="currentColor" stroke-width="1.5"/><line x1="118" y1="150" x2="242" y2="150" stroke="currentColor" stroke-width="2.5"/><line x1="124" y1="150" x2="110" y2="280" stroke="currentColor" stroke-width="1.5"/><line x1="236" y1="150" x2="250" y2="280" stroke="currentColor" stroke-width="1.5"/><rect x="145" y="96" width="70" height="51" fill-opacity="0.13"/><path d="M142,64 L145,69 L145,147 L215,147 L215,69 L218,64" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="145" y1="96" x2="215" y2="96" stroke="currentColor" stroke-width="1"/><rect x="191" y="34" width="5" height="98" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="193.5" cy="134" r="4"/><line x1="216" y1="80" x2="292" y2="80" stroke="currentColor" stroke-width="0.8"/><text x="298" y="85">glass</text><line x1="206" y1="122" x2="292" y2="122" stroke="currentColor" stroke-width="0.8"/><text x="298" y="127">hot water</text><line x1="188" y1="180" x2="292" y2="180" stroke="currentColor" stroke-width="0.8"/><text x="298" y="185">flame</text><line x1="191" y1="46" x2="292" y2="46" stroke="currentColor" stroke-width="0.8"/><text x="298" y="51">thermometer</text></svg><figcaption>The glass, the hot water and the flame are the hazards here.</figcaption></figure>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="90 30 340 262" font-size="16" fill="currentColor" role="img" aria-label="Drawing of a cup of vinegar on a tray. A spoon drops baking soda into the cup. Foam comes out of the cup and runs down the side. Labels: baking soda, foam, vinegar, tray." style="display:block;width:100%;max-width:380px;height:auto;margin:16px 0"><line x1="95" y1="284" x2="425" y2="284" stroke="currentColor" stroke-width="1.5"/><rect x="115" y="270" width="150" height="8" fill="none" stroke="currentColor" stroke-width="1.5"/><polygon points="154.7,205 160,270 220,270 225.3,205" fill-opacity="0.13"/><path d="M150,150 L160,270 L220,270 L230,150" fill="none" stroke="currentColor" stroke-width="1.5"/><g fill-opacity="0.13" stroke="currentColor" stroke-width="1.2"><circle cx="164" cy="149" r="13"/><circle cx="185" cy="141" r="16"/><circle cx="207" cy="143" r="15"/><circle cx="223" cy="151" r="11"/><circle cx="234" cy="168" r="8"/><circle cx="236" cy="185" r="6"/></g><line x1="176" y1="79" x2="122" y2="58" stroke="currentColor" stroke-width="2.5"/><ellipse cx="190" cy="80" rx="16" ry="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M178,79 Q190,62 202,79 Z" fill-opacity="0.6"/><circle cx="189" cy="96" r="1.8"/><circle cx="193" cy="107" r="1.8"/><circle cx="186" cy="115" r="1.8"/><line x1="208" y1="80" x2="292" y2="80" stroke="currentColor" stroke-width="0.8"/><text x="298" y="85">baking soda</text><line x1="224" y1="140" x2="292" y2="140" stroke="currentColor" stroke-width="0.8"/><text x="298" y="145">foam</text><line x1="200" y1="232" x2="292" y2="232" stroke="currentColor" stroke-width="0.8"/><text x="298" y="237">vinegar</text><line x1="266" y1="266" x2="292" y2="266" stroke="currentColor" stroke-width="0.8"/><text x="298" y="271">tray</text></svg><figcaption>The vinegar, the foam and the powder are the hazards here.</figcaption></figure>
 
 | Hazard | What could happen? | How do we stay safe? |
 |---|---|---|
-| the flame | hair, sleeves or paper catch fire | tie hair back, keep paper away, never leave the flame alone |
-| hot water and hot glass | you get burnt | safety glasses, stand up, let it cool before you touch it |
-| glass | it breaks and cuts you | keep it in the middle of the table, tell your teacher if it breaks |
+| the vinegar | it splashes into your eye and stings | wear safety glasses, pour slowly |
+| the foam | it runs over the table and the floor, and someone slips | put the cup on a tray, wipe up spills straight away |
+| the baking soda | powder gets from your hands into your mouth | never taste it, wash your hands at the end |
 
 ## Check your understanding
 

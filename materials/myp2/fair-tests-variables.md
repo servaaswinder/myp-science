@@ -14,25 +14,25 @@ The variable you measure is the **dependent variable**.
 All the other variables stay the same. They are the **control variables**.
 </div>
 
-A **variable** is something in an experiment that can change. “The ramp” is not a variable. “The height of the ramp” is: you can give it a number, in cm.
+A **variable** is something in an experiment that can change. “The bridge” is not a variable. “The width of the gap” is: you can give it a number, in cm.
 
-### The marble and the cup
+### The paper bridge
 
-A marble rolls down a ramp and pushes a paper cup along the table. Does the height of the ramp change how far the cup moves?
+A strip of paper lies across two piles of books. You put coins on it, one at a time, until the bridge falls. Does the width of the gap change how many coins the bridge holds?
 
-<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 36 520 154" font-size="18" fill="currentColor" role="img" aria-label="Side view of the test. A ruler leans on three books and makes a ramp. A marble lies at the top of the ramp and a paper cup stands upside down at the bottom. Arrows show the height of the ramp and how far the cup moves along the table." style="display:block;width:100%;max-width:520px;height:auto;margin:16px 0"><line x1="5" y1="130" x2="515" y2="130" stroke="currentColor" stroke-width="1.5"/><rect x="120" y="88" width="80" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="123" y="102" width="80" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="120" y="116" width="80" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><line x1="176" y1="82" x2="360" y2="130" stroke="currentColor" stroke-width="3.5"/><circle cx="186.5" cy="76.3" r="6.5"/><path d="M360,130 L366,96 L392,96 L398,130" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M470,130 L476,96 L502,96 L508,130" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="4,3"/><line x1="108" y1="88" x2="108" y2="130" stroke="currentColor" stroke-width="1.2"/><polygon points="108.0,88.0 104.7,95.3 111.3,95.3"/><polygon points="108.0,130.0 111.3,122.7 104.7,122.7"/><text x="98" y="105" text-anchor="end">height of</text><text x="98" y="125" text-anchor="end">the ramp</text><line x1="360" y1="130" x2="360" y2="158" stroke="currentColor" stroke-width="1"/><line x1="470" y1="130" x2="470" y2="158" stroke="currentColor" stroke-width="1"/><line x1="360" y1="150" x2="470" y2="150" stroke="currentColor" stroke-width="1.2"/><polygon points="360.0,150.0 367.3,153.3 367.3,146.7"/><polygon points="470.0,150.0 462.7,146.7 462.7,153.3"/><text x="415" y="178" text-anchor="middle">how far the cup moves</text><text x="186.5" y="58" text-anchor="middle">marble</text><text x="379" y="84" text-anchor="middle">paper cup</text><text x="265" y="96">ruler</text><text x="160" y="150" text-anchor="middle">books</text></svg><figcaption>The dashed cup shows where the cup stops.</figcaption></figure>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="70 36 380 154" font-size="18" fill="currentColor" role="img" aria-label="Side view of the test. A strip of paper lies like a bridge across two piles of three books. A small pile of coins lies in the middle of the paper. An arrow under the bridge shows the width of the gap between the piles of books." style="display:block;width:100%;max-width:480px;height:auto;margin:16px 0"><line x1="75" y1="130" x2="445" y2="130" stroke="currentColor" stroke-width="1.5"/><rect x="110" y="88" width="80" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="107" y="102" width="83" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="110" y="116" width="80" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="330" y="88" width="80" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="330" y="102" width="83" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><rect x="330" y="116" width="80" height="14" fill="none" stroke="currentColor" stroke-width="1.3"/><line x1="140" y1="86" x2="380" y2="86" stroke="currentColor" stroke-width="3"/><rect x="246" y="79" width="28" height="5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="246" y="74" width="28" height="5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="246" y="69" width="28" height="5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><line x1="190" y1="130" x2="190" y2="158" stroke="currentColor" stroke-width="1"/><line x1="330" y1="130" x2="330" y2="158" stroke="currentColor" stroke-width="1"/><line x1="190" y1="150" x2="330" y2="150" stroke="currentColor" stroke-width="1.2"/><polygon points="190.0,150.0 197.3,153.3 197.3,146.7"/><polygon points="330.0,150.0 322.7,146.7 322.7,153.3"/><text x="260" y="178" text-anchor="middle">width of the gap</text><text x="260" y="58" text-anchor="middle">coins</text><text x="296" y="76">paper</text><text x="150" y="152" text-anchor="middle">books</text><text x="370" y="152" text-anchor="middle">books</text></svg><figcaption>You change the width of the gap. You count the coins on the bridge.</figcaption></figure>
 
-You lean the ruler on one book, then on two, then on three. Each time you measure how far the cup has moved. That distance depends on the height, and this is where the name dependent variable comes from.
+You make the gap 10 cm wide, then 15 cm, then 20 cm. Each time you count the coins. That number depends on the width of the gap, and this is where the name dependent variable comes from.
 
-Now suppose you also take a heavier marble for the high ramp, and the cup moves further. Was it the height or the marble? You cannot tell any more. So everything else has to stay the same.
+Now suppose you also take thinner paper for the wide gap, and the bridge holds fewer coins. Was it the gap or the paper? You cannot tell any more. So everything else has to stay the same.
 
-| Kind of variable | In the marble test |
+| Kind of variable | In the bridge test |
 |---|---|
-| Independent: you change it | the height of the ramp (cm) |
-| Dependent: you measure it | how far the cup moves (cm) |
-| Control: you keep them the same | the marble, where the marble starts, where the cup starts, the table |
+| Independent: you change it | the width of the gap (cm) |
+| Dependent: you measure it | the number of coins the bridge holds |
+| Control: you keep them the same | the kind of paper, the size of the strip, the kind of coin, where you put the coins |
 
-In a lab report you also write *how* you keep each control variable the same. For the start of the marble: “I let go at the top of the ruler, without a push.”
+In a lab report you also write *how* you keep each control variable the same. For the place of the coins: “I put every coin flat on the middle of the bridge.”
 
 ## Check your understanding
 

@@ -65,7 +65,7 @@ When a hypothesis turns out to be wrong, you say so in your conclusion, and you 
 ### Challenging
 
 {:start="6"}
-6. Sofie's hypothesis: "If the water is warmer, then salt dissolves faster, because the particles move faster." In her experiment, the salt does dissolve faster in warm water. Does this prove that her reason is right? Explain.
+6. Sofie's hypothesis: "If a plant gets more hours of light each day, then it grows taller, because it makes more food by photosynthesis." In her experiment, the plants with more light do grow taller. Does this prove that her reason is right? Explain.
 7. On a sunny day in March, the snow on a black car melts faster than the snow on the white car parked next to it. Write a research question and a hypothesis that you could test in the school lab.
 
 <details markdown="1">
