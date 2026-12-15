@@ -4,6 +4,7 @@ title: "What is science? Lab safety"
 grade: MYP 1
 gid: myp1
 unit: Getting started
+why: "Scientists answer questions with evidence, not with opinions. In the lab you will heat, mix and pour. So you need to know how to stay safe."
 ---
 
 ## Key ideas

@@ -4,6 +4,7 @@ title: "Fair tests: variables"
 grade: MYP 2
 gid: myp2
 unit: Getting started
+why: "Adverts say one shampoo works better than another. Only a fair test can show if that is true. This year you will plan fair tests yourself."
 ---
 
 ## Key ideas

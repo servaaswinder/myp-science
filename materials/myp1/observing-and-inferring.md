@@ -4,6 +4,7 @@ title: Observing and inferring
 grade: MYP 1
 gid: myp1
 unit: Getting started
+why: "Doctors, detectives and scientists all work like this. First they look carefully. Only then do they guess what happened."
 ---
 
 ## Key ideas

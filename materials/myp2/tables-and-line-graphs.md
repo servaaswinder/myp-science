@@ -4,6 +4,7 @@ title: Tables and line graphs
 grade: MYP 2
 gid: myp2
 unit: Getting started
+why: "A graph shows a pattern in one look. A list of numbers hides it. Every practical this year ends with a table and a graph."
 ---
 
 ## Key ideas

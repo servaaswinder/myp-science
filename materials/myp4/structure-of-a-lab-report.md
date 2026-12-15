@@ -4,6 +4,7 @@ title: Structure of a lab report
 grade: MYP 4
 gid: myp4
 unit: Getting started
+why: "Scientists share their results in a fixed structure, so that anyone can check and repeat the work. Your lab reports follow the same structure and are assessed with criteria B and C."
 ---
 
 ## Key ideas

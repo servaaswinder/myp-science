@@ -4,6 +4,7 @@ title: Reliability and validity
 grade: MYP 4
 gid: myp4
 unit: Getting started
+why: "A new medicine is only approved after tests that are both valid and reliable. In every evaluation you judge your own method on the same two points."
 ---
 
 ## Key ideas

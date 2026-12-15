@@ -4,6 +4,7 @@ title: Measuring
 grade: MYP 1
 gid: myp1
 unit: Getting started
+why: "A nurse reads a thermometer and a cook reads a measuring jug. Read the scale wrong, and every result after that is wrong too."
 ---
 
 ## Key ideas

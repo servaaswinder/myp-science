@@ -4,6 +4,7 @@ title: Research questions and hypotheses
 grade: MYP 3
 gid: myp3
 unit: Getting started
+why: "Every investigation starts with a question. A vague question gives results that answer nothing, so a sharp one saves you work. It is also the first thing criterion B looks at."
 ---
 
 ## Key ideas

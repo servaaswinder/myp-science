@@ -4,6 +4,7 @@ title: Repeats, averages and anomalies
 grade: MYP 3
 gid: myp3
 unit: Getting started
+why: "Two results differ. Is that a real effect, or just chance? Repeats and a mean help you decide, in your own practicals and when you read claims in the news."
 ---
 
 ## Key ideas

@@ -4,6 +4,7 @@ title: Models and evidence
 grade: MYP 5
 gid: myp5
 unit: Getting started
+why: "Weather forecasts, climate projections and vaccine trials all rest on models. Knowing what a model can and cannot do lets you judge the claims built on it, in science and well beyond it."
 ---
 
 ## Key ideas

@@ -4,6 +4,7 @@ title: Uncertainties
 grade: MYP 4
 gid: myp4
 unit: Getting started
+why: "No measurement is exact. If you know how far off a result could be, you can tell whether two results really differ, and your conclusion depends on exactly that."
 ---
 
 ## Key ideas
