@@ -103,7 +103,7 @@ summary::-webkit-details-marker{display:none}
   </nav>
 </div></header>
 <main class="in">
-<div class="back"><a class="bk" href="{{ site.baseurl }}/library/" hidden>← Back</a><details class="rd"><summary aria-label="Reading settings">Aa Reading settings</summary>
+<div class="back"><details class="rd"><summary aria-label="Reading settings">Aa Reading settings</summary>
 <div class="rdp">
 <div class="row" role="group" aria-label="Text size"><span class="lb">Text size</span><button data-k="size" data-v="">A</button><button data-k="size" data-v="2" style="font-size:1.15em">A</button><button data-k="size" data-v="3" style="font-size:1.3em">A</button></div>
 <div class="row" role="group" aria-label="Easier reading"><span class="lb">Easier reading</span><button data-k="easy" data-v="">Off</button><button data-k="easy" data-v="1">On</button></div>
@@ -137,19 +137,6 @@ summary::-webkit-details-marker{display:none}
 </nav>
 {%- endif %}
 </main>
-<script>
-/* Back link: follows the route the pupil came by (?from=library or ?from=myp1-l5). */
-(function(){var f=new URLSearchParams(location.search).get('from')||'',b=document.querySelector('.bk'),base='{{ site.baseurl }}/',lib=base+'library/';
-var ref='';try{var r=new URL(document.referrer);if(r.origin===location.origin)ref=r.pathname}catch(e){}
-if(!f&&ref===lib)f='library';
-if(f==='library'){b.href=ref===lib?document.referrer:lib;b.textContent='← Back to the Library'}
-else if(/^myp[1-5]-l\d+$/.test(f)){b.href=base+'#'+f;b.textContent='← Back to the lesson'}
-else return;
-b.hidden=false;
-b.addEventListener('click',function(e){if((f==='library'&&ref===lib)||(f!=='library'&&ref===base)){e.preventDefault();history.back()}});
-if(f==='library')document.querySelectorAll('.pn a').forEach(function(a){a.href+= '?from=library'});
-})();
-</script>
 <script>
 /* Reading settings */
 (function(){var de=document.documentElement,keys={size:'size',easy:'easy',font:'font'};

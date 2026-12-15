@@ -300,7 +300,7 @@ function run(){
 }
 q.addEventListener('focus',load);
 q.addEventListener('input',()=>{run();if(!idx)load();
-  /* keep the search in the address, so "Back to the Library" brings it back */
+  /* keep the search in the address, so the browser back button brings it back */
   const u=new URL(location.href);if(q.value.trim())u.searchParams.set('q',q.value);else u.searchParams.delete('q');history.replaceState(null,'',u)});
 {const q0=new URLSearchParams(location.search).get('q');if(q0&&!q.value)q.value=q0}
 if(q.value)load();
