@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title }} · {{ page.grade }} science</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141b2a);--ink:light-dark(#2d3d5f,#e7ebf4);--soft:light-dark(#56617d,#a9b3c8);--line:light-dark(#d6dce8,#2f3b54);--lime:light-dark(#f1f3cc,#20261a)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Kumbh Sans",system-ui,sans-serif}
+.in{max-width:44rem;margin:0 auto;padding:20px 20px 72px}
+a{color:inherit}
+.back{font-size:15px;margin:0 0 28px}
+.meta{color:var(--soft);font-size:15px;margin:0}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.1;margin:4px 0 28px}
+h2{font-size:24px;margin:44px 0 12px;padding-top:14px;border-top:2px solid var(--ink)}
+h3{font-size:18px;margin:28px 0 6px}
+ul,ol{padding-left:1.3em}ol ol{list-style:lower-alpha}li{margin:.3em 0}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{border-bottom:2px solid var(--ink)}
+.key{background:var(--lime);padding:14px 18px;margin:16px 0}
+.key p{margin:0}
+details{margin-top:28px;border-top:1px solid var(--line);padding-top:12px}
+summary{cursor:pointer;font-weight:600}
+@media print{.back{display:none}details{display:block}details>*{display:block}}
+</style>
+</head>
+<body>
+<main class="in">
+<p class="back"><a href="{{ site.baseurl }}/#{{ page.gid }}">← {{ page.grade }} week plan</a></p>
+<p class="meta">{{ page.grade }} · {{ page.unit }}</p>
+<h1>{{ page.title }}</h1>
+{{ content }}
+</main>
+</body>
+</html>

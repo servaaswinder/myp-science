@@ -1,7 +1,7 @@
 # MYP 1: units and lessons in teaching order.
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
-# f = formative / summative / "summative, no grade" (only for assessed work).
+# f = formative / summative / "summative, no grade" (only for assessed work), ki = link to the lesson's key ideas page.
 grade: "MYP 1"
 units:
   - kind: start
@@ -9,7 +9,7 @@ units:
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
     lessons:
       - {k: nos, t: "What is science? Lab safety", n: 2}
-      - {k: nos, t: "Observing vs inferring"}
+      - {k: nos, t: "Observing vs inferring", ki: "materials/myp1/observing-and-inferring"}
       - {k: nos, t: "Measuring"}
       - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 3, f: "formative"}
   - kind: subj
