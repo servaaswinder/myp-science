@@ -103,7 +103,7 @@ summary::-webkit-details-marker{display:none}
   </nav>
 </div></header>
 <main class="in">
-<div class="back"><a class="bk" href="{{ site.baseurl }}/library/" hidden>← Back</a><details class="rd"><summary aria-label="Reading settings">Aa Reading settings</summary>
+<div class="back"><details class="rd"><summary aria-label="Reading settings">Aa Reading settings</summary>
 <div class="rdp">
 <div class="row" role="group" aria-label="Text size"><span class="lb">Text size</span><button data-k="size" data-v="">A</button><button data-k="size" data-v="2" style="font-size:1.15em">A</button><button data-k="size" data-v="3" style="font-size:1.3em">A</button></div>
 <div class="row" role="group" aria-label="Easier reading"><span class="lb">Easier reading</span><button data-k="easy" data-v="">Off</button><button data-k="easy" data-v="1">On</button></div>
@@ -137,13 +137,6 @@ summary::-webkit-details-marker{display:none}
 </nav>
 {%- endif %}
 </main>
-<script>
-/* Back link: only when the pupil came from a lesson panel (?from=myp1-l5). The breadcrumb covers the rest. */
-(function(){var f=new URLSearchParams(location.search).get('from')||'',b=document.querySelector('.bk');
-if(!/^myp[1-5]-l\d+$/.test(f))return;
-b.href='{{ site.baseurl }}/#'+f;b.textContent='← Back to the lesson';b.hidden=false;
-})();
-</script>
 <script>
 /* Reading settings */
 (function(){var de=document.documentElement,keys={size:'size',easy:'easy',font:'font'};
