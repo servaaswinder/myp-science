@@ -1,0 +1,49 @@
+# School calendar spring 2027 and the science timetable.
+# Days: 0 = Monday ... 4 = Friday.
+timetable:
+  "MYP 1": [1, 2, 3, 4]
+  "MYP 2": [0, 0, 2, 3]
+  "MYP 3": [1, 2, 3, 4]
+  "MYP 4": [0, 1, 3, 4]
+  "MYP 5": [0, 2, 3, 4]
+# Days without lessons in a week, besides the holiday weeks.
+closed:
+  1: [0]
+  3: [0]
+  7: [0, 1, 2, 3, 4]
+  12: [0, 1, 2, 3, 4]
+  13: [0]
+  14: [4]
+  17: [4]
+  18: [3, 4]
+  20: [0]
+  25: [1, 2, 3, 4]
+holidays:
+  7: "Winter break"
+  12: "Easter break"
+weeks:
+  - {w: 1, note: "Mon 4 Jan: staff day. Lessons start Tue 5 Jan"}
+  - {w: 2}
+  - {w: 3, note: "Mon 18 Jan: PD day, school closed for students"}
+  - {w: 4}
+  - {w: 5}
+  - {w: 6}
+  - {w: 7, note: "WINTER BREAK 15-19 Feb"}
+  - {w: 8}
+  - {w: 9}
+  - {w: 10}
+  - {w: 11}
+  - {w: 12, note: "EASTER BREAK 22-26 Mar"}
+  - {w: 13, note: "Mon 29 Mar: Easter Monday (school closed)"}
+  - {w: 14, note: "Fri 9 Apr: conference day, school closed"}
+  - {w: 15}
+  - {w: 16}
+  - {w: 17, note: "Fri 30 Apr: school closed"}
+  - {w: 18, note: "Thu 6 + Fri 7 May: school closed (Ascension)"}
+  - {w: 19}
+  - {w: 20, note: "Mon 17 May: Constitution Day, school closed"}
+  - {w: 21}
+  - {w: 22}
+  - {w: 23}
+  - {w: 24}
+  - {w: 25, note: "Tue 22 Jun: last day for students"}

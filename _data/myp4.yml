@@ -1,0 +1,104 @@
+# MYP 4: units and lessons in teaching order.
+# The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
+# Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
+# f = formative / summative / "summative, no grade" (only for assessed work).
+grade: "MYP 4"
+units:
+  - kind: start
+    title: "Getting started"
+    text: "We start with how scientists work. You practise the skills you need in every practical this semester."
+    lessons:
+      - {k: nos, t: "Reliability and validity"}
+      - {k: nos, t: "Uncertainties"}
+      - {k: nos, t: "Structure of a lab report"}
+  - kind: subj
+    subject: "Chemistry"
+    title: "Reactions and Bonding 2"
+    status: prov
+    key_concept: "Change"
+    related_concepts: "Transformation, balance"
+    global_context: "Globalization and sustainability"
+    exploration: "Where the carbon dioxide from our reactions ends up: in the air, in the ocean, or stored under the seabed."
+    soi: "In a chemical reaction atoms are rearranged, never made or lost. That is why chemists can track every substance with formulas and balanced equations, including the ones that end up in the ocean."
+    questions:
+      factual: "How do you balance a chemical equation?"
+      conceptual: "Why is mass conserved in a chemical reaction?"
+      debatable: "Should Norway pay to store CO2 under the North Sea?"
+    atl: "Communication (communication skills): use chemical symbols, formulas and IUPAC names accurately."
+    lessons:
+      - {k: sec, t: "1.1 Where we are: equations and moles"}
+      - {k: sec, t: "1.2 Types of chemical reactions", n: 2}
+      - {k: sec, t: "1.3 Balancing equations; conservation of mass"}
+      - {k: sec, t: "1.4 Reacting masses: a recap"}
+      - {k: prac, t: "Semi-open practical: How does the mass of carbonate affect the mass of CO2 released?", n: 4, f: "summative"}
+      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: sec, t: "1.5 Ionic bonding and naming ionic compounds", n: 2}
+      - {k: sec, t: "1.6 Polyatomic ions", n: 2}
+      - {k: sec, t: "1.7 Covalent, giant covalent and metallic bonding", n: 2}
+      - {k: sec, t: "1.8 IUPAC nomenclature", n: 2}
+      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: d, t: "Criterion D task: Should Norway pay to store CO2 under the North Sea?", n: 2, f: "summative"}
+  - kind: subj
+    subject: "Physics"
+    title: "Classical Mechanics 2"
+    status: prov
+    key_concept: "Relationships"
+    related_concepts: "Movement, consequences"
+    global_context: "Fairness and development"
+    exploration: "Who can afford the newest car safety, and whether the law should make it standard for everyone."
+    soi: "How a car speeds up, brakes or collides can be predicted from the forces on it. Those predictions make cars safer, but the newest safety technology is not within everyone’s reach."
+    questions:
+      factual: "What is momentum?"
+      conceptual: "Why does doubling the speed more than double the braking distance?"
+      debatable: "Should car safety technology be mandatory if it makes cars more expensive?"
+    atl: "Thinking (transfer skills): apply the laws of motion to unfamiliar situations on the road."
+    lessons:
+      - {k: sec, t: "2.1 Scalars and vectors", n: 2}
+      - {k: sec, t: "2.2 Graphs of motion", n: 2}
+      - {k: sec, t: "2.3 Equations of motion", n: 2}
+      - {k: sec, t: "2.4 Stopping distance and road safety", n: 2}
+      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: sec, t: "2.5 Newton's first and third laws", n: 2}
+      - {k: sec, t: "2.6 Newton's second law", n: 2}
+      - {k: prac, t: "Semi-open practical: How does the accelerating force affect the acceleration of a trolley?", n: 4, f: "summative"}
+      - {k: sec, t: "2.7 Momentum", n: 2}
+      - {k: sec, t: "2.8 Mechanical energy and its conservation", n: 2}
+      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: d, t: "Criterion D task: Car safety technology: should it be mandatory if it makes cars more expensive?", n: 2, f: "summative"}
+  - kind: subj
+    subject: "Biology"
+    title: "Cells 1"
+    status: prov
+    key_concept: "Systems"
+    related_concepts: "Models, evidence"
+    global_context: "Orientation in space and time"
+    exploration: "How each better microscope changed what we know about cells and about life at a scale too small to see."
+    soi: "Everything we know about cells is a model built from evidence, and each better microscope has changed that model."
+    questions:
+      factual: "What does each organelle in a cell do?"
+      conceptual: "Why are cells so small?"
+      debatable: "Which mattered more for cell biology, better microscopes or better ideas?"
+    atl: "Thinking (critical thinking): decide what a microscope image does and does not show."
+    lessons:
+      - {k: sec, t: "3.1 Cell theory and microscopy", n: 2}
+      - {k: sec, t: "3.2 Prokaryotic and eukaryotic cells", n: 2}
+      - {k: sec, t: "3.3 Organelles and their functions", n: 2}
+      - {k: sec, t: "3.4 Plant, animal and bacterial cells compared", n: 2}
+      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: sec, t: "3.5 Specialised cells", n: 2}
+      - {k: sec, t: "3.6 Unicellular organisms", n: 2}
+      - {k: sec, t: "3.7 Cell membrane and diffusion", n: 2}
+      - {k: sec, t: "3.8 Osmosis and the surface area to volume ratio", n: 2}
+      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+  - kind: end
+    title: "Open investigation"
+    text: "You choose your own research question, plan the investigation, carry it out and write a lab report. It takes six lessons and is assessed on criteria B and C."
+    lessons:
+      - {k: oip, t: "Open investigation: What affects the change in mass of potato pieces in a solution?", n: 6, f: "summative"}
+      - {k: buf, t: "Review and catch-up", n: 3}

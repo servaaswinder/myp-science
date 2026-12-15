@@ -1,0 +1,103 @@
+# MYP 2: units and lessons in teaching order.
+# The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
+# Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
+# f = formative / summative / "summative, no grade" (only for assessed work).
+grade: "MYP 2"
+units:
+  - kind: start
+    title: "Getting started"
+    text: "We start with how scientists work. You practise the skills you need in every practical this semester."
+    lessons:
+      - {k: nos, t: "Fair tests: variables"}
+      - {k: nos, t: "Tables and line graphs"}
+  - kind: subj
+    subject: "Physics"
+    title: "Motion and Forces 2"
+    status: approved
+    key_concept: "Relationships"
+    related_concepts: "Movement, interaction"
+    global_context: "Scientific and technical innovation"
+    exploration: "How people make things grip or slide, from ski wax to winter tyres."
+    soi: "If you understand the forces between two surfaces, you can make things grip or slide."
+    questions:
+      factual: "How do you find the acceleration from a speed-time graph?"
+      conceptual: "Why does something only speed up or slow down when the forces on it are not balanced?"
+      debatable: "Should winter tyres with metal studs be banned in Norwegian cities?"
+    atl: "Communication: read and draw graphs that show how something moves."
+    lessons:
+      - {k: sec, t: "1.1 Distance, time and speed recap", n: 2}
+      - {k: sec, t: "1.2 Distance-time and speed-time graphs", n: 2}
+      - {k: sec, t: "1.3 Acceleration", n: 2}
+      - {k: sec, t: "1.4 Solving problems about motion", n: 2}
+      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: sec, t: "1.5 Contact and non-contact forces", n: 2}
+      - {k: sec, t: "1.6 Forces in one line and the resultant force", n: 2}
+      - {k: sec, t: "1.7 Friction in everyday life", n: 2}
+      - {k: prac, t: "Guided practical: Which surface gives the most friction?", n: 4, f: "summative"}
+      - {k: sec, t: "1.8 Forces and motion", n: 2}
+      - {k: buf, t: "Recap before the test"}
+      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+  - kind: subj
+    subject: "Biology"
+    title: "Microbes and Disease"
+    status: approved
+    key_concept: "Systems"
+    related_concepts: "Interaction, consequences"
+    global_context: "Fairness and development"
+    exploration: "Who gets medicine, and why we all have to help keep antibiotics working."
+    soi: "Your body works as a system to fight harmful microbes. Antibiotics only keep working if we all use them carefully."
+    questions:
+      factual: "What is the difference between a bacterium and a virus?"
+      conceptual: "How does the immune system find and kill a pathogen?"
+      debatable: "Should antibiotics be harder to get?"
+    atl: "Research: compare health information from different websites and decide which one you can trust."
+    lessons:
+      - {k: sec, t: "2.1 Pathogens: fungi, bacteria and viruses", n: 2}
+      - {k: sec, t: "2.2 Comparing and drawing microbes", n: 2}
+      - {k: sec, t: "2.3 How fast do microbes spread and multiply?", n: 2}
+      - {k: sec, t: "2.4 Helpful micro-organisms", n: 2}
+      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: sec, t: "2.5 Skin, mucus, tears and saliva as barriers", n: 2}
+      - {k: sec, t: "2.6 The immune system and white blood cells", n: 2}
+      - {k: sec, t: "2.7 Diseases caused by fungi, bacteria and viruses", n: 2}
+      - {k: sec, t: "2.8 Preventing and curing diseases; microbes in history", n: 2}
+      - {k: prac, t: "Semi-open practical: Which hand-washing method removes the most microbes?", n: 4, f: "summative"}
+      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: d, t: "Criterion D task: Antibiotic resistance: should antibiotics be harder to get?", n: 2, f: "summative"}
+  - kind: subj
+    subject: "Physics"
+    title: "Energy 1"
+    status: approved
+    key_concept: "Change"
+    related_concepts: "Energy, transformation"
+    global_context: "Globalization and sustainability"
+    exploration: "How Norway makes electricity from falling water, and what that costs nature and people."
+    soi: "Energy can move from one store to another, but it never disappears. Norway uses this every day to turn falling water into electricity."
+    questions:
+      factual: "How do you calculate kinetic and gravitational potential energy?"
+      conceptual: "If energy can never disappear, why does a bouncing ball stop?"
+      debatable: "Hydropower in Norway: who gains and who loses?"
+    atl: "Thinking: use what you know about energy in new situations."
+    lessons:
+      - {k: sec, t: "3.1 What is energy?", n: 2}
+      - {k: sec, t: "3.2 Energy stores and transfers", n: 2}
+      - {k: sec, t: "3.3 Kinetic energy", n: 2}
+      - {k: sec, t: "3.4 Gravitational potential energy", n: 2}
+      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: sec, t: "3.5 Conservation of energy", n: 2}
+      - {k: sec, t: "3.6 Motion without friction", n: 2}
+      - {k: sec, t: "3.7 Energy bar charts: following the energy", n: 2}
+      - {k: sec, t: "3.8 Friction: where does the energy go?", n: 2}
+      - {k: d, t: "Criterion D task: Hydropower in Norway: who gains and who loses?", n: 2, f: "summative"}
+      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+  - kind: end
+    title: "Open investigation"
+    text: "You choose your own research question, plan the investigation, carry it out and write a lab report. It takes six lessons and is assessed on criteria B and C."
+    lessons:
+      - {k: oip, t: "Open investigation: What affects the bounce height of a ball?", n: 6, f: "summative"}

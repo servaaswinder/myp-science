@@ -1,0 +1,10 @@
+title: "Science MYP 1–5"
+url: "https://servaaswinder.github.io"
+baseurl: "/myp-science"
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

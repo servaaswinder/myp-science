@@ -1,0 +1,120 @@
+# MYP 3: units and lessons in teaching order.
+# The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
+# Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
+# f = formative / summative / "summative, no grade" (only for assessed work).
+grade: "MYP 3"
+units:
+  - kind: start
+    title: "Getting started"
+    text: "We start with how scientists work. You practise the skills you need in every practical this semester."
+    lessons:
+      - {k: nos, t: "Research questions and hypotheses", n: 2}
+      - {k: nos, t: "Repeats, averages and anomalies", n: 2}
+  - kind: subj
+    subject: "Physics"
+    title: "Electricity 1"
+    status: prov
+    key_concept: "Systems"
+    related_concepts: "Energy, models"
+    global_context: "Scientific and technical innovation"
+    exploration: "Electric cars in Norway, and where their electricity and batteries come from."
+    soi: "A circuit is a system: change one component and the current changes everywhere, in a torch as much as in an electric car."
+    questions:
+      factual: "What is the difference between current and voltage?"
+      conceptual: "Why do lamps in parallel stay bright when you add another one, while lamps in series get dimmer?"
+      debatable: "Electric cars in Norway: how green are they really?"
+    atl: "Communication: draw circuit diagrams that someone else can build from."
+    lessons:
+      - {k: sec, t: "1.1 Recap: current, voltage and resistance"}
+      - {k: sec, t: "1.2 Recap: circuit diagrams and measuring"}
+      - {k: sec, t: "1.3 Series circuits: a recap"}
+      - {k: sec, t: "1.4 Parallel circuits: a recap"}
+      - {k: sec, t: "1.5 Where Norway’s electricity comes from", n: 2}
+      - {k: sec, t: "1.6 Electricity, climate and the electric car", n: 2}
+      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: d, t: "Criterion D task: Electric cars in Norway: how green are they really?", n: 2, f: "formative"}
+  - kind: subj
+    subject: "Physics"
+    title: "Classical Mechanics 1"
+    status: prov
+    key_concept: "Relationships"
+    related_concepts: "Movement, models"
+    global_context: "Orientation in space and time"
+    exploration: "Exploring space: from Galileo’s falling objects to rockets launched from Andøya in northern Norway."
+    soi: "Galileo’s models of falling objects still work today, from paper cones in the lab to astronauts on the Moon."
+    questions:
+      factual: "What is g, and what is its value on Earth?"
+      conceptual: "Why does a heavy paper cone fall faster than a light one, while a hammer and a feather fall equally fast on the Moon?"
+      debatable: "Should Norway spend money on launching rockets from Andøya?"
+    atl: "Thinking: test a model with your own measurements and say where it fits and where it does not."
+    lessons:
+      - {k: sec, t: "2.1 The steady-speed model", n: 2}
+      - {k: sec, t: "2.2 The constant-acceleration model", n: 2}
+      - {k: sec, t: "2.3 Force, friction and air resistance", n: 2}
+      - {k: prac, t: "Guided practical: How does mass affect the fall of paper cones?", n: 4, f: "summative"}
+      - {k: sec, t: "2.4 Gravitational force and g", n: 2}
+      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+  - kind: subj
+    subject: "Chemistry"
+    title: "Bonding, Acids and Bases 1"
+    status: prov
+    key_concept: "Relationships"
+    related_concepts: "Form, function"
+    global_context: "Globalization and sustainability"
+    exploration: "What happens to cleaning products after they go down the drain, and how we can use less of them."
+    soi: "The bonds between atoms explain why substances behave so differently in water."
+    questions:
+      factual: "What does the pH of a solution tell you?"
+      conceptual: "Why does salt dissolve in water while oil does not?"
+      debatable: "Should our school switch to greener cleaning products, even if they cost more?"
+    atl: "Social: share the tasks in your group and check the measurements of the others during the practical."
+    lessons:
+      - {k: sec, t: "3.1 Periodic table, valence electrons and ions", n: 2}
+      - {k: sec, t: "3.2 Ionic bonding", n: 2}
+      - {k: sec, t: "3.3 Covalent bonding and Lewis structures", n: 2}
+      - {k: sec, t: "3.4 Alloys and forming compounds", n: 2}
+      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: sec, t: "3.5 Solutions, solubility and saturation", n: 2}
+      - {k: prac, t: "Semi-open practical: How does temperature affect the solubility of a salt?", n: 4, f: "summative"}
+      - {k: sec, t: "3.6 Water, hydrogen bonds and surface tension", n: 2}
+      - {k: sec, t: "3.7 Acids, bases, pH and indicators", n: 2}
+      - {k: sec, t: "3.8 Strong or concentrated? Household acids and bases", n: 2}
+      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: d, t: "Criterion D task: Down the drain: should our school switch to greener cleaning products?", n: 2, f: "summative"}
+  - kind: subj
+    subject: "Biology"
+    title: "Body Systems 1"
+    status: prov
+    key_concept: "Systems"
+    related_concepts: "Form, function"
+    global_context: "Identities and relationships"
+    exploration: "How your own choices about food, exercise and e-cigarettes affect your health."
+    soi: "The organs in your body are built for their job and work together as systems. How you live affects how well they do it."
+    questions:
+      factual: "What do enzymes do in digestion?"
+      conceptual: "Why do the small intestine and the lungs both have such a large surface area?"
+      debatable: "Are e-cigarettes a help for smokers or a new problem for teenagers?"
+    atl: "Research (information literacy): find sources yourself and explain why you trust them."
+    lessons:
+      - {k: sec, t: "4.1 Needs of life and body systems", n: 2}
+      - {k: sec, t: "4.2 Digestion and enzymes", n: 2}
+      - {k: sec, t: "4.3 Absorption and surface area", n: 2}
+      - {k: sec, t: "4.4 Egestion (removing waste) and a healthy gut", n: 2}
+      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: sec, t: "4.5 Ventilation (breathing)", n: 2}
+      - {k: sec, t: "4.6 The lungs and gas exchange", n: 2}
+      - {k: sec, t: "4.7 The heart", n: 2}
+      - {k: sec, t: "4.8 Blood vessels and circulation", n: 2}
+      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: rev, t: "Test review and feedback"}
+      - {k: d, t: "Criterion D task: E-cigarettes: help for smokers or a new problem for teenagers?", n: 2, f: "summative"}
+  - kind: end
+    title: "Open investigation"
+    text: "You choose your own research question, plan the investigation, carry it out and write a lab report. It takes six lessons and is assessed on criteria B and C."
+    lessons:
+      - {k: oip, t: "Open investigation: What affects your heart rate and how fast it recovers?", n: 6, f: "summative"}

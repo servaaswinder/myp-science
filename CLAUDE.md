@@ -1,0 +1,22 @@
+# Science MYP 1–5 (Haugesund)
+
+Planningssite voor science MYP 1–5 aan Haugesund International School, voorjaar 2027. Jekyll, GitHub Pages; `main` is productie.
+
+## Regels
+
+- Dit wordt een publieke repo: geen namen van leerlingen of collega's, geen leerlinggegevens, geen e-mailadressen, sleutels of inloggegevens.
+- Alleen openbaar materiaal: Key ideas, Check your understanding met antwoorden, practicum- en D-taakbladen, statusbladen, oefentoetsen. Denktaken, demo's, echte toetsen met correctievoorschrift en lesplannen horen hier NIET in.
+- Geen uitgeversmateriaal (Polaris/Boom): niets overnemen of vertalen.
+- Teksten op de site in het Engels: MYP 1–2 eenvoudig (korte zinnen, alledaagse woorden), MYP 3 ertussen, MYP 4–5 rijker. Niet alle teksten even lang of met dezelfde zinsbouw.
+- Code en commits in het Engels. Wijzigingen via een pull request.
+
+## Planning aanpassen
+
+- De weekplanning staat in `_data/myp1.yml` t/m `_data/myp5.yml` als lessen in volgorde; de pagina verdeelt ze over het rooster uit `_data/calendar.yml`. Een les toevoegen of weghalen schuift alles erachter automatisch op.
+- Elke grade vult het rooster precies (MYP 1 en 3: 84 lessen, MYP 2, 4 en 5: 81). Komt er een les bij, haal er dan een weg (meestal een `buf`), anders meldt de console dat lessen niet passen.
+- Let op: een `test` en de `rev` erna mogen niet op dezelfde dag vallen (MYP 2 heeft twee lessen op maandag).
+
+## Verificatie, pas "klaar" als dit slaagt
+
+1. `bundle exec jekyll build` zonder fouten.
+2. De pagina met Playwright/Chromium openen op desktop en telefoonbreedte (390 px), alle grades (`#myp1` t/m `#myp5`): geen consolefouten of -waarschuwingen, geen horizontale scroll; screenshot bekijken.
