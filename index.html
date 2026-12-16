@@ -192,7 +192,7 @@ tr.flash>*{background:var(--lime)!important;color:var(--ink)!important}
 .counts span{font-size:15px;color:#cdd5e6}
 .asg th,.asg td{padding:10px 8px;border-bottom:1px solid rgb(255 255 255/.18);text-align:left;vertical-align:top}
 .asg thead th{font-size:14px;border-bottom:2px solid currentColor}
-.asg thead th:nth-child(n+4){text-align:center}.asg td.c{text-align:center;color:var(--hi);font-size:20px;width:3.2em}
+.asg thead th:nth-child(n+4){text-align:center}.asg td.c{text-align:center;color:var(--hi);font-size:14px;font-weight:700;line-height:1.6;height:auto;width:3.2em;vertical-align:baseline}.asg td.c .fa-t{color:#cdd5e6;font-weight:500}
 .asg td.u{color:#cdd5e6}
 footer.band{background:var(--navy);color:var(--on);border-top:1px solid rgb(255 255 255/.12)}
 footer .cols{display:grid;gap:20px 48px}
@@ -506,10 +506,11 @@ function assess(g){
     else if(l.k==='d'&&(!l.p||l.p.startsWith('1/'))){cr='D';t=l.s}
     if(!cr)return;
     const last=l.p?m.ls.filter(x=>x.s===l.s).slice(-1)[0].w:l.w;
-    if((l.f||'').startsWith('summative'))[...cr].forEach(c=>n[c]++);
-    rows.push('<tr><th scope="row">'+(last>l.w?l.w+'–'+last:l.w)+'</th><td>'+esc(t)+(l.f?' <span class="soft">('+l.f+')</span>':'')+'</td><td class="u">'+esc(uname(g,m.units[l.u]))+'</td>'+'ABCD'.split('').map(c=>'<td class="c">'+(cr.includes(c)?'<span aria-label="criterion '+c+'">●</span>':'')+'</td>').join('')+'</tr>');
+    const sa=(l.f||'').startsWith('summative');
+    if(sa)[...cr].forEach(c=>n[c]++);
+    rows.push('<tr><th scope="row">'+(last>l.w?l.w+'–'+last:l.w)+'</th><td>'+esc(t)+'</td><td class="u">'+esc(uname(g,m.units[l.u]))+'</td>'+'ABCD'.split('').map(c=>'<td class="c">'+(cr.includes(c)?(sa?'<span class="sa-t" aria-label="criterion '+c+', summative">SA</span>':l.f?'<span class="fa-t" aria-label="criterion '+c+', formative">FA</span>':'<span aria-label="criterion '+c+'">●</span>'):'')+'</td>').join('')+'</tr>');
   });
-  const intro='Formative tasks give you feedback. Summative tasks get a mark from 0 to 8 with the '+RUB[g]+' rubrics. Together with your marks from the autumn, they give your grade in the June report. The boxes count the summative tasks this spring.';
+  const intro='Formative tasks (FA) give you feedback. Summative tasks (SA) get a mark from 0 to 8 with the '+RUB[g]+' rubrics. Together with your marks from the autumn, they give your grade in the June report. The boxes count the summative tasks this spring.';
   return '<section class="band navyb" id="assess"><div class="in"><h2>Assessment</h2><p class="soft" style="max-width:52em">'+intro+'</p>'
    +'<div class="counts">'+'ABCD'.split('').map(c=>'<div><b>'+c+' '+n[c]+'×</b><span>'+({A:'Knowing and understanding',B:'Inquiring and designing',C:'Processing and evaluating',D:'Reflecting on impacts'}[c])+'</span></div>').join('')+'</div>'
    +'<div class="scroll"><table class="asg stack"><thead><tr><th scope="col">Week</th><th scope="col">Task</th><th scope="col">Unit</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th></tr></thead><tbody>'+rows.join('')+'</tbody></table></div></div></section>';
