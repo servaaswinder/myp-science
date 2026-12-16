@@ -7,6 +7,7 @@ Planningssite voor science MYP 1–5 aan Haugesund International School, voorjaa
 - Dit wordt een publieke repo: geen namen van leerlingen of collega's, geen leerlinggegevens, geen e-mailadressen, sleutels of inloggegevens.
 - Alleen openbaar materiaal: Key ideas, Check your understanding met antwoorden, practicum- en D-taakbladen, statusbladen, oefentoetsen. Denktaken, demo's, echte toetsen met correctievoorschrift en lesplannen horen hier NIET in.
 - Geen uitgeversmateriaal (Polaris/Boom): niets overnemen of vertalen.
+- Alles waar leerlingen op schrijven (practicumblad, oefentoets, statusblad, D-taak) is een printbare pdf in `assets/worksheets/` (12 pt schreefloos, regelafstand 1,5, geen cursief), gekoppeld met `doc:` bij de les of `sheet:` bij de unit. Op het scherm en in de Library alleen uitlegpagina's (`ki:`).
 - Teksten op de site in het Engels: MYP 1–2 eenvoudig (korte zinnen, alledaagse woorden), MYP 3 ertussen, MYP 4–5 rijker. Niet alle teksten even lang of met dezelfde zinsbouw.
 - Code en commits in het Engels. Wijzigingen via een pull request.
 

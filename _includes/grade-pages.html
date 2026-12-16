@@ -3,7 +3,7 @@ The explanation pages of one grade, in the order of the week plan.
 Use: {% include grade-pages.html gid="myp1" %}
 Sets gp_paths (source paths of the pages, e.g. materials/myp1/measuring.md) and gp_units
 (the unit of each page, same order). Order and unit come from the lessons with `ki` in
-_data/<gid>.yml, then the unit's status sheet (`sheet`); a link to a page that does not exist yet is skipped. Pages of the grade
+_data/<gid>.yml; a link to a page that does not exist yet is skipped. Pages of the grade
 that no lesson links to come last, under "More pages", so none gets lost.
 {%- endcomment -%}
 {%- assign gp_all = site.pages | where: "layout", "material" -%}
@@ -31,14 +31,6 @@ that no lesson links to come last, under "More pages", so none gets lost.
       {%- endunless -%}
     {%- endif -%}
   {%- endfor -%}
-  {%- if gp_unit.sheet -%}
-    {%- assign gp_path = gp_unit.sheet | remove: ".html" | append: ".md" -%}
-    {%- assign gp_hit = gp_all | where: "path", gp_path | first -%}
-    {%- if gp_hit -%}
-      {%- assign gp_p = gp_p | append: gp_path | append: "|" -%}
-      {%- assign gp_u = gp_u | append: gp_label | append: "|" -%}
-    {%- endif -%}
-  {%- endif -%}
 {%- endfor -%}
 {%- assign gp_rest = gp_all | where: "gid", include.gid | sort: "title" -%}
 {%- for gp_r in gp_rest -%}

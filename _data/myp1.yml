@@ -1,8 +1,10 @@
 # MYP 1: units and lessons in teaching order.
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
-# f = formative / summative (only for assessed work), ki = link to the lesson's page (key ideas, practical sheet or practice test),
-# parts = a label per lesson of a practical. A unit can have sheet = link to its status sheet.
+# f = formative / summative (only for assessed work), ki = link to the lesson's explanation page (Key ideas and practice),
+# doc = link to a printable pdf for the lesson (practical sheet or practice test),
+# parts = a note per lesson (the step of a practical, or what else happens that lesson).
+# A unit can have sheet = link to its status sheet (pdf). The unit's pdfs also show under the week plan.
 grade: "MYP 1"
 units:
   - kind: start
@@ -14,12 +16,12 @@ units:
       - {k: nos, t: "Measuring", ki: "materials/myp1/measuring"}
       - {k: nos, t: "Drawing a line graph", ki: "materials/myp1/line-graphs"}
       - {k: nos, t: "Using a Bunsen burner", ki: "materials/myp1/bunsen-burner"}
-      - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 2, f: "formative", parts: ["Measure: predict, then heat the water and record the temperature", "Explain: draw your graph and explain its shape"], ki: "materials/myp1/boiling-water-practical"}
+      - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 2, f: "formative", parts: ["Measure: predict, then heat the water and record the temperature", "Explain: draw your graph and explain its shape"], doc: "assets/worksheets/myp1/boiling-water-practical-worksheet.pdf"}
   - kind: subj
     subject: "Earth science"
     title: "Earth and Rocks 1"
     status: approved
-    sheet: "materials/myp1/earth-and-rocks-1-status-sheet"
+    sheet: "assets/worksheets/myp1/earth-and-rocks-1-status-sheet.pdf"
     key_concept: "Change"
     related_concepts: "Evidence, transformation"
     global_context: "Orientation in space and time"
@@ -34,14 +36,13 @@ units:
       - {k: sec, t: "1.1 Recap: the Earth’s layers, igneous and sedimentary rocks", ki: "materials/myp1/earth-layers-igneous-sedimentary"}
       - {k: sec, t: "1.2 Metamorphic rocks", n: 2, ki: "materials/myp1/metamorphic-rocks"}
       - {k: sec, t: "1.3 The rock cycle", n: 2, ki: "materials/myp1/rock-cycle"}
-      - {k: prac, t: "Guided practical: Which rock samples are igneous, sedimentary or metamorphic?", n: 2, f: "formative", parts: ["Measure: do the tests and record what you see", "Conclude: write a conclusion with evidence for each rock (criterion C)"], ki: "materials/myp1/rock-practical"}
-      - {k: test, t: "Mid-unit test", f: "formative", ki: "materials/myp1/practice-test-earth-and-rocks-1-mid-unit"}
-      - {k: rev, t: "Test review and feedback"}
-      - {k: sec, t: "1.4 Plates and the moving crust", n: 2, ki: "materials/myp1/plates"}
+      - {k: prac, t: "Guided practical: Which rock samples are igneous, sedimentary or metamorphic?", n: 2, f: "formative", parts: ["Measure: do the tests and record what you see", "Conclude: write a conclusion with evidence for each rock (criterion C)"], doc: "assets/worksheets/myp1/rock-practical-worksheet.pdf"}
+      - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."], doc: "assets/worksheets/myp1/practice-test-earth-and-rocks-1-mid-unit.pdf"}
+      - {k: sec, t: "1.4 Plates and the moving crust", n: 2, parts: ["First 20 minutes: you get your mid-unit test back."], ki: "materials/myp1/plates"}
       - {k: sec, t: "1.5 Volcanoes and earthquakes", n: 2, ki: "materials/myp1/volcanoes-and-earthquakes"}
       - {k: sec, t: "1.6 Glaciers and fjords in Norway", n: 2, ki: "materials/myp1/glaciers-and-fjords"}
-      - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: test, t: "End-of-unit test", f: "summative", ki: "materials/myp1/practice-test-earth-and-rocks-1-end-of-unit"}
+      - {k: buf, t: "Buffer: catch-up or extra practice", n: 2}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp1/practice-test-earth-and-rocks-1-end-of-unit.pdf"}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Physics"
