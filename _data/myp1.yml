@@ -3,7 +3,7 @@
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
 # f = formative / summative (only for assessed work), ki = link to the lesson's explanation page (Key ideas and practice),
 # doc = link to a printable pdf for the lesson (practical sheet or practice test),
-# docs = per lesson of a practical a list of pdfs {t: title, f: file}, e.g. instructions per group and a sheet per student,
+# docs = per lesson of a practical (or of a nos lesson) a list of pdfs {t: title, f: file}, e.g. instructions per group and a sheet per student,
 # parts = a note per lesson (the step of a practical, or what else happens that lesson).
 # A unit can have sheet = link to its status sheet (pdf). The unit's pdfs also show under the week plan.
 grade: "MYP 1"
@@ -16,8 +16,8 @@ units:
       - {k: nos, t: "Observing vs inferring", ki: "materials/myp1/observing-and-inferring"}
       - {k: nos, t: "Measuring", ki: "materials/myp1/measuring"}
       - {k: nos, t: "Drawing a line graph", ki: "materials/myp1/line-graphs"}
-      - {k: nos, t: "Using a Bunsen burner", ki: "materials/myp1/bunsen-burner"}
-      - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 2, f: "formative", parts: ["Measure: predict, then heat the water and record the temperature", "Explain: draw your graph and explain its shape"], doc: "assets/worksheets/myp1/boiling-water-practical-worksheet.pdf"}
+      - {k: nos, t: "Using a Bunsen burner", ki: "materials/myp1/bunsen-burner", docs: [[{t: "Prediction strip", f: "assets/worksheets/myp1/boiling-practical-prediction-strip.pdf"}]]}
+      - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 2, f: "formative", parts: ["Measure: heat the water, add cold water three times and write the temperature in your notebook", "Explain: draw your graph and compare it with your prediction"], docs: [[{t: "Instructions", f: "assets/worksheets/myp1/boiling-practical-1-instructions.pdf"}], [{t: "Instructions", f: "assets/worksheets/myp1/boiling-practical-2-instructions.pdf"}, {t: "Graph sheet", f: "assets/worksheets/myp1/boiling-practical-2-graph.pdf"}]]}
   - kind: subj
     subject: "Earth science"
     title: "Earth and Rocks 1"
