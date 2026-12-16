@@ -64,7 +64,7 @@ units:
       - {k: sec, t: "2.6 The immune system and white blood cells", n: 2}
       - {k: sec, t: "2.7 Diseases caused by fungi, bacteria and viruses", n: 2}
       - {k: sec, t: "2.8 Preventing and curing diseases; microbes in history", n: 2}
-      - {k: prac, t: "Semi-open practical: Which hand-washing method removes the most microbes?", n: 4, f: "summative"}
+      - {k: prac, t: "Semi-open practical: Which hand-washing method removes the most microbes?", n: 4, f: "summative", parts: ["Practice: plan a fair test for a different question", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
       - {k: test, t: "End-of-unit test", f: "summative"}
       - {k: rev, t: "Test review and feedback"}
       - {k: d, t: "Criterion D task: Antibiotic resistance: should antibiotics be harder to get?", n: 2, f: "summative"}
