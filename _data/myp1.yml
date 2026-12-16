@@ -1,7 +1,8 @@
 # MYP 1: units and lessons in teaching order.
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
-# f = formative / summative (only for assessed work), ki = link to the lesson's key ideas page.
+# f = formative / summative (only for assessed work), ki = link to the lesson's page (key ideas, practical sheet or practice test),
+# parts = a label per lesson of a practical. A unit can have sheet = link to its status sheet.
 grade: "MYP 1"
 units:
   - kind: start
@@ -11,11 +12,13 @@ units:
       - {k: nos, t: "What is science? Lab safety", n: 2, ki: "materials/myp1/what-is-science-lab-safety"}
       - {k: nos, t: "Observing vs inferring", ki: "materials/myp1/observing-and-inferring"}
       - {k: nos, t: "Measuring", ki: "materials/myp1/measuring"}
-      - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 3, f: "formative"}
+      - {k: nos, t: "Drawing a line graph", ki: "materials/myp1/line-graphs"}
+      - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 2, f: "formative", parts: ["Measure: predict, then heat the water and record the temperature", "Explain: draw your graph and explain its shape"], ki: "materials/myp1/boiling-water-practical"}
   - kind: subj
     subject: "Earth science"
     title: "Earth and Rocks 1"
-    status: prov
+    status: approved
+    sheet: "materials/myp1/earth-and-rocks-1-status-sheet"
     key_concept: "Change"
     related_concepts: "Evidence, transformation"
     global_context: "Orientation in space and time"
@@ -24,19 +27,21 @@ units:
     questions:
       factual: "How does a rock change into a metamorphic rock?"
       conceptual: "How can a rock tell us how it was formed?"
-      debatable: "Should people live close to a volcano?"
+      debatable: "Should the people of Hellesylt move away because of Åkneset?"
     atl: "Thinking: look closely at a rock and use what you see as evidence."
     lessons:
-      - {k: sec, t: "1.1 Recap: the Earth’s layers, igneous and sedimentary rocks"}
-      - {k: sec, t: "1.2 Metamorphic rocks", n: 2}
-      - {k: sec, t: "1.3 The rock cycle", n: 2}
-      - {k: prac, t: "Guided practical: Which rock samples are igneous, sedimentary or metamorphic?", n: 4, f: "formative"}
-      - {k: test, t: "Mid-unit test", f: "formative"}
+      - {k: sec, t: "1.1 Recap: the Earth’s layers, igneous and sedimentary rocks", ki: "materials/myp1/earth-layers-igneous-sedimentary"}
+      - {k: sec, t: "1.2 Metamorphic rocks", n: 2, ki: "materials/myp1/metamorphic-rocks"}
+      - {k: sec, t: "1.3 The rock cycle", n: 2, ki: "materials/myp1/rock-cycle"}
+      - {k: prac, t: "Guided practical: Which rock samples are igneous, sedimentary or metamorphic?", n: 2, f: "formative", parts: ["Measure: do the tests and record what you see", "Conclude: write a conclusion with evidence for each rock (criterion C)"], ki: "materials/myp1/rock-practical"}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
+      - {k: test, t: "Mid-unit test", f: "formative", ki: "materials/myp1/practice-test-earth-and-rocks-1-mid-unit"}
       - {k: rev, t: "Test review and feedback"}
-      - {k: sec, t: "1.4 Plates and the moving crust", n: 2}
-      - {k: sec, t: "1.5 Volcanoes and earthquakes", n: 2}
-      - {k: sec, t: "1.6 Glaciers and fjords in Norway", n: 2}
-      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: sec, t: "1.4 Plates and the moving crust", n: 2, ki: "materials/myp1/plates"}
+      - {k: sec, t: "1.5 Volcanoes and earthquakes", n: 2, ki: "materials/myp1/volcanoes-and-earthquakes"}
+      - {k: sec, t: "1.6 Glaciers and fjords in Norway", n: 2, ki: "materials/myp1/glaciers-and-fjords"}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
+      - {k: test, t: "End-of-unit test", f: "summative", ki: "materials/myp1/practice-test-earth-and-rocks-1-end-of-unit"}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Physics"
