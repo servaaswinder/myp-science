@@ -13,6 +13,7 @@ units:
       - {k: nos, t: "Observing vs inferring", ki: "materials/myp1/observing-and-inferring"}
       - {k: nos, t: "Measuring", ki: "materials/myp1/measuring"}
       - {k: nos, t: "Drawing a line graph", ki: "materials/myp1/line-graphs"}
+      - {k: nos, t: "Using a Bunsen burner", ki: "materials/myp1/bunsen-burner"}
       - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 2, f: "formative", parts: ["Measure: predict, then heat the water and record the temperature", "Explain: draw your graph and explain its shape"], ki: "materials/myp1/boiling-water-practical"}
   - kind: subj
     subject: "Earth science"
@@ -34,7 +35,6 @@ units:
       - {k: sec, t: "1.2 Metamorphic rocks", n: 2, ki: "materials/myp1/metamorphic-rocks"}
       - {k: sec, t: "1.3 The rock cycle", n: 2, ki: "materials/myp1/rock-cycle"}
       - {k: prac, t: "Guided practical: Which rock samples are igneous, sedimentary or metamorphic?", n: 2, f: "formative", parts: ["Measure: do the tests and record what you see", "Conclude: write a conclusion with evidence for each rock (criterion C)"], ki: "materials/myp1/rock-practical"}
-      - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: test, t: "Mid-unit test", f: "formative", ki: "materials/myp1/practice-test-earth-and-rocks-1-mid-unit"}
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "1.4 Plates and the moving crust", n: 2, ki: "materials/myp1/plates"}

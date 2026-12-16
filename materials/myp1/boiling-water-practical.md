@@ -5,16 +5,19 @@ grade: MYP 1
 gid: myp1
 unit: Getting started
 why: "A scientist does not just watch. First you say what you expect, and why. Then you measure, and see if you were right."
+photo: /assets/img/myp1/boiling-water-practical-top.jpg
+photo_alt: "Water with small bubbles in a steel pot on a lit gas ring."
+photo_caption: "Water in a pot on a gas ring. Photo: Anna Shvets, Pexels"
 ---
 
 <style>
-.obs{table-layout:fixed;font-size:.85rem}
-.obs th,.obs td{padding:5px 4px;border:1px solid var(--line);overflow-wrap:anywhere}
-.obs th:first-child,.obs td:first-child{width:5.5em;text-align:center}
-.obs th:nth-child(2),.obs td:nth-child(2){width:7.5em}
-.obs td{height:2.1em}
-@media print{.obs td{height:6.6mm}#lesson-2-explain{break-before:page}.obs.second{break-before:page}}
+.dl{margin:16px 0;font-weight:600}
+.dl a{display:inline-block;padding:10px 18px;border:2px solid var(--ink);text-decoration:none}
+.dl a:hover{background:var(--lime)}
+@media print{.dl{display:none}}
 </style>
+
+<p class="dl"><a href="{{ site.baseurl }}/assets/worksheets/myp1/boiling-water-practical-worksheet.pdf">Print the worksheet (pdf)</a></p>
 
 ## The question
 
@@ -22,29 +25,33 @@ why: "A scientist does not just watch. First you say what you expect, and why. T
 What happens to the temperature of water when you keep heating it?
 </div>
 
-Your teacher sets up two or three heating stations. A few groups work at each station. Every 30 seconds one group reads the thermometer. Everybody writes the number in their own table.
+Your group has its own heating set. You heat the water yourselves. Every 30 seconds one of you reads the thermometer. All of you write the number on your own worksheet.
 
-In lesson 1 you predict and measure. In lesson 2 you draw a graph and explain its shape. You use skills from [Measuring]({{ site.baseurl }}/materials/myp1/measuring) and [Drawing a line graph]({{ site.baseurl }}/materials/myp1/line-graphs).
+In lesson 1 you predict and measure. In lesson 2 you draw a graph and explain its shape. You write everything on the worksheet. Print it, or ask your teacher for a copy.
+
+You use skills from [Measuring]({{ site.baseurl }}/materials/myp1/measuring), [Drawing a line graph]({{ site.baseurl }}/materials/myp1/line-graphs) and [Using a Bunsen burner]({{ site.baseurl }}/materials/myp1/bunsen-burner). Nothing is new.
 
 ## Safety
 
-Read the [lab safety rules]({{ site.baseurl }}/materials/myp1/what-is-science-lab-safety) again. Your safety plan from lesson 2 of week 1 is for this practical.
+Read the [lab safety rules]({{ site.baseurl }}/materials/myp1/what-is-science-lab-safety) and the steps for [lighting and turning off a burner]({{ site.baseurl }}/materials/myp1/bunsen-burner) again.
 
-1. Wear safety glasses the whole time.
-2. Tie long hair back. Keep your bag under the table.
-3. Stand behind the line. Only your teacher touches the burner, the beaker and the hot water.
-4. Do not lean over the beaker. Steam burns.
-5. Hot glass looks like cold glass. Do not touch it.
-6. Thermometers in the lab only go up to 110 °C. Your teacher decides when to stop heating.
+1. Wear safety glasses the whole time. Tie long hair back. Keep your bag under the table.
+2. Stand up. Never lean over the beaker. Steam burns.
+3. Light and turn off the burner the way you learned. Never leave a blue flame alone.
+4. Hot glass looks like cold glass. Do not touch the beaker.
+5. Thermometers in the lab only go up to 110 °C. Your teacher tells you when to stop heating.
+6. Pour cold water slowly down the side of the beaker. The reader keeps hands away from the beaker.
 7. Something breaks or goes wrong? Step back and tell your teacher at once.
 8. Wash your hands at the end.
 
-## What you need
+Does your lab have a hot plate and no burner? Your teacher tells you what changes. The hot plate stays hot after you switch it off. Do not touch it.
 
-- your board and pen
-- a ruler
-- the results tables on this page
-- at the station, set up by your teacher: a burner, a glass beaker, a thermometer in a stand, a stopwatch, a measuring cylinder and cold tap water
+## What you need, per group
+
+- the worksheet and a pen
+- a burner with a tripod, gauze and heatproof mat
+- a glass beaker, a measuring cylinder and cold tap water
+- a thermometer in a stand, and a stopwatch
 
 ## Lesson 1: Measure
 
@@ -54,37 +61,26 @@ A **prediction** is what you think will happen, with a reason. Your teacher tell
 
 1. Start with 100 mL of cold water.
 2. Heat it.
-3. Each time it boils, your teacher adds 100 mL of cold water. This happens 3 times.
-4. You read the temperature every 30 seconds.
+3. Each time it boils, add 100 mL of cold water. Do this 3 times.
+4. Read the temperature every 30 seconds.
 
-Sketch the graph you expect on your board. Write one reason. Copy both in your notebook.
+Sketch the graph you expect on your worksheet. Write one reason.
 
 ### What you change, measure and keep the same
 
-You write down the time too. The amount of water changes when your teacher adds more. You measure the temperature with a thermometer, in °C. The burner, the thermometer and the time between readings stay the same.
+The amount of water changes when you add more. You measure the temperature with a thermometer, in °C. You also measure time. The burner, the thermometer and the time between readings stay the same.
 
 ### Heat and record
 
-1. Read the thermometer before heating. Write it at 0 s.
-2. Your teacher lights the burner and starts the stopwatch.
-3. Every 30 seconds one group reads the thermometer. Take turns. Keep your eyes level with the scale.
-4. Everyone writes the number in the table. In the last column, write what you see and hear.
-5. Keep reading when your teacher adds water. Do not skip a reading.
-6. Stop when your teacher says so.
+1. Build the set. The thermometer bulb must be in the water. It must not touch the glass.
+2. Read the thermometer before you heat. Write the number at 0 min.
+3. Light the burner. Start the stopwatch.
+4. Every 30 seconds, read the thermometer. Keep your eyes level with the scale. Take turns.
+5. Everyone writes the number in the results table. In the notes column, write what you see and hear.
+6. Add water when your teacher says so. Do not skip a reading.
+7. Stop when your teacher says so.
 
-Write only numbers under the headings. The unit is already in the heading. Do not worry if you need fewer rows than there are.
-
-<div markdown="1">
-
-<table class="obs"><thead><tr><th>Time (s)</th><th>Temperature (°C)</th><th>What I see</th></tr></thead><tbody><tr><td>0</td><td></td><td></td></tr><tr><td>30</td><td></td><td></td></tr><tr><td>60</td><td></td><td></td></tr><tr><td>90</td><td></td><td></td></tr><tr><td>120</td><td></td><td></td></tr><tr><td>150</td><td></td><td></td></tr><tr><td>180</td><td></td><td></td></tr><tr><td>210</td><td></td><td></td></tr><tr><td>240</td><td></td><td></td></tr><tr><td>270</td><td></td><td></td></tr><tr><td>300</td><td></td><td></td></tr><tr><td>330</td><td></td><td></td></tr><tr><td>360</td><td></td><td></td></tr><tr><td>390</td><td></td><td></td></tr><tr><td>420</td><td></td><td></td></tr><tr><td>450</td><td></td><td></td></tr><tr><td>480</td><td></td><td></td></tr><tr><td>510</td><td></td><td></td></tr></tbody></table>
-
-</div>
-
-<div markdown="1">
-
-<table class="obs second"><thead><tr><th>Time (s)</th><th>Temperature (°C)</th><th>What I see</th></tr></thead><tbody><tr><td>540</td><td></td><td></td></tr><tr><td>570</td><td></td><td></td></tr><tr><td>600</td><td></td><td></td></tr><tr><td>630</td><td></td><td></td></tr><tr><td>660</td><td></td><td></td></tr><tr><td>690</td><td></td><td></td></tr><tr><td>720</td><td></td><td></td></tr><tr><td>750</td><td></td><td></td></tr><tr><td>780</td><td></td><td></td></tr><tr><td>810</td><td></td><td></td></tr><tr><td>840</td><td></td><td></td></tr><tr><td>870</td><td></td><td></td></tr><tr><td>900</td><td></td><td></td></tr><tr><td>930</td><td></td><td></td></tr><tr><td>960</td><td></td><td></td></tr><tr><td>990</td><td></td><td></td></tr><tr><td>1020</td><td></td><td></td></tr><tr><td>1050</td><td></td><td></td></tr></tbody></table>
-
-</div>
+The unit is already in the heading. Write only the number.
 
 ### How sure are you?
 
@@ -104,7 +100,7 @@ Put your prediction next to your graph.
 
 1. What is the same? What is different?
 2. Pick the biggest difference. Explain it. What was happening in the beaker?
-3. Use what you wrote in the last column of your table as evidence.
+3. Use your notes column as evidence.
 
 ### Questions
 
@@ -112,18 +108,13 @@ Put your prediction next to your graph.
 
 1. Write a sentence about what happens to the temperature. Use numbers from your graph.
 
-**How did you find out?**
-
-{:start="2"}
-2. Write the method in your own words. Use numbered steps.
-
 **How sure are you?**
 
-{:start="3"}
-3. Which part of your graph are you most sure about? Which part are you least sure about? Why?
-4. Two groups heated water at different stations. Their highest temperatures were not exactly the same. Give two reasons.
+{:start="2"}
+2. Which part of your graph are you most sure about? Which part are you least sure about? Why?
+3. Two groups heated water at different benches. Their highest temperatures were not exactly the same. Give two reasons.
 
 **How could you be more sure?**
 
-{:start="5"}
-5. Write two changes that would make your results more trustworthy.
+{:start="4"}
+4. Write one change that would make your results more trustworthy.
