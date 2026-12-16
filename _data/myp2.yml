@@ -1,7 +1,7 @@
 # MYP 2: units and lessons in teaching order.
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
-# f = formative / summative / "summative, no grade" (only for assessed work).
+# f = formative / summative (only for assessed work).
 grade: "MYP 2"
 units:
   - kind: start
@@ -29,12 +29,12 @@ units:
       - {k: sec, t: "1.2 Distance-time and speed-time graphs", n: 2}
       - {k: sec, t: "1.3 Acceleration", n: 2}
       - {k: sec, t: "1.4 Solving problems about motion", n: 2}
-      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: test, t: "Mid-unit test", f: "formative"}
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "1.5 Contact and non-contact forces", n: 2}
       - {k: sec, t: "1.6 Forces in one line and the resultant force", n: 2}
       - {k: sec, t: "1.7 Friction in everyday life", n: 2}
-      - {k: prac, t: "Guided practical: Which surface gives the most friction?", n: 4, f: "summative"}
+      - {k: prac, t: "Guided practical: Which surface gives the most friction?", n: 4, f: "formative"}
       - {k: sec, t: "1.8 Forces and motion", n: 2}
       - {k: buf, t: "Recap before the test"}
       - {k: test, t: "End-of-unit test", f: "summative"}
@@ -58,7 +58,7 @@ units:
       - {k: sec, t: "2.2 Comparing and drawing microbes", n: 2}
       - {k: sec, t: "2.3 How fast do microbes spread and multiply?", n: 2}
       - {k: sec, t: "2.4 Helpful micro-organisms", n: 2}
-      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: test, t: "Mid-unit test", f: "formative"}
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "2.5 Skin, mucus, tears and saliva as barriers", n: 2}
       - {k: sec, t: "2.6 The immune system and white blood cells", n: 2}
@@ -87,17 +87,17 @@ units:
       - {k: sec, t: "3.2 Energy stores and transfers", n: 2}
       - {k: sec, t: "3.3 Kinetic energy", n: 2}
       - {k: sec, t: "3.4 Gravitational potential energy", n: 2}
-      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: test, t: "Mid-unit test", f: "formative"}
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "3.5 Conservation of energy", n: 2}
       - {k: sec, t: "3.6 Motion without friction", n: 2}
       - {k: sec, t: "3.7 Energy bar charts: following the energy", n: 2}
       - {k: sec, t: "3.8 Friction: where does the energy go?", n: 2}
-      - {k: d, t: "Criterion D task: Hydropower in Norway: who gains and who loses?", n: 2, f: "summative"}
+      - {k: d, t: "Criterion D task: Hydropower in Norway: who gains and who loses?", n: 2, f: "formative"}
       - {k: test, t: "End-of-unit test", f: "summative"}
       - {k: rev, t: "Test review and feedback"}
   - kind: end
     title: "Open investigation"
-    text: "You choose your own research question, plan the investigation, carry it out and write a lab report. It takes six lessons and is assessed on criteria B and C."
+    text: "You choose your own research question, plan the investigation, carry it out and write a lab report. It takes six lessons. You get feedback on criteria B and C."
     lessons:
-      - {k: oip, t: "Open investigation: What affects the bounce height of a ball?", n: 6, f: "summative"}
+      - {k: oip, t: "Open investigation: What affects the bounce height of a ball?", n: 6, f: "formative"}

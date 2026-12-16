@@ -1,7 +1,7 @@
 # MYP 5: units and lessons in teaching order.
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
-# f = formative / summative / "summative, no grade" (only for assessed work).
+# f = formative / summative (only for assessed work).
 grade: "MYP 5"
 units:
   - kind: start
@@ -11,10 +11,6 @@ units:
       - {k: nos, t: "Models and evidence", ki: "materials/myp5/models-and-evidence"}
       - {k: nos, t: "Uncertainties, best-fit lines", ki: "materials/myp5/uncertainties-best-fit-lines"}
       - {k: nos, t: "Evaluating a method", ki: "materials/myp5/evaluating-a-method"}
-      - {k: nos, t: "Momentum: mass times velocity"}
-      - {k: nos, t: "Momentum: conservation in collisions"}
-      - {k: nos, t: "Momentum: impulse and safety"}
-      - {k: nos, t: "Momentum: practice and check"}
   - kind: subj
     subject: "Physics"
     title: "Electricity and Magnetism"
@@ -35,12 +31,13 @@ units:
       - {k: sec, t: "1.3 Ohm's law: V = IR", n: 2}
       - {k: prac, t: "Semi-open practical: How does one property of a wire (length, thickness or material) affect its resistance?", n: 4, f: "summative"}
       - {k: sec, t: "1.4 Resistors in series and parallel", n: 2}
-      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: test, t: "Mid-unit test", f: "formative"}
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "1.5 Magnetic materials and magnets", n: 2}
       - {k: sec, t: "1.6 Magnetic fields and field lines", n: 2}
       - {k: sec, t: "1.7 The Earth's magnetic field", n: 2}
       - {k: sec, t: "1.8 Electromagnets", n: 2}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: test, t: "End-of-unit test", f: "summative"}
       - {k: rev, t: "Test review and feedback"}
       - {k: d, t: "Criterion D task: Power from shore: should oil and gas platforms run on electricity from land?", n: 2, f: "summative"}
@@ -63,13 +60,14 @@ units:
       - {k: sec, t: "2.2 Recap: relative atomic and molecular mass"}
       - {k: sec, t: "2.3 Percentage composition", n: 2}
       - {k: sec, t: "2.4 Stoichiometric calculations", n: 2}
-      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: test, t: "Mid-unit test", f: "formative"}
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "2.5 Concentration of solutions", n: 2}
       - {k: sec, t: "2.6 Properties of acids and bases", n: 2}
       - {k: sec, t: "2.7 Neutralisation and forming salts", n: 2}
       - {k: sec, t: "2.8 Concentration calculations and titration", n: 2}
-      - {k: prac, t: "Guided practical: Titration: do different vinegars contain what the label says?", n: 4, f: "summative"}
+      - {k: prac, t: "Guided practical: Titration: do different vinegars contain what the label says?", n: 4, f: "formative"}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: test, t: "End-of-unit test", f: "summative"}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
@@ -91,17 +89,19 @@ units:
       - {k: sec, t: "3.2 DNA replication", n: 2}
       - {k: sec, t: "3.3 From DNA to protein", n: 2}
       - {k: sec, t: "3.4 Variation between species and individuals", n: 2}
-      - {k: test, t: "Mid-unit test", f: "summative"}
+      - {k: test, t: "Mid-unit test", f: "formative"}
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "3.5 Genes, chromosomes and inheritance", n: 2}
       - {k: sec, t: "3.6 Changes in DNA", n: 2}
       - {k: sec, t: "3.7 DNA profiling", n: 2}
       - {k: sec, t: "3.8 Genetic modification and ethics", n: 2}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: test, t: "End-of-unit test", f: "summative"}
       - {k: rev, t: "Test review and feedback"}
-      - {k: d, t: "Criterion D task: Sterile or genetically modified salmon: should Norway allow it?", n: 2, f: "summative"}
+      - {k: d, t: "Criterion D task: Sterile or genetically modified salmon: should Norway allow it?", n: 2, f: "formative"}
   - kind: end
     title: "Individual investigation"
     text: "You investigate your own question in six lessons and write a full lab report with background theory, data processing and an evaluation. It is practice for the internal assessment in the Diploma Programme."
     lessons:
-      - {k: oip, t: "Individual investigation (bridge to DP): What affects how fast an enzyme works?", n: 6, f: "summative"}
+      - {k: oip, t: "Individual investigation (bridge to DP): What affects how fast an enzyme works?", n: 6, f: "formative"}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
