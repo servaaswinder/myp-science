@@ -58,7 +58,7 @@ units:
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "2.5 Solutions, solubility and saturation", n: 2}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: prac, t: "Semi-open practical: How does temperature affect the solubility of a salt?", n: 4, f: "summative"}
+      - {k: prac, t: "Semi-open practical: How does temperature affect the solubility of a salt?", n: 4, f: "summative", parts: ["Practice: plan an investigation for a different question, with variables and a hypothesis", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
       - {k: sec, t: "2.6 Water, hydrogen bonds and surface tension", n: 2}
       - {k: sec, t: "2.7 Acids, bases, pH and indicators", n: 2}
       - {k: sec, t: "2.8 Strong or concentrated? Household acids and bases", n: 2}

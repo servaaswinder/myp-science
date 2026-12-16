@@ -241,7 +241,7 @@ for(const g of G){
   const f=SRC['myp'+g.slice(4)],lessons=[],units=[];FR[g]=[];
   f.units.forEach(u=>{
     const ls=[];
-    u.lessons.forEach(it=>{const n=it.n||1;for(let i=1;i<=n;i++){lessons.push([0,it.t,it.k,it.f||'',n>1&&['prac','oip','d'].includes(it.k)?i+'/'+n:'',it.ki||'']);ls.push(lessons.length)}});
+    u.lessons.forEach(it=>{const n=it.n||1;for(let i=1;i<=n;i++){lessons.push([0,it.t,it.k,it.f||'',n>1&&['prac','oip','d'].includes(it.k)?i+'/'+n:'',it.ki||'',(it.parts||[])[i-1]||'']);ls.push(lessons.length)}});
     if(u.kind==='subj')FR[g].push([u.title,u.key_concept,u.related_concepts,u.global_context,u.soi,[u.questions.factual,u.questions.conceptual,u.questions.debatable],u.exploration,u.atl,u.status]);
     else if(u.kind==='start')START[g]=[u.title,u.text];else END[g]=[u.title,u.text];
     const nt=u.lessons.filter(x=>x.k==='test').reduce((a,x)=>a+(x.n||1),0);
@@ -266,7 +266,7 @@ const M={};
 for(const g of G){
   const gd=DATA.grades[g],uo={};
   gd.units.forEach((u,i)=>u.ls.forEach(n=>uo[n]=i));
-  const ls=gd.lessons.map((l,i)=>({n:i+1,w:l[0],s:l[1],k:l[2],f:l[3],p:l[4],ki:l[5],u:uo[i+1]}));
+  const ls=gd.lessons.map((l,i)=>({n:i+1,w:l[0],s:l[1],k:l[2],f:l[3],p:l[4],ki:l[5],pt:l[6],u:uo[i+1]}));
   const byW={};ls.forEach(l=>(byW[l.w]=byW[l.w]||[]).push(l));
   for(const w in byW){const pos=TT[g].map((d,i)=>i).filter(i=>!closed(+w,TT[g][i]));byW[w].forEach((l,j)=>{l.c=pos[j];l.d=TT[g][pos[j]]})}
   const units=gd.units.map((u,i)=>{
@@ -287,8 +287,8 @@ const uname=(g,u)=>u.kind==='subj'?'Unit '+subjN(g,u):u.t;
 /* lesson text */
 const txt=l=>{
   if(l.k==='prac'||l.k==='oip'){const [h,...q]=l.s.split(': ');const i=l.p?+l.p.split('/')[0]:1,n=l.p?+l.p.split('/')[1]:1;
-    return i===1?'<b>'+esc(h)+'</b>'+(q.length?' '+esc(q.join(': ')):'')+(n>1?' <span class="soft">(1 of '+n+')</span>':'')
-      :'<b>'+esc(h)+'</b> <span class="soft">'+i+' of '+n+'</span>'}
+    return i===1?'<b>'+esc(h)+'</b>'+(q.length?' '+esc(q.join(': ')):'')+(n>1?' <span class="soft">(1 of '+n+(l.pt?' · '+esc(l.pt.split(':')[0]):'')+')</span>':'')
+      :'<b>'+esc(h)+'</b> <span class="soft">'+i+' of '+n+(l.pt?' · '+esc(l.pt.split(':')[0]):'')+'</span>'}
   if(l.k==='d'){const i=l.p?+l.p.split('/')[0]:1,n=l.p?+l.p.split('/')[1]:1;return i===1?'<b>Criterion D task</b> '+esc(l.s.replace('Criterion D task: ',''))+(n>1?' <span class="soft">(1 of '+n+')</span>':''):'<b>Criterion D task</b> <span class="soft">'+i+' of '+n+'</span>'}
   if(l.k==='test')return '<b>'+esc(l.s)+'</b>';
   return esc(l.s);
@@ -361,7 +361,7 @@ function home(){
   </div>
 </div></section>
 <section class="band lime"><div class="in two">
-  <div><h2>How a unit runs</h2><p>A unit takes about six weeks and is about one science, such as physics or biology. It has eight sections. You take a mid-unit test after section 4 and an end-of-unit test after section 8. The big practical comes right after the section it belongs to, before the test, and you write a lab report about it. Some units also have a criterion D task about science in society.</p><p>There are three kinds of big practical. In a guided practical you get the question and the method, and we mark your results and conclusion (criterion C). In a semi-open practical you get the question and plan the method yourself (B and C). In an open practical you get a topic and choose your own question (B and C). Each year you get a bit more freedom.</p></div>
+  <div><h2>How a unit runs</h2><p>A unit takes about six weeks and is about one science, such as physics or biology. It has eight sections. You take a mid-unit test after section 4 and an end-of-unit test after section 8. The big practical comes right after the section it belongs to, before the test, and you write a lab report about it. When it counts for your grade, it takes four lessons. In the first you practise planning. In the other three you plan, measure and write your report in class, and those count. Some units also have a criterion D task about science in society.</p><p>There are three kinds of big practical. In a guided practical you get the question and the method, and we mark your results and conclusion (criterion C). In a semi-open practical you get the question and plan the method yourself (B and C). In an open practical you get a topic and choose your own question (B and C). Each year you get a bit more freedom.</p></div>
   <div>
     <p class="soft" style="font-size:14px;margin:0">One block is one lesson. Example: a physics unit of 26 lessons.</p>
     <div class="rh">
@@ -414,7 +414,7 @@ function strip(g){
 }
 const DAYL=['Monday','Tuesday','Wednesday','Thursday','Friday'];
 function full(l){
-  if(l.k==='prac'||l.k==='oip'){const [h,...q]=l.s.split(': ');const part=l.p?' <span class="soft">(lesson '+l.p.replace('/',' of ')+')</span>':'';return q.length?'<b>'+esc(h)+'</b>: '+esc(q.join(': '))+part:'<b>'+esc(l.s)+'</b>'+part}
+  if(l.k==='prac'||l.k==='oip'){const [h,...q]=l.s.split(': ');const part=l.p?' <span class="soft">(lesson '+l.p.replace('/',' of ')+')</span>':'',pt=l.pt?'<br>'+esc(l.pt):'';return (q.length?'<b>'+esc(h)+'</b>: '+esc(q.join(': '))+part:'<b>'+esc(l.s)+'</b>'+part)+pt}
   if(l.k==='d'){const part=l.p?' <span class="soft">(lesson '+l.p.replace('/',' of ')+')</span>':'';return '<b>Criterion D task</b>: '+esc(l.s.replace('Criterion D task: ',''))+part+(l.f?' <span class="soft">('+l.f+')</span>':'')}
   return txt(l)+(l.f?' <span class="soft">('+l.f+')</span>':'');
 }

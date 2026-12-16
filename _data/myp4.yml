@@ -63,7 +63,7 @@ units:
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "2.5 Newton's first and third laws", n: 2}
       - {k: sec, t: "2.6 Newton's second law", n: 2}
-      - {k: prac, t: "Semi-open practical: How does the accelerating force affect the acceleration of a trolley?", n: 4, f: "summative"}
+      - {k: prac, t: "Semi-open practical: How does the accelerating force affect the acceleration of a trolley?", n: 4, f: "summative", parts: ["Practice: plan an investigation and choose a good range of values", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
       - {k: sec, t: "2.7 Momentum", n: 2}
       - {k: sec, t: "2.8 Mechanical energy and its conservation", n: 2}
       - {k: test, t: "End-of-unit test", f: "summative"}

@@ -55,7 +55,7 @@ units:
     lessons:
       - {k: sec, t: "2.1 Measuring distance and time", n: 2}
       - {k: sec, t: "2.2 Calculating speed", n: 2}
-      - {k: prac, t: "Semi-open practical: How does ramp height affect the average speed of a toy car?", n: 4, f: "summative"}
+      - {k: prac, t: "Semi-open practical: How does ramp height affect the average speed of a toy car?", n: 4, f: "summative", parts: ["Practice: plan a fair test for a different question", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
       - {k: sec, t: "2.3 Distance-time graphs", n: 2}
       - {k: sec, t: "2.4 Speeding up and slowing down", n: 2}
       - {k: sec, t: "2.5 Reading speed-time graphs", n: 2}
