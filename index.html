@@ -192,7 +192,7 @@ tr.flash>*{background:var(--lime)!important;color:var(--ink)!important}
 .counts span{font-size:15px;color:#cdd5e6}
 .asg th,.asg td{padding:10px 8px;border-bottom:1px solid rgb(255 255 255/.18);text-align:left;vertical-align:top}
 .asg thead th{font-size:14px;border-bottom:2px solid currentColor}
-.asg thead th:nth-child(n+4){text-align:center}.asg td.c{text-align:center;color:var(--hi);font-size:20px;width:3.2em}
+.asg thead th:nth-child(n+4){text-align:center}.asg td.c{text-align:center;color:var(--hi);font-size:14px;font-weight:700;line-height:1.6;height:auto;width:3.2em;vertical-align:baseline}.asg td.c .fa-t{color:#cdd5e6;font-weight:500}
 .asg td.u{color:#cdd5e6}
 footer.band{background:var(--navy);color:var(--on);border-top:1px solid rgb(255 255 255/.12)}
 footer .cols{display:grid;gap:20px 48px}
@@ -372,7 +372,7 @@ function home(){
 </div></section>
 <section class="band navyb"><div class="in">
   <h2>Four criteria, each marked 0–8</h2>
-  <p class="soft" style="max-width:52em">Your work is marked with the MYP science rubrics. A rubric is a table that describes each level. In MYP 1 most tasks are formative: you get feedback. A few tasks are summative. We mark them with the Year 1 rubrics, but you still get no grade. MYP 2 uses the Year 3 rubrics and MYP 4 the Year 5 rubrics. You find your grades in the June report.</p>
+  <p class="soft" style="max-width:52em">Your work is marked with the MYP science rubrics. A rubric is a table that describes each level. Formative tasks give you feedback, so you can get better. Summative tasks give you a mark from 0 to 8. Each criterion gets a summative mark at least twice a year: in the autumn and in the spring. MYP 2 uses the Year 3 rubrics and MYP 4 the Year 5 rubrics. You find your grades in the June report.</p>
   <div class="crit">
     <div><b>A</b><h3>Knowing and understanding</h3><p>Can you explain the science and use it in a new situation? The mid-unit and end-of-unit tests check this.</p></div>
     <div><b>B</b><h3>Inquiring and designing</h3><p>You plan a practical with a research question, a hypothesis, variables and a method.</p></div>
@@ -482,7 +482,7 @@ function sumT(g,u){
   if(!it.length)return '';
   const cr=l=>l.k==='test'?'A':l.k==='prac'?(l.s.startsWith('Guided')?'C':'B C'):'D';
   const nm=l=>l.s;
-  return '<p class="lab sah">'+(g==='MYP 1'?'Summative assessment (rubric, no grade)':'Summative assessment')+'</p><ul class="sa">'+it.map(l=>'<li><b>'+cr(l)+'</b><span>'+esc(nm(l))+' <span class="soft">· week '+l.w+'</span></span></li>').join('')+'</ul>';
+  return '<p class="lab sah">'+'Summative assessment'+'</p><ul class="sa">'+it.map(l=>'<li><b>'+cr(l)+'</b><span>'+esc(nm(l))+' <span class="soft">· week '+l.w+'</span></span></li>').join('')+'</ul>';
 }
 function unitBand(g,u){
   const m=M[g];
@@ -506,10 +506,11 @@ function assess(g){
     else if(l.k==='d'&&(!l.p||l.p.startsWith('1/'))){cr='D';t=l.s}
     if(!cr)return;
     const last=l.p?m.ls.filter(x=>x.s===l.s).slice(-1)[0].w:l.w;
-    [...cr].forEach(c=>n[c]++);
-    rows.push('<tr><th scope="row">'+(last>l.w?l.w+'–'+last:l.w)+'</th><td>'+esc(t)+(l.f?' <span class="soft">('+l.f+')</span>':'')+'</td><td class="u">'+esc(uname(g,m.units[l.u]))+'</td>'+'ABCD'.split('').map(c=>'<td class="c">'+(cr.includes(c)?'<span aria-label="criterion '+c+'">●</span>':'')+'</td>').join('')+'</tr>');
+    const sa=(l.f||'').startsWith('summative');
+    if(sa)[...cr].forEach(c=>n[c]++);
+    rows.push('<tr><th scope="row">'+(last>l.w?l.w+'–'+last:l.w)+'</th><td>'+esc(t)+'</td><td class="u">'+esc(uname(g,m.units[l.u]))+'</td>'+'ABCD'.split('').map(c=>'<td class="c">'+(cr.includes(c)?(sa?'<span class="sa-t" aria-label="criterion '+c+', summative">SA</span>':l.f?'<span class="fa-t" aria-label="criterion '+c+', formative">FA</span>':'<span aria-label="criterion '+c+'">●</span>'):'')+'</td>').join('')+'</tr>');
   });
-  const intro=g==='MYP 1'?'Most tasks are formative: you get feedback. The summative tasks are marked with the Year 1 rubrics, but you get no grade.':'Each criterion gets a mark from 0 to 8 with the '+RUB[g]+' rubrics. You find your grade in the June report.';
+  const intro='Formative tasks (FA) give you feedback. Summative tasks (SA) get a mark from 0 to 8 with the '+RUB[g]+' rubrics. Together with your marks from the autumn, they give your grade in the June report. The boxes count the summative tasks this spring.';
   return '<section class="band navyb" id="assess"><div class="in"><h2>Assessment</h2><p class="soft" style="max-width:52em">'+intro+'</p>'
    +'<div class="counts">'+'ABCD'.split('').map(c=>'<div><b>'+c+' '+n[c]+'×</b><span>'+({A:'Knowing and understanding',B:'Inquiring and designing',C:'Processing and evaluating',D:'Reflecting on impacts'}[c])+'</span></div>').join('')+'</div>'
    +'<div class="scroll"><table class="asg stack"><thead><tr><th scope="col">Week</th><th scope="col">Task</th><th scope="col">Unit</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th></tr></thead><tbody>'+rows.join('')+'</tbody></table></div></div></section>';

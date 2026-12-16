@@ -1,7 +1,7 @@
 # MYP 1: units and lessons in teaching order.
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
-# f = formative / summative / "summative, no grade" (only for assessed work), ki = link to the lesson's key ideas page.
+# f = formative / summative (only for assessed work), ki = link to the lesson's key ideas page.
 grade: "MYP 1"
 units:
   - kind: start
@@ -36,7 +36,7 @@ units:
       - {k: sec, t: "1.4 Plates and the moving crust", n: 2}
       - {k: sec, t: "1.5 Volcanoes and earthquakes", n: 2}
       - {k: sec, t: "1.6 Glaciers and fjords in Norway", n: 2}
-      - {k: test, t: "End-of-unit test", f: "formative"}
+      - {k: test, t: "End-of-unit test", f: "summative"}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Physics"
@@ -55,7 +55,7 @@ units:
     lessons:
       - {k: sec, t: "2.1 Measuring distance and time", n: 2}
       - {k: sec, t: "2.2 Calculating speed", n: 2}
-      - {k: prac, t: "Semi-open practical: How does ramp height affect the average speed of a toy car?", n: 4, f: "summative, no grade"}
+      - {k: prac, t: "Semi-open practical: How does ramp height affect the average speed of a toy car?", n: 4, f: "summative"}
       - {k: sec, t: "2.3 Distance-time graphs", n: 2}
       - {k: sec, t: "2.4 Speeding up and slowing down", n: 2}
       - {k: sec, t: "2.5 Reading speed-time graphs", n: 2}
@@ -65,7 +65,7 @@ units:
       - {k: sec, t: "2.7 Measuring forces, weight and gravity", n: 2}
       - {k: sec, t: "2.8 Balanced and unbalanced forces", n: 2}
       - {k: sec, t: "2.9 Forces and motion in real life", n: 2}
-      - {k: test, t: "End-of-unit test", f: "summative, no grade"}
+      - {k: test, t: "End-of-unit test", f: "summative"}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Biology"
@@ -92,9 +92,9 @@ units:
       - {k: sec, t: "3.6 Food chains and food webs", n: 2}
       - {k: sec, t: "3.7 Relationships between organisms", n: 2}
       - {k: sec, t: "3.8 A local ecosystem on Karmøy", n: 2}
-      - {k: test, t: "End-of-unit test", f: "summative, no grade"}
+      - {k: test, t: "End-of-unit test", f: "summative"}
       - {k: rev, t: "Test review and feedback"}
-      - {k: d, t: "Criterion D task: Cleaner fish or closed cages: how can science make salmon farms less harmful?", n: 2, f: "summative, no grade"}
+      - {k: d, t: "Criterion D task: Cleaner fish or closed cages: how can science make salmon farms less harmful?", n: 2, f: "summative"}
   - kind: end
     title: "Final investigation"
     text: "You get a question, plan a fair test yourself and do it. Then you write a short report and get feedback on it."
