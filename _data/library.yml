@@ -40,6 +40,7 @@ pages:
   materials/myp1/claim-and-evidence: [Observing and inquiring, Lab reports and evaluation]
   materials/myp2/fair-tests-variables: Observing and inquiring
   materials/myp2/tables-and-line-graphs: Tables and graphs
+  materials/myp2/bar-charts: Tables and graphs
   materials/myp3/research-questions-and-hypotheses: Observing and inquiring
   materials/myp3/repeats-averages-anomalies: Measuring and uncertainty
   materials/myp4/reliability-and-validity: Measuring and uncertainty
@@ -54,3 +55,11 @@ pages:
   materials/myp1/plates: Earth science
   materials/myp1/volcanoes-and-earthquakes: Earth science
   materials/myp1/glaciers-and-fjords: Earth science
+  materials/myp2/speed: Physics
+  materials/myp2/motion-graphs: Physics
+  materials/myp2/acceleration: Physics
+  materials/myp2/solving-motion-problems: Physics
+  materials/myp2/forces: Physics
+  materials/myp2/resultant-force: Physics
+  materials/myp2/friction: Physics
+  materials/myp2/forces-and-motion: Physics
