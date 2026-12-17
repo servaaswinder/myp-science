@@ -18,7 +18,7 @@ units:
     related_concepts: "Movement, models"
     global_context: "Orientation in space and time"
     exploration: "Exploring space: from Galileo’s falling objects to rockets launched from Andøya in northern Norway."
-    soi: "Galileo’s models of falling objects still work today, from paper cones in the lab to astronauts on the Moon."
+    soi: "Galileo’s models of falling objects still work today, from paper cake cases in the lab to astronauts on the Moon."
     questions:
       factual: "What is g, and what is its value on Earth?"
       conceptual: "Why does a heavy paper cone fall faster than a light one, while a hammer and a feather fall equally fast on the Moon?"
@@ -29,10 +29,12 @@ units:
       - {k: sec, t: "1.2 The constant-acceleration model", n: 2}
       - {k: sec, t: "1.3 Force, friction and air resistance", n: 2}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: prac, t: "Guided practical: How does mass affect the fall of paper cones?", n: 4, f: "formative"}
+      - {k: prac, t: "Guided practical: How does mass affect the fall of paper cake cases?", n: 2, f: "formative", parts: ["Measure: drop the cake cases and write the times in your notebook", "Process and conclude: means, speeds, a line graph and your conclusion (criterion C)"]}
       - {k: sec, t: "1.4 Gravitational force and g", n: 2}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."]}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."]}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Chemistry"
