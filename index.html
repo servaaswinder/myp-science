@@ -430,7 +430,7 @@ function lmat(g,l){
   if(l.k==='prac')return (l.docs.length?l.docs.map(d=>lk(d.f,d.t+' (pdf)')).join(''):l.doc?lk(l.doc,'Practical sheet (pdf)'):a('Practical sheet'))+'<button class="btn" data-go="lab">What goes in your lab report</button>'+a('Hand in through Toddle ↗');
   if(l.k==='d')return l.p&&l.p.startsWith('1/')?a('Criterion D task sheet')+'<span class="soft">Start searching in class and go on at home. You write the task in class next lesson.</span>':a('Criterion D task sheet')+a('Hand in through Toddle ↗');
   if(l.k==='oip')return a('Open investigation guide')+a('Hand in through Toddle ↗');
-  if(l.k==='nos')return l.ki?lk(l.ki,'Key ideas and practice: '+l.s):a('Key ideas: '+l.s);
+  if(l.k==='nos')return (l.ki?lk(l.ki,'Key ideas and practice: '+l.s):a('Key ideas: '+l.s))+l.docs.map(d=>lk(d.f,d.t+' (pdf)')).join('');
   return '<span class="soft">No new material. Catch up, or try the next level of Check your understanding.</span>';
 }
 function openL(i,sc){
@@ -474,6 +474,7 @@ function mats(g,u){
   const docs=[];
   if(u.sheet)docs.push(lk(u.sheet,'Status sheet (pdf)'));else if(subj)docs.push(ph('Status sheet'));
   u.L.filter(l=>l.k==='test').forEach(l=>docs.push(l.doc?lk(l.doc,'Practice '+l.s.toLowerCase()+' (pdf)'):ph('Practice '+l.s.toLowerCase())));
+  u.L.filter(l=>l.k==='nos'&&l.docs.length).forEach(l=>l.docs.forEach(d=>docs.push(lk(d.f,d.t+' (pdf)'))));
   const pr=[];u.L.filter(l=>l.k==='prac').forEach(l=>{if(!pr.some(x=>x.s===l.s))pr.push(l)});
   pr.forEach(l=>{const t='Practical sheet'+(pr.length>1?': '+l.s.split(': ').slice(1).join(': '):''),ps=u.L.filter(x=>x.k==='prac'&&x.s===l.s);if(ps.some(x=>x.docs.length))ps.forEach((x,j)=>x.docs.forEach(d=>docs.push(lk(d.f,'Practical'+(ps.length>1?' lesson '+(j+1):'')+': '+d.t.toLowerCase()+' (pdf)'))));else docs.push(l.doc?lk(l.doc,t+' (pdf)'):ph(t))});
   if(!pages.some(l=>l.ki)&&!docs.some(d=>!d.includes(' ph'))&&!subj)return '';

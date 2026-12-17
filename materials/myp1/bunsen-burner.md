@@ -10,51 +10,57 @@ why: "Many practicals need heat. A Bunsen burner gives it. You must know how to 
 ## Key ideas
 
 <div class="key" markdown="1">
-A **Bunsen burner** burns gas to heat things. You light it with the air hole closed. Then you open the air hole to get a hot blue flame.
+A **Bunsen burner** burns gas to heat things. You light it with the air inlet closed. Then you open the air inlet to get a hot blue flame.
 </div>
 
 ### The parts
 
-Look at the drawing. Each part has a job.
+Look at the drawing. The burner is cut open, so you can see inside. Each part has a job.
 
-<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 400" font-family="sans-serif" font-size="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" role="img" aria-label="Side view of a Bunsen burner with labels. From the bottom: a wide base, a short column with rubber tubing that goes off to the gas tap, a collar with an air hole around the bottom of a tall thin barrel, and a flame on top of the barrel." style="display:block;width:100%;max-width:540px;height:auto;margin:12px 0" xmlns:c2pa="http://c2pa.org/manifest"><rect x="102" y="346" width="216" height="24" rx="7"/><rect x="190" y="318" width="40" height="28"/><rect x="194" y="100" width="32" height="182"/><rect x="186" y="282" width="48" height="36" rx="3"/><rect x="200" y="292" width="20" height="16" rx="8"/><path d="M230 326H252M230 338H252"/><path d="M252 324H322M252 340H322"/><path d="M322 324l6 4l-6 4l6 4l-6 4M322 340"/><path d="M197 100C190 78 196 48 210 14C224 48 230 78 223 100Z" fill="currentColor" fill-opacity="0.1"/><path d="M203 100C201 86 205 72 210 60C215 72 219 86 217 100"/><path d="M122 300H178M170 294l8 6l-8 6"/><g fill="currentColor" stroke="none"><text x="112" y="305" text-anchor="end">air</text><text x="352" y="56">flame</text><text x="352" y="196">barrel</text><text x="352" y="306">collar and air hole</text><text x="352" y="338">tubing to the gas tap</text><text x="8" y="364">base</text></g><g stroke-width="1.2"><path d="M232 50H346M228 190H346M236 300H346"/><path d="M54 358H102"/></g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2YzFhYjk0NC0xNTVkLTQ2NTktOWMwNy02YzZlMWRhMzM4MTcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaER/pXKJ7VGcAHKuU/8w+rMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0N2NiNTQ0MC0wNDAxLTQ1OGUtODZmYy1jYTM3MjZjYjk1NDFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoiSy+UD2riwxp4F4bOYr86gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg+JOch/dMAFbaZaR8xCgrt5OUSoC8XzPEXmna9vfZk+WkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLHd5GneKhn2R1bvA0QcJCcAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINfma6YH/CfV7nUtPfwzVm77km/dJmdJu78XSm98u7JSZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQYxZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjZjMWFiOTQ0LTE1NWQtNDY1OS05YzA3LTZjNmUxZGEzMzgxNy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQwNjU1MzA5LTcwNjYtNDdmNC04ZjRkLWJkYWY5MmQxMTEyYXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD4k5yH90wAVtplpHzEKCu3k5RKgLxfM8Readr299mT5aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggHdzVC3QBNCAM3WpaT1GiN3Y/lc8ASzAJnNIaf9PjSVSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg13ezIW0K9t/Pw5W/P/sGgoQceiGcH+L1y+vw+ynWTkd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQE9iLj8GbFNNTkg5R4Q0MGpoAwMjtkBsGZmbFTA5joSptr3zRsFYpNedh+KrQBgAefy40B4b/IZ9nfvzizUhSNU=</c2pa:manifest></metadata></svg><figcaption>A Bunsen burner from the side, with its flame lit. The air hole is open. The arrow shows air going in.</figcaption></figure>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="-70 0 650 470" font-family="sans-serif" font-size="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" role="img" aria-label="Cross-section of a burner. Gas comes in through the tube at the side and leaves the jet, a tiny hole in the middle. Above the jet the barrel gets wide like a funnel. Under the funnel sits a round disc, the air inlet ring. Air comes in through the gap between the disc and the funnel. Gas and air mix in the barrel and burn at the top. A gas control knob at the side of the base sets how much gas flows." style="display:block;width:100%;max-width:650px;height:auto;margin:12px 0"><g fill="currentColor" fill-opacity="0.14"><path d="M124 444L136 410Q146 398 176 396H264Q294 398 304 410L316 444Z"/><rect x="190" y="352" width="60" height="44"/><path d="M250 370H320V390H250Z"/><rect x="210" y="326" width="20" height="26"/><path d="M200 92H206V250L180 296H172L200 248Z"/><path d="M234 92H240V248L268 296H260L234 250Z"/></g><path d="M150 372H190V388H150Z" fill="currentColor" fill-opacity="0.3"/><path d="M150 364V396" stroke-width="5"/><path d="M320 370H400M320 390H400M400 370V390M334 370v20M350 370v20M366 370v20M382 370v20" stroke-width="1.6"/><path d="M216 388V352H224V382H320V388Z" fill="#fff" fill-opacity="1" stroke-width="1.2"/><path d="M210 340H230M210 346H230" stroke-width="1"/><rect x="166" y="316" width="108" height="10" fill="currentColor" fill-opacity="0.45"/><path d="M213 316L216 298H224L227 316Z" fill="currentColor" fill-opacity="0.3"/><path d="M220 316V298" stroke="#fff" stroke-width="2.4"/><path d="M202 92C194 70 204 42 220 12C236 42 246 70 238 92" fill="currentColor" fill-opacity="0.06"/><path d="M211 92C209 80 213 66 220 54C227 66 231 80 229 92"/><g stroke-width="2.4"><path d="M392 380H332"/><path d="M338 374l-8 6l8 6"/><path d="M220 292V250"/><path d="M214 258l6 -9l6 9"/><path d="M220 226V128"/><path d="M214 136l6 -9l6 9"/></g><g stroke-width="2.4" stroke-dasharray="7 6"><path d="M110 306H170Q204 306 211 276"/><path d="M330 306H270Q236 306 229 276"/></g><path d="M205 285l6 -9l5 10M224 286l5 -10l6 9" stroke-width="2.4"/><g stroke-width="2.2"><path d="M286 300V342"/><path d="M280 308l6 -9l6 9M280 334l6 9l6 -9"/></g><g stroke-width="1.2"><path d="M240 52H338"/><path d="M240 170H338"/><path d="M222 196H338"/><path d="M296 318H338"/><path d="M225 304Q300 352 338 352"/><path d="M308 432H338"/><path d="M150 400V418H104"/></g><g fill="currentColor" stroke="none"><text x="346" y="58">flame</text><text x="346" y="176">barrel</text><text x="346" y="202">gas and air mix</text><text x="346" y="324">air inlet ring</text><text x="346" y="358">jet</text><text x="408" y="386">gas from the tap</text><text x="346" y="438">base</text><text x="104" y="300" text-anchor="end">air</text><text x="98" y="424" text-anchor="end">gas control knob</text></g></svg><figcaption>A burner cut open from top to bottom. Solid arrows show the gas, dashed arrows the air. The double arrow shows that you can turn the air inlet ring up or down.</figcaption></figure>
 
-The **base** is heavy, so the burner does not tip over. Gas comes through the **tubing** from the **gas tap** on the bench. It rises up the **barrel** and burns at the top. That is the **flame**.
+The **base** is heavy, so the burner does not tip over. Gas comes from the **gas tap** on the bench, through a rubber tube. The **gas control knob** sets how much gas flows. Inside the burner, the gas shoots out of a tiny hole. This hole is the **jet**. The gas rushes up the **barrel**. On its way, it pulls in air through the gap under the barrel. This gap is the **air inlet**. Gas and air mix in the barrel. At the top they burn. That is the **flame**.
 
-Around the bottom of the barrel sits the **collar**. When you turn it, the **air hole** opens or closes. Air and gas mix inside the barrel.
+Under the barrel sits the **air inlet ring**. You turn it to set how much air goes in. Turn the ring up and the air inlet closes. Turn it down and the air inlet opens. More air gives a hotter, blue flame.
+
+Some burners have a collar with a hole instead of a ring. You turn the collar to open or close the hole. It works the same way.
 
 ### Light it
 
 1. Put on safety glasses. Tie your hair back. Stand up.
 2. Put the burner on a heatproof mat. Check the tubing for cracks. A cracked tube must be replaced.
-3. Close the air hole.
+3. Close the air inlet.
 4. Light the lighter. Hold it next to the top of the barrel.
 5. Turn on the gas tap. The burner lights.
 
 The flame is yellow now. It is called the **safety flame**. It is easy to see. Use it when you light the burner and when you wait.
 
 {:start="6"}
-6. Open the air hole slowly. Stop when the flame is blue and quiet. This is the **heating flame**.
+6. Open the air inlet slowly. Stop when the flame is blue and quiet. This is the **heating flame**.
 
 Nothing lights after five seconds? Turn the gas off. Wait a little. Then start again from step 3.
 
 ### Turn it off
 
-1. Close the air hole. The flame turns yellow.
+1. Close the air inlet. The flame turns yellow.
 2. Turn off the gas tap.
 3. Leave the burner alone. The barrel stays hot.
 
-### The two flames
+### The flames
 
-| | Safety flame | Heating flame |
-|---|---|---|
-| Air hole | closed | open |
-| Colour | yellow | blue |
-| How hot | cooler | much hotter |
-| Easy to see | yes | no, in a bright room |
-| Use it | to light, and when you wait | to heat |
+<figure><img src="{{ site.baseurl }}/assets/img/myp1/bunsen-flame-types.jpg" alt="Four flames of one Bunsen burner next to each other. Flame 1 is yellow and wavy. Flame 2 is orange with a white bottom. Flame 3 is purple-blue. Flame 4 is pale blue with a small bright blue cone at the bottom." style="max-width:480px"><figcaption>One burner, four flames. 1: air inlet closed. 2: almost closed. 3: half open. 4: fully open. Photo: Arthur Jan Fijałkowski, Wikimedia Commons, CC BY-SA 3.0</figcaption></figure>
 
-A yellow flame looks big and bright, so it seems hotter. It is not. The blue flame is the hot one.
+The more you open the air inlet, the more air mixes with the gas. The flame turns blue and gets hotter.
+
+| | Safety flame | Heating flame | Roaring flame |
+|---|---|---|---|
+| Air inlet | closed | half open | fully open |
+| Colour | yellow | blue | pale blue, with a bright blue cone |
+| Sound | quiet | a soft hiss | a loud roar |
+| How hot | the coolest | hot | the hottest |
+| Use it | to light, and when you wait | to heat | only to heat very strongly |
+
+A yellow flame looks big and bright, so it seems hotter. It is not. The blue flames are the hot ones. A blue flame is also hard to see in a bright room.
 
 ### Heat water in a beaker
 
@@ -63,8 +69,8 @@ A **tripod** is a metal stand with three legs. A **gauze** is a square of wire m
 1. Put the tripod on the mat. Put the gauze on top. Stand the burner under them.
 2. Pour the water into the beaker. Fill it no more than half. Put it on the gauze.
 3. Light the burner. Never carry a burner that is lit.
-4. Open the air hole until the flame is blue. The tip of the small inner cone must be just under the gauze.
-5. Going to look away? Close the air hole first.
+4. Open the air inlet until the flame is blue. The tip of the small inner cone must be just under the gauze.
+5. Going to look away? Close the air inlet first.
 6. Turn the burner off. Wait before you touch the beaker, the gauze or the tripod.
 
 ### An example
@@ -73,12 +79,12 @@ Sara heats 150 mL of water in a 250 mL beaker. She wants 70 °C.
 
 She puts on glasses, ties back her hair and checks the tubing. She builds the tripod and gauze over the burner. She measures 150 mL of water in a measuring cylinder and pours it into the beaker. The beaker goes on the gauze.
 
-The air hole is closed. She lights the lighter and holds it beside the barrel. Then she turns on the gas. The flame is yellow. She opens the air hole until it is blue. A thermometer in a stand shows the temperature. At 62 °C she closes the air hole to slow down. At 70 °C she turns off the gas tap. Then she waits. The gauze is still hot.
+The air inlet is closed. She lights the lighter and holds it beside the barrel. Then she turns on the gas. The flame is yellow. She opens the air inlet until it is blue. A thermometer in a stand shows the temperature. At 62 °C she closes the air inlet to slow down. At 70 °C she turns off the gas tap. Then she waits. The gauze is still hot.
 
 ### Safety
 
 1. Never lean over a burner. Never look into the barrel.
-2. Never leave a blue flame alone. A blue flame is hard to see. Close the air hole or turn the burner off.
+2. Never leave a blue flame alone. A blue flame is hard to see. Close the air inlet or turn the burner off.
 3. Keep paper, sleeves and loose hair away from the flame.
 4. The tripod, gauze, beaker and barrel stay hot after you turn the burner off.
 5. Smell gas, or hear a hiss and see no flame? Turn the gas tap off. Tell your teacher at once. Do not use the lighter.
@@ -88,8 +94,8 @@ The air hole is closed. She lights the lighter and holds it beside the barrel. T
 
 ### Basic
 
-1. Put these steps in the right order. A: turn on the gas tap. B: open the air hole. C: light the lighter. D: close the air hole.
-2. What does the collar do?
+1. Put these steps in the right order. A: turn on the gas tap. B: open the air inlet. C: light the lighter. D: close the air inlet.
+2. What does the air inlet ring do? And the jet?
 3. Which flame do you use to heat water? Which flame do you use while you wait?
 
 ### Advanced
@@ -108,12 +114,12 @@ The air hole is closed. She lights the lighter and holds it beside the barrel. T
 <details markdown="1">
 <summary>Answers</summary>
 
-1. D, C, A, B. You close the air hole first. You light the lighter. You turn on the gas. Then you open the air hole slowly.
-2. You turn the collar to open or close the air hole. This changes how much air goes into the barrel.
+1. D, C, A, B. You close the air inlet first. You light the lighter. You turn on the gas. Then you open the air inlet slowly.
+2. You turn the air inlet ring up or down. This opens or closes the air inlet, so it changes how much air goes into the barrel. The jet is the tiny hole where the gas comes out. The gas shoots up the barrel and pulls air in.
 3. You heat with the blue flame, because it is much hotter. While you wait, you use the yellow safety flame. It is easy to see, so nobody touches it by accident.
-4. She used the yellow flame. The black is soot. She opens the air hole until the flame is blue. A yellow flame does not burn all the gas, so soot is left. A blue flame has enough air.
+4. She used the yellow flame. The black is soot. She opens the air inlet until the flame is blue. A yellow flame does not burn all the gas, so soot is left. A blue flame has enough air.
 5. Gas flows as soon as you open the tap. If the flame is not ready, gas collects around the burner. It then lights with a bang. With the lighter ready, the gas burns at once.
 6. Turn the gas tap off. Do not use the lighter. Tell your teacher at once. The gas must not collect in the room.
-7. You can put your hand or sleeve in the flame without seeing it. So close the air hole when you do not need the heat. The yellow flame is easy to see.
+7. You can put your hand or sleeve in the flame without seeing it. So close the air inlet when you do not need the heat. The yellow flame is easy to see.
 8. She holds her eyes level with the scale. Then the number is right. She can also read it twice, or let a partner read it. If both numbers are the same, she can trust them more.
 </details>
