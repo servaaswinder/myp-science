@@ -21,7 +21,7 @@ units:
     soi: "Galileo’s models of falling objects still work today, from paper cake cases in the lab to astronauts on the Moon."
     questions:
       factual: "What is g, and what is its value on Earth?"
-      conceptual: "Why does a heavy paper cone fall faster than a light one, while a hammer and a feather fall equally fast on the Moon?"
+      conceptual: "Why does a stack of paper cake cases fall faster than one case, while a hammer and a feather fall equally fast on the Moon?"
       debatable: "Should Norway spend money on launching rockets from Andøya?"
     atl: "Thinking: test a model with your own measurements and say where it fits and where it does not."
     sheet: "assets/worksheets/myp3/classical-mechanics-1-status-sheet.pdf"
