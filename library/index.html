@@ -76,6 +76,7 @@ h1{font-size:clamp(36px,4.6vw,52px);line-height:1.05;margin:0 0 .3em}
 .pl a:hover{background:var(--lime)}.pl a:hover .t{text-decoration:underline}
 .r{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px}
 .g{flex:none;font-size:15px;color:var(--soft)}
+.nm{flex:none;min-width:2.3em;color:var(--soft);font-variant-numeric:tabular-nums}.t:has(>.nm){display:flex}
 .sn{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:var(--soft)}
 mark{background:var(--hi);color:#2d3d5f}
 .empty{color:var(--soft);margin:0}
@@ -91,7 +92,7 @@ mark{background:var(--hi);color:#2d3d5f}
 </div></header>
 <main><div class="in">
 <h1>Library</h1>
-<p class="lead">All the explanation pages of all grades in one place. Search for a word, or look through the pages by grade or by topic.</p>
+<p class="lead">All the explanation pages of all grades in one place. Each grade first shows the skills you use in practicals, then the knowledge of each unit. Search for a word, or look through the pages by grade or by topic.</p>
 <div class="tools">
   <label for="q">Search</label>
   <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="For example: graph" data-src="{{ '/library/search.json' | relative_url }}">
@@ -118,20 +119,38 @@ mark{background:var(--hi);color:#2d3d5f}
   {%- if gp_paths.size == 0 %}
     <p class="empty">No pages yet.</p>
   {%- endif -%}
-  {%- assign unit = "" -%}
+  {%- comment -%} Skills first, apart from the units; a unit only lists its knowledge pages. {%- endcomment -%}
+  {%- assign sk = "" -%}
   {%- for path in gp_paths -%}
+    {%- if gp_kinds[forloop.index0] == "s" -%}
+      {%- assign p = mats | where: "path", path | first -%}
+      {%- capture sk %}{{ sk }}
+      {% include library-item.html p=p %}{% endcapture -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if sk != "" %}
+    <div class="grp" id="{{ gid }}-skills" data-u="Skills"><h4>Skills</h4><ul class="pl">{{ sk }}
+    </ul></div>
+  {%- endif -%}
+  {%- assign unit = "" -%}
+  {%- assign open = false -%}
+  {%- for path in gp_paths -%}
+    {%- if gp_kinds[forloop.index0] == "s" -%}{%- continue -%}{%- endif -%}
     {%- assign u = gp_units[forloop.index0] -%}
     {%- if u != unit -%}
-      {%- unless forloop.first %}</ul></div>{% endunless %}
+      {%- if open %}
+    </ul></div>{% endif %}
     <div class="grp" id="{{ gid }}-{{ u | slugify }}" data-u="{{ u | escape }}"><h4>{{ u }}</h4><ul class="pl">
       {%- assign unit = u -%}
+      {%- assign open = true -%}
     {%- endif -%}
-    {%- assign p = mats | where: "path", path | first %}
-      {% include library-item.html p=p %}
-    {%- if forloop.last %}
+    {%- assign p = mats | where: "path", path | first -%}
+    {%- assign pnum = gp_nums[forloop.index0] %}
+      {% include library-item.html p=p num=pnum %}
+  {%- endfor -%}
+  {%- if open %}
     </ul></div>
-    {%- endif -%}
-  {%- endfor %}
+  {%- endif %}
   </div>
 </section>
 {%- endfor -%}

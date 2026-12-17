@@ -79,7 +79,7 @@ Sara heats 150 mL of water in a 250 mL beaker. She wants 70 °C.
 
 She puts on glasses, ties back her hair and checks the tubing. She builds the tripod and gauze over the burner. She measures 150 mL of water in a measuring cylinder and pours it into the beaker. The beaker goes on the gauze.
 
-The air inlet is closed. She lights the lighter and holds it beside the barrel. Then she turns on the gas. The flame is yellow. She opens the air inlet until it is blue. A thermometer in a stand shows the temperature. At 62 °C she closes the air inlet to slow down. At 70 °C she turns off the gas tap. Then she waits. The gauze is still hot.
+The air inlet is closed. She lights the lighter and holds it beside the barrel. Then she turns on the gas. The flame is yellow. She opens the air inlet until it is blue. The thermometer stands in the water, and she stirs with it now and then. At 62 °C she turns the gas control knob down, so the blue flame gets smaller and the water heats more slowly. At 70 °C she closes the air inlet and turns off the gas tap. Then she waits. The gauze is still hot.
 
 ### Safety
 

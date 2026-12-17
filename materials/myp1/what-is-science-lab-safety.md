@@ -44,12 +44,13 @@ Most lab rules protect your eyes, your skin and your hair.
 1. Wear safety glasses when you heat something.
 2. Tie long hair back.
 3. Stand up when you heat something.
-4. Never eat, drink or taste anything in the lab.
+4. Never eat, drink or taste anything in the lab. Wash your hands after a practical.
 5. Keep your bag under the table.
 6. Keep glass away from the edge of the table.
 7. Let hot glass cool down before you touch it.
 8. Do not touch broken glass.
-9. Tell your teacher straight away if something goes wrong.
+9. Know where the eyewash and the fire blanket are.
+10. Tell your teacher straight away if something goes wrong.
 
 Did you get hurt anyway? Tell your teacher at once, and do this:
 

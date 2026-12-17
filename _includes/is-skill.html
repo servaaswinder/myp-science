@@ -1,0 +1,11 @@
+{%- comment -%}
+Sets is_skill: true when _data/library.yml puts the page in the topic "Skills" or in one of
+its groups. Skill pages (lab safety, measuring, graphs, rock tests, ...) are listed apart from
+the knowledge pages of a unit. Use: {% include is-skill.html key="materials/myp1/measuring" %}
+{%- endcomment -%}
+{%- assign is_skill = false -%}
+{%- assign isk_topic = site.data.library.topics | where: "name", "Skills" | first -%}
+{%- assign isk_names = site.data.library.pages[include.key] | join: "|" | split: "|" -%}
+{%- for isk_n in isk_names -%}
+  {%- if isk_n == "Skills" or isk_topic.groups contains isk_n -%}{%- assign is_skill = true -%}{%- endif -%}
+{%- endfor -%}

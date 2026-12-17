@@ -49,6 +49,12 @@ A thermometer has a bulb: the round end with the liquid in it. Keep the bulb in 
 
 In a results table the unit goes at the top of the column, like Time (s). Below it you write only numbers.
 
+### Which instrument do you choose?
+
+First, the instrument must be big enough. A 10 mL measuring cylinder cannot hold 25 mL. Then pick the one with the smallest steps. Smaller steps give a more **precise** number: you can tell smaller differences apart.
+
+Example. You need 8 mL of water. A 10 mL cylinder has steps of 0.2 mL. A 100 mL cylinder has steps of 1 mL. Both can hold 8 mL. The 10 mL cylinder has smaller steps, so you choose that one.
+
 ## Check your understanding
 
 ### Basic
@@ -67,12 +73,13 @@ In a results table the unit goes at the top of the column, like Time (s). Below 
     1. What is one small step worth?
     2. The liquid ends 4 steps above 0 °C. What is the temperature?
     3. On a cold morning the liquid ends 2 steps below 0 °C. What is the temperature now?
+4. You need 40 mL of water. You have a 10 mL, a 50 mL and a 250 mL measuring cylinder. Which one do you choose? Explain.
 
 ### Challenging
 
-{:start="4"}
-4. A measuring cylinder stands on the table. Ali stands next to it and reads 52 mL from above. Is the real volume more or less than 52 mL? Explain.
-5. Lena reads a thermometer every 30 seconds for 4 minutes. Her first reading is at 0 s. How many readings does she make? Write the top row of her results table.
+{:start="5"}
+5. A measuring cylinder stands on the table. Ali stands next to it and reads 52 mL from above. Is the real volume more or less than 52 mL? Explain.
+6. Lena reads a thermometer every 30 seconds for 4 minutes. Her first reading is at 0 s. How many readings does she make? Write the top row of her results table.
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -80,7 +87,8 @@ In a results table the unit goes at the top of the column, like Time (s). Below 
 1. a) A ruler, in cm or mm. b) A measuring cylinder, in mL. c) A thermometer, in °C. d) A stopwatch, in s.
 2. One step is (30 − 20) ÷ 5 = 2 mL. Four steps are 4 × 2 = 8 mL, so there is 20 + 8 = 28 mL of water.
 3. a) (10 − 0) ÷ 5 = 2 °C. b) 4 × 2 = 8 °C. c) Two steps of 2 °C below zero: −4 °C.
-4. Less. From above you read too high, so the real volume is a bit less than 52 mL. Ali should read again with his eyes level with the bottom of the meniscus.
-5. 4 minutes is 240 s, and 240 ÷ 30 = 8 steps. With the reading at 0 s that makes 9 readings. Top row: Time (s) and Temperature (°C).
+4. The 50 mL cylinder. The 10 mL cylinder is too small for 40 mL. The 250 mL cylinder can hold it, but it has bigger steps, so your number is less precise.
+5. Less. From above you read too high, so the real volume is a bit less than 52 mL. Ali should read again with his eyes level with the bottom of the meniscus.
+6. 4 minutes is 240 s, and 240 ÷ 30 = 8 steps. With the reading at 0 s that makes 9 readings. Top row: Time (s) and Temperature (°C).
 
 </details>

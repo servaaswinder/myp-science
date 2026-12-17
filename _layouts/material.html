@@ -109,7 +109,9 @@ summary::-webkit-details-marker{display:none}
 <div class="row" role="group" aria-label="Easier reading"><span class="lb">Easier reading</span><button data-k="easy" data-v="">Off</button><button data-k="easy" data-v="1">On</button></div>
 <div class="row" role="group" aria-label="Font"><span class="lb">Font</span><button data-k="font" data-v="">Kumbh Sans</button><button data-k="font" data-v="od" style="font-family:OpenDyslexic">OpenDyslexic</button></div>
 </div></details></div>
-<nav class="meta crumbs" aria-label="Breadcrumb"><a href="{{ site.baseurl }}/#{{ page.gid }}">{{ page.grade }}</a> › <a href="{{ site.baseurl }}/library/#{{ page.gid }}">Library</a> › <a href="{{ site.baseurl }}/library/#{{ page.gid }}-{{ page.unit | slugify }}">{{ page.unit }}</a></nav>
+{%- assign pg_key = page.path | remove: ".md" -%}{%- include is-skill.html key=pg_key -%}{%- assign pg_skill = is_skill -%}
+{%- if pg_skill -%}{%- assign pg_group = "Skills" -%}{%- assign pg_anchor = "skills" -%}{%- else -%}{%- assign pg_group = page.unit -%}{%- assign pg_anchor = "" -%}{%- endif %}
+<nav class="meta crumbs" aria-label="Breadcrumb"><a href="{{ site.baseurl }}/#{{ page.gid }}">{{ page.grade }}</a> › <a href="{{ site.baseurl }}/library/#{{ page.gid }}">Library</a> › <a href="{{ site.baseurl }}/library/#{{ page.gid }}-{% if pg_skill %}skills{% else %}{%- include grade-pages.html gid=page.gid -%}{%- for pn_path in gp_paths -%}{%- if pn_path == page.path -%}{{ gp_units[forloop.index0] | slugify }}{%- break -%}{%- endif -%}{%- endfor -%}{% endif %}">{{ pg_group }}</a></nav>
 <h1>{{ page.title }}</h1>
 {%- if page.photo %}
 <figure class="hero"><img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt | escape }}">{% if page.photo_caption %}<figcaption>{{ page.photo_caption }}</figcaption>{% endif %}</figure>
@@ -118,10 +120,13 @@ summary::-webkit-details-marker{display:none}
 <p class="why"><b>Why learn this?</b> {{ page.why }}</p>
 {%- endif %}
 {{ content }}
-{%- comment -%} Previous and next page of the same grade, in the order of the week plan. {%- endcomment -%}
+{%- comment -%} Previous and next page of the same grade, in the order of the week plan:
+skill pages among skill pages, knowledge pages among knowledge pages, as in the Library. {%- endcomment -%}
 {%- include grade-pages.html gid=page.gid -%}
+{%- if pg_skill -%}{%- assign pn_kind = "s" -%}{%- else -%}{%- assign pn_kind = "k" -%}{%- endif -%}
 {%- assign pn_prev = nil -%}{%- assign pn_next = nil -%}{%- assign pn_found = false -%}
 {%- for pn_path in gp_paths -%}
+  {%- if gp_kinds[forloop.index0] != pn_kind -%}{%- continue -%}{%- endif -%}
   {%- assign pn_p = gp_all | where: "path", pn_path | first -%}
   {%- if pn_p.gid == page.gid -%}
     {%- if pn_found -%}{%- assign pn_next = pn_p -%}{%- break -%}

@@ -33,21 +33,17 @@ Nobody has dug to the middle. The deepest hole is only about 12 km. So how do we
 
 People often say the mantle is a sea of lava. It is not: it is solid, and it flows only a few centimetres a year.
 
+### Rocks and minerals
+
+A **mineral** is a natural solid with its own crystals, like quartz or calcite. A **rock** is made of one or more minerals. Look at the granite in the photo at the top. It has three minerals you can see: grey quartz, pink or white feldspar and black mica.
+
 ### Igneous rocks
 
 Rock deep in the Earth can melt. Melted rock under the ground is **magma**. At the surface it is **lava**. When it cools, it turns solid and forms **crystals**, tiny pieces of mineral with a regular shape.
 
 Slow cooling gives crystals time to grow big. Fast cooling gives tiny crystals. Granite cooled slowly, deep underground. Basalt cooled fast, after lava reached the surface.
 
-#### Using a hand lens
-
-A **hand lens** makes small things look bigger. It helps you [observe]({{ site.baseurl }}/materials/myp1/observing-and-inferring) crystals.
-
-1. Hold the lens close to your eye.
-2. Move the rock towards the lens until you see it sharp.
-3. Look at a clean, fresh spot.
-
-Example. Rock P has crystals about 5 mm across. In rock Q you need a lens to see any. You observe the sizes. You infer that P cooled more slowly than Q.
+Example. Rock P has crystals about 5 mm across. In rock Q you need a [hand lens]({{ site.baseurl }}/materials/myp1/testing-rocks) to see any. So rock P cooled more slowly than rock Q. The crystals in an igneous rock fit tightly together, in all directions.
 
 ### Sedimentary rocks
 
@@ -60,11 +56,7 @@ A sedimentary rock forms in four steps.
 
 Three clues tell you a rock is sedimentary: grains you can see, flat layers, and fossils. A **fossil** is a plant or animal that was buried and turned into stone. In melted rock, a shell would burn up.
 
-#### The water-drop test
-
-Put one drop of water on the rock and watch for 30 seconds. A drop that sinks in means tiny gaps between the grains. The rock is **porous**. A drop that stays on top means no gaps.
-
-Example. A builder tests two paving stones. A drop on stone M is gone after five seconds. On stone N it stays as a bead. Stone M has gaps, so it can be a sedimentary rock. Stone N has no gaps.
+The glue does not fill every space. Many sedimentary rocks have tiny gaps between their grains, so water can soak in. Such a rock is **porous**. Sandstone is porous. A rock with crystals that fit tightly together, like granite, is not. [Testing rocks]({{ site.baseurl }}/materials/myp1/testing-rocks) shows how you check this with a drop of water.
 
 ## Check your understanding
 
@@ -72,29 +64,31 @@ Example. A builder tests two paving stones. A drop on stone M is gone after five
 
 1. Match each layer to what it is like. Layers: crust, mantle, outer core, inner core. Descriptions: A. liquid iron and nickel. B. thin, solid rock. C. solid iron and nickel. D. hot rock that flows very slowly.
 2. Which layer of the Earth is liquid?
+3. What is the difference between a rock and a mineral? Give an example of each.
 
 ### Advanced
 
-{:start="3"}
-3. A thin lava flow on Iceland cools in a few days. A body of magma deep below Norway cooled for thousands of years. Which gives the bigger crystals? Explain.
-4. Put these steps of sandstone forming in order: compaction and cementation, erosion, weathering, deposition.
-5. On a beach you put a drop of water on two stones. It stays as a bead on stone X. It disappears into stone Y in two seconds. Which stone has gaps between its grains? Which one is more likely to be sandstone?
+{:start="4"}
+4. A thin lava flow on Iceland cools in a few days. A body of magma deep below Norway cooled for thousands of years. Which gives the bigger crystals? Explain.
+5. Put these steps of sandstone forming in order: compaction and cementation, erosion, weathering, deposition.
+6. On a beach you put a drop of water on two stones. It stays as a bead on stone X. It disappears into stone Y in two seconds. Which stone has gaps between its grains? Which one is more likely to be sandstone? Explain.
 
 ### Challenging
 
-{:start="6"}
-6. A friend says: “The mantle is a sea of lava.” Write a reply. Say what is true and what is not.
-7. A geologist finds a fossil fish in a rock. Can the rock be basalt? Explain. What does the fossil tell you about the place where the fish was buried?
+{:start="7"}
+7. A friend says: “The mantle is a sea of lava.” Write a reply. Say what is true and what is not.
+8. A geologist finds a fossil fish in a rock. Can the rock be basalt? Explain. What does the fossil tell you about the place where the fish was buried?
 
 <details markdown="1">
 <summary>Answers</summary>
 
 1. Crust: B. Mantle: D. Outer core: A. Inner core: C.
 2. The outer core. It is liquid iron and nickel. The mantle and the inner core are solid.
-3. The magma below Norway. It cooled slowly, so the crystals had time to grow. A thin lava flow cools fast, so its crystals stay tiny.
-4. Weathering, erosion, deposition, compaction and cementation. First the rock breaks, then the bits are carried away and settle. Last they are pressed and glued.
-5. Stone Y has gaps, because the water goes into them. Stone Y is more likely to be sandstone. Stone X has no gaps, so it is not porous.
-6. The mantle is hot, but it is solid. It flows only a few centimetres a year. Only a small part of it melts, at some places. The outer core is the layer that is liquid.
-7. No. Basalt forms from lava, and a fish would burn up. Fossils are found in sedimentary rock. The fish was buried in mud or sand under water, so the place was once covered by water.
+3. A mineral is one natural solid with its own crystals, like quartz. A rock is made of one or more minerals, like granite.
+4. The magma below Norway. It cooled slowly, so the crystals had time to grow. A thin lava flow cools fast, so its crystals stay tiny.
+5. Weathering, erosion, deposition, compaction and cementation. First the rock breaks, then the bits are carried away and settle. Last they are pressed and glued.
+6. Stone Y has gaps, because the water goes into them. Stone Y is more likely to be sandstone: its grains are glued together, with tiny gaps in between. Stone X has no gaps, so it is not porous.
+7. The mantle is hot, but it is solid. It flows only a few centimetres a year. Only a small part of it melts, at some places. The outer core is the layer that is liquid.
+8. No. Basalt forms from lava, and a fish would burn up. Fossils are found in sedimentary rock. The fish was buried in mud or sand under water, so the place was once covered by water.
 
 </details>

@@ -72,11 +72,7 @@ How fast does it widen?
 
 “It widened about 2.4 cm a year” is a measurement. “In 2030 it will be 36 cm wide” is a guess. [Measuring]({{ site.baseurl }}/materials/myp1/measuring) shows how to read a scale.
 
-### Weighing evidence
-
-A fact is something you can check. A value is what matters to you, like your home. Both matter in a decision, but only facts are evidence about the slope.
-
-Argue with a claim, evidence and a reason. Should a town build a school below a slope that moves 2 cm a year? “I think the town should build elsewhere, because the slope moves every year, so children would have only minutes to get away.”
+Should people move away from a slope like this? Facts, like the speed of the crack, are evidence. But people also weigh what matters to them, like their home. How you build an argument from facts: [writing a claim with evidence]({{ site.baseurl }}/materials/myp1/claim-and-evidence).
 
 ## Check your understanding
 
@@ -111,7 +107,7 @@ Argue with a claim, evidence and a reason. Should a town build a school below a 
 
 {:start="7"}
 7. A glacier carries sand and stones. After the ice melts, it drops them. Use the [rock cycle]({{ site.baseurl }}/materials/myp1/rock-cycle) to say what the name of this process is, and how the stones could become part of a new rock.
-8. Lisa says: “The village should be moved, because a wave would be 40 m high.” Tom says: “The village should stay, because that wave comes only from a model.” Explain what is good and what is missing in each argument.
+8. A big block of granite lies on a hill of limestone. The nearest granite is 50 km away. Long scratches in the rock under it all point the same way. What can you infer? Explain how the block got there.
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -123,6 +119,6 @@ Argue with a claim, evidence and a reason. Should a town build a school below a 
 5. The crack widened 14.1 − 8.0 = 6.1 cm in 4 years. The speed is 6.1 ÷ 4 = 1.525 cm a year, so about 1.5 cm a year.
 6. (a) Measurement: someone can measure it. (b) Model: it says what could happen if the slope falls. (c) Nobody can know: nobody can tell the year a slope will fall.
 7. The process is deposition. The sand and stones can be buried under new layers, pressed together (compaction) and glued by minerals (cementation). They become a sedimentary rock.
-8. Lisa uses a fact about danger, and a 40 m wave is huge. But she says nothing about how likely it is, or about a warning. Tom is right that a model is not a measurement. But a model can still show what could happen, so it is a reason to take care. He should also say what the measurements show. Both need to say how fast the slope moves and what the warning system is.
+8. Ice was there once. The block is an erratic: a glacier picked it up where there is granite and carried it 50 km. When the ice melted, it dropped the block. The scratches were made by stones frozen in the moving ice, and they point the way the ice flowed.
 
 </details>

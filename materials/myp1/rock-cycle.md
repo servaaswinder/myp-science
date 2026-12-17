@@ -11,6 +11,7 @@ why: "The rock under your feet has not always been there. Rocks never stay the s
 
 <div class="key" markdown="1">
 The **rock cycle** shows how rocks change from one type into another. A rock can take many routes. There is no fixed order.
+Heat from inside the Earth and energy from the Sun keep the cycle going.
 </div>
 
 The rock cycle joins three types of rock you know: [igneous and sedimentary]({{ site.baseurl }}/materials/myp1/earth-layers-igneous-sedimentary) and [metamorphic]({{ site.baseurl }}/materials/myp1/metamorphic-rocks). Magma and **sediment** are in it too. Sediment is loose pieces of rock, like sand and mud.
@@ -50,19 +51,17 @@ From here it could melt (arrow 4) or be uplifted and worn away again (arrow 7).
 
 **“It all happened long ago.”** It happens now. Lava turns solid in hours, and every river in Norway carries sand to the sea.
 
-### Writing a conclusion about a rock
+### What keeps the cycle going?
 
-You can only see what a rock looks like now. That is your evidence for how it formed. A good sentence has a **claim** (what you think) and **evidence** (what you see):
+The rock cycle needs energy. It comes from two places.
 
-<div class="key" markdown="1">
-I think this rock is …, because I see … and … .
-</div>
+Heat from deep inside the Earth melts rock, bakes and squeezes it, and moves the plates. It drives the changes deep down: heat and pressure, melting and uplift.
 
-Worked example. Rock P is white and soft, and it leaves a mark on paper. Under the hand lens you see tiny pieces of shell. A drop of acid makes it fizz.
+Energy from the Sun drives the weather. The Sun warms air and water, so there is wind, rain, frost and rivers. They break rock and carry the pieces away. So weathering, erosion and deposition run on energy from the Sun.
 
-“I think rock P is sedimentary, because I see tiny pieces of shell and it is soft enough to write with.”
+### Reading a rock
 
-The fizz tells you the rock has calcite. Marble has calcite too, so the fizz alone does not decide. Shell pieces do, because marble has shiny crystals, not shells. Colour is a weak clue. A name like “it looks like chalk” is a claim, not a clue.
+You cannot watch a rock form. It takes far too long. So scientists use what a rock looks like now as evidence for its route. Crystals in all directions tell you that melted rock cooled. Grains in layers tell you that sediment was pressed and glued. Bands tell you about heat and pressure. How you write this as a conclusion: [writing a claim with evidence]({{ site.baseurl }}/materials/myp1/claim-and-evidence).
 
 ## Check your understanding
 
@@ -79,7 +78,10 @@ The fizz tells you the rock has calcite. Marble has calcite too, so the fizz alo
 
 {:start="3"}
 3. Marble forms deep underground. Explain why people can dig it out of a quarry at the surface.
-4. Rock Q has shiny crystals in light and dark bands. It does not fizz. Write a sentence: “I think rock Q is …, because I see …”
+4. Does each step run on heat from inside the Earth, or on energy from the Sun? Explain one of them.
+    1. A river carries sand to the sea.
+    2. Rock melts deep under a volcano.
+    3. Frost breaks a cliff.
 5. Look at the rock cycle. Which step skips the sediment stage? Give the arrow number and say what changes.
 
 ### Challenging
@@ -94,7 +96,7 @@ The fizz tells you the rock has calcite. Marble has calcite too, so the fizz alo
 1. a weathering. b cooling. c melting. d cementation.
 2. Any igneous, sedimentary or metamorphic rock can. Routes: sedimentary rock gets hot and squeezed (arrow 3); igneous rock gets hot and squeezed (arrow 6). A metamorphic rock can change again with more heat and pressure.
 3. The crust moved and pushed the marble up (uplift). Then rain, ice and rivers wore away the rock on top. This took millions of years.
-4. For example: “I think rock Q is metamorphic, because I see bands of light and dark crystals.” Not fizzing tells you it is not marble. It does not decide the type.
+4. a: the Sun. b: heat from inside the Earth. c: the Sun. For example: the Sun heats water, so it rises and falls as rain, and rivers carry the sand downhill.
 5. Arrow 6: igneous rock becomes metamorphic rock by heat and pressure, without melting and without becoming sediment first.
 6. No, that is not true. Sandstone gets very hot, so it melts (melting) and becomes magma. The magma cools underground (cooling) and makes granite-like igneous rock. Later uplift can bring it to the surface. It is slow: millions of years.
 7. Under the hand lens, marble has shiny crystals of the same size. Limestone has fine dull grains, and often shell pieces or fossils.
