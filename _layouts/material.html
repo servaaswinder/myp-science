@@ -15,7 +15,7 @@
 try{var rs=JSON.parse(localStorage.getItem('reading')||'{}');var de=document.documentElement;if(rs.size)de.dataset.size=rs.size;if(rs.easy)de.dataset.easy='1';if(rs.font)de.dataset.font=rs.font}catch(e){}
 </script>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#141b2a);--ink:light-dark(#2d3d5f,#e7ebf4);--soft:light-dark(#56617d,#a9b3c8);--line:light-dark(#d6dce8,#2f3b54);--lime:light-dark(#f1f3cc,#20261a)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141b2a);--ink:light-dark(#2d3d5f,#e7ebf4);--soft:light-dark(#56617d,#a9b3c8);--line:light-dark(#d6dce8,#2f3b54);--lime:light-dark(#f1f3cc,#20261a);--res:light-dark(#c0392b,#ff8a80)}
 @font-face{font-family:"OpenDyslexic";src:url("{{ site.baseurl }}/assets/fonts/opendyslexic/opendyslexic-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"OpenDyslexic";src:url("{{ site.baseurl }}/assets/fonts/opendyslexic/opendyslexic-latin-700-normal.woff2") format("woff2");font-weight:600 700;font-display:swap}
 html{font-size:18px}html[data-size="2"]{font-size:21px}html[data-size="3"]{font-size:24px}
@@ -97,7 +97,7 @@ background:linear-gradient(var(--bg) 30%,transparent) 0 0/100% 40px no-repeat lo
 /* Print (A4): no navigation, light colours, answers on a new page with the answers open. */
 @page{size:A4;margin:18mm 18mm 20mm;@bottom-center{content:counter(page);font:9pt "Kumbh Sans",system-ui,sans-serif;color:#555}}
 @media print{
-:root{color-scheme:light;--bg:#fff;--ink:#000;--soft:#444;--line:#999;--lime:#fff}
+:root{color-scheme:light;--bg:#fff;--ink:#000;--soft:#444;--line:#999;--lime:#fff;--res:#c0392b}
 body{font-size:11pt;line-height:1.45}
 .in{max-width:none;padding:0}
 .back,.pn,.use{display:none}
