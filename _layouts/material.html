@@ -73,6 +73,8 @@ html{scroll-padding-top:90px}
 /* Wide screens: the text on the left, Check your understanding stays in view on the right.
    A container query in rem, so a bigger text size goes back to one column when the columns get too narrow. */
 .w{container-type:inline-size}
+.use{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:0 3rem;margin-top:44px}
+.use h2{font-size:1.1rem;margin:0 0 8px}.use h3{font-size:.9rem;margin:10px 0 2px}.use ul{list-style:none;padding:0;margin:0 0 20px}.use li{margin:.35em 0;line-height:1.4}.use span{color:var(--soft);font-size:.88rem;margin-right:.4em}
 .ans{margin:4px 0 12px;padding:0;border:0}.ans summary{font-size:.88rem;width:fit-content;text-decoration:underline;text-underline-offset:3px}
 .ans[open]{padding-left:12px;border-left:3px solid var(--line)}
 .cover{display:none}
@@ -98,7 +100,7 @@ background:linear-gradient(var(--bg) 30%,transparent) 0 0/100% 40px no-repeat lo
 :root{color-scheme:light;--bg:#fff;--ink:#000;--soft:#444;--line:#999;--lime:#fff}
 body{font-size:11pt;line-height:1.45}
 .in{max-width:none;padding:0}
-.back,.pn{display:none}
+.back,.pn,.use{display:none}
 a{text-decoration:none}
 .meta,figcaption{font-size:9.5pt}
 h1{font-size:24pt;margin:2pt 0 14pt}
@@ -156,6 +158,9 @@ summary::-webkit-details-marker{display:none}
 </section>
 {%- endif %}
 </section>
+{%- if pg_skill %}
+{% include skill-links.html key=pg_key %}
+{%- endif %}
 {%- comment -%} Previous and next page of the same grade, in the order of the week plan:
 skill pages among skill pages, knowledge pages among knowledge pages, as in the Library. {%- endcomment -%}
 {%- include grade-pages.html gid=page.gid -%}
