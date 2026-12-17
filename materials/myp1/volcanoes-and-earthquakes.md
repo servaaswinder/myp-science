@@ -18,7 +18,7 @@ An **earthquake** happens when rock along a **fault** is stuck, and then suddenl
 **Magma** is melted rock under the ground. Runny magma gives a gentle eruption. Sticky magma traps gas and can explode.
 </div>
 
-## Where they are
+### Where they are
 
 Maps of earthquakes and volcanoes show belts, not random spots. The belts follow the plate boundaries from [the page on plates]({{ site.baseurl }}/materials/myp1/plates). The biggest belt runs round the Pacific Ocean. It is called the **Ring of Fire**.
 
@@ -26,9 +26,11 @@ Maps of earthquakes and volcanoes show belts, not random spots. The belts follow
 
 Why there? At the edges of plates the rock is pushed, pulled and broken. Where plates pull apart, hot rock rises into the gap. It has less weight on top, so it melts. Where one plate sinks under another, it carries water down, and the water helps the hot rock above it to melt. Magma then rises to the surface.
 
+Iceland lies right on the boundary in the middle of the Atlantic, where two plates move apart. That is why it has so many eruptions, like the one in the photo.
+
 A few volcanoes are far from any boundary. Hawaii sits above a **hot spot**: a place where hot rock rises from deep inside the Earth, in the middle of a plate. That is why the rule says "most", not "all".
 
-## Earthquakes
+### Earthquakes
 
 A **fault** is a crack in the rock where two pieces can slide past each other. The plates keep moving, but the rock at a fault catches and sticks. The push builds up as **stress**. At last the rock slips and the stress is let go as shaking.
 
@@ -46,9 +48,7 @@ The **magnitude** of an earthquake tells you how strong it is. Each step up the 
 A magnitude 7 earthquake has about 27 000 times more energy.
 </div>
 
-Many people think that the ground opens up and swallows buildings. It almost never does. Most people are hurt when buildings fall in the shaking. Earthquakes also do not come from hot weather. They come from stress in the rock.
-
-## Volcanoes
+### Volcanoes
 
 Magma that reaches the surface is called **lava**. Some eruptions are gentle, and some explode. The difference is how runny the magma is, and how much gas it holds.
 
@@ -63,7 +63,11 @@ Runny magma lets gas escape easily. Lava pours out and flows far, and it builds 
 P has runny magma. Q has sticky magma.
 </div>
 
-Lava is usually slow enough to walk away from. Ash clouds, hot gas that rushes down the slope and mud flows are more dangerous.
+### Living with the danger
+
+Nobody can say on which day an earthquake will come. Many people think the ground opens and swallows buildings. It almost never does. People get hurt when buildings fall in the shaking. So where earthquakes are common, people build houses and bridges that can shake without falling. An earthquake under the sea can also push up a giant wave, a **tsunami**.
+
+A volcano often gives warnings: many small earthquakes, ground that swells up, more gas. Scientists measure these signs day and night, so people can be moved away in time. Lava is usually slow enough to walk away from. Ash clouds, hot gas that rushes down the slope and mud flows are more dangerous.
 
 ## Check your understanding
 
@@ -78,7 +82,7 @@ Lava is usually slow enough to walk away from. Ash clouds, hot gas that rushes d
 {:start="4"}
 4. A new map shows many earthquakes in a long line in the middle of an ocean. Which way are the plates moving there? Use [the page on plates]({{ site.baseurl }}/materials/myp1/plates).
 5. Volcano R has steep sides. Its lava flows are short and thick, and an eruption sent a cloud of ash 8 km high. Is its magma runny or sticky? Give two clues.
-6. A friend says that the ground opens in an earthquake and swallows people. Explain what really hurts people.
+6. Scientists can often warn people days before an eruption, but not before an earthquake. Explain why. Name two warning signs of an eruption.
 
 ### Challenging
 
@@ -94,7 +98,7 @@ Lava is usually slow enough to walk away from. Ash clouds, hot gas that rushes d
 3. Sticky magma. It traps gas, so the pressure builds up until the volcano explodes. Runny magma lets the gas escape.
 4. They move apart. Hot rock rises into the gap, and the rock cracks as it is pulled. This is a boundary where plates move apart.
 5. Sticky. Two clues: the steep sides and the short, thick lava flows. The ash cloud is a third clue, because sticky magma traps gas until it explodes.
-6. The shaking makes buildings fall. Falling walls and roofs hurt people. The ground almost never opens.
+6. A volcano often shows signs before it erupts: many small earthquakes, ground that swells up and more gas. An earthquake gives no clear sign beforehand. The rock just slips when the stress is too big.
 7. From 6 to 8 is 2 steps. 30 × 30 = 900 times more energy.
 8. No. The rule says "most", not "all". Hawaii sits above a hot spot, where hot rock rises in the middle of a plate. So it is one of the few exceptions.
 

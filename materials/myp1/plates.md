@@ -15,7 +15,7 @@ The plates move very slowly, a few centimetres a year.
 Two plates meet at a **plate boundary**. There they move apart, push together or slide past each other.
 </div>
 
-## What a plate is
+### What a plate is
 
 You met the layers of the Earth on [an earlier page]({{ site.baseurl }}/materials/myp1/earth-layers-igneous-sedimentary). The crust and the top of the mantle form a hard shell. It is broken into seven big plates and many small ones.
 
@@ -25,7 +25,7 @@ A plate carries land, ocean floor, or both, so a plate is not the same as a cont
 
 Many people think the plates float on liquid magma. They do not. The mantle below is solid rock that flows very slowly, like glacier ice.
 
-## How fast do plates move?
+### How fast do plates move?
 
 A few centimetres a year, about as fast as your fingernails grow. You would not feel it, but time adds up.
 
@@ -39,7 +39,7 @@ A few centimetres a year, about as fast as your fingernails grow. You would not 
 The plate moves 1000 km.
 </div>
 
-## How do we know the continents move?
+### How do we know the continents move?
 
 In 1912 Alfred Wegener said that the continents move. This is called **continental drift**. He had good evidence, but he could not say what pushed the continents. Most scientists did not believe him. About fifty years later, new evidence changed their minds.
 
@@ -53,7 +53,15 @@ Wegener used three kinds of evidence.
 
 All three clues say the same: the pieces were once joined.
 
-## Where plates meet
+#### The new evidence: the ocean floor
+
+In the 1950s and 1960s, ships mapped the ocean floor. They found a long chain of mountains under the water, right in the middle of the Atlantic. Then scientists measured how old the rock of the ocean floor is. Near the middle it is young. The further away from the middle, the older the rock. So new ocean floor forms in the middle and moves away to both sides. The continents ride along. Now scientists could see how continents move, and they believed Wegener.
+
+### What moves the plates?
+
+Heat from deep inside the Earth keeps the mantle moving, very slowly. Hot rock rises and cooler rock sinks. Where an old, cold plate sinks into the mantle, it pulls the rest of the plate along.
+
+### Where plates meet
 
 Two plates can move in three ways.
 
@@ -65,11 +73,11 @@ Two plates can move in three ways.
 | Push together | Rock crumples into mountains, or one plate sinks under the other | Himalaya, Andes |
 | Slide past | The plates grind along each other | San Andreas fault, California |
 
-Mountains form when two plates push together and neither sinks. The rock layers are squeezed and fold up. Heat and pressure also turn rock into [metamorphic rock]({{ site.baseurl }}/materials/myp1/metamorphic-rocks), such as Norway's gneiss, which formed when two ancient continents collided.
+The highest mountains form when two plates push together and neither sinks. The rock layers are squeezed and fold up. Heat and pressure also turn rock into [metamorphic rock]({{ site.baseurl }}/materials/myp1/metamorphic-rocks). Some of Norway's gneiss was squashed like this, when two ancient continents collided.
 
-## Norway today
+### Norway today
 
-Norway lies in the middle of the Eurasian plate. The nearest boundary is far away, in the Atlantic, and the ocean there keeps getting wider. So Norway and Greenland move apart about 2 cm a year. Because the boundary is far away, the mainland has no active volcanoes and only small earthquakes.
+Norway lies in the middle of the Eurasian plate. The nearest boundary is far away, in the Atlantic, and the ocean there keeps getting wider. So Norway and Greenland move apart about 2 cm a year. Because the boundary is far away, the mainland has no active volcanoes and mostly small earthquakes.
 
 ## Check your understanding
 
@@ -84,13 +92,13 @@ Norway lies in the middle of the Eurasian plate. The nearest boundary is far awa
 {:start="4"}
 4. A friend says: "The plates float on a sea of liquid magma." Explain what is wrong.
 5. A fossil of the same land animal is found on two continents with an ocean between them. Write two inferences. Which one is also supported by coasts that fit?
+6. Scientists drill into the ocean floor at three places: A in the middle of an ocean, B halfway to the coast and C near the coast. Where is the rock oldest? Explain.
 
 ### Challenging
 
-{:start="6"}
-6. Which way of moving can make a mountain range? Say what happens to the rock layers.
-7. Wegener's idea was not accepted for about fifty years. Give one reason a scientist may doubt an idea that has good evidence.
-8. Norway and Greenland move apart 2 cm a year. After how many years are they 2 km further apart?
+{:start="7"}
+7. Which way of moving can make a mountain range? Say what happens to the rock layers.
+8. Wegener's idea was not accepted for about fifty years. Give one reason a scientist may doubt an idea that has good evidence. What finally changed their minds?
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -100,8 +108,8 @@ Norway lies in the middle of the Eurasian plate. The nearest boundary is far awa
 3. 6 cm × 10 000 000 = 60 000 000 cm. 60 000 000 ÷ 100 = 600 000 m. 600 000 ÷ 1000 = 600 km.
 4. The mantle is solid rock, not liquid. It is hot, so it flows very slowly, like ice in a glacier. The plates ride on top of this slowly flowing rock.
 5. Inference 1: the animal swam or walked across the ocean. Inference 2: the two lands were joined when the animal lived. Coasts that fit support the second inference. The first one is hard for a land animal.
-6. Pushing together. The layers of rock are squeezed, so they fold and pile up. Where neither plate sinks, they make high mountains.
-7. He could not explain what pushed the continents. A good idea is also doubted when scientists cannot see how it could work, even if the evidence fits.
-8. 2 km = 2 × 1000 × 100 = 200 000 cm. 200 000 ÷ 2 = 100 000 years.
+6. Near the coast, at C. New ocean floor forms in the middle, at A, and moves away to both sides. So the rock gets older the further it is from the middle.
+7. Pushing together. The layers of rock are squeezed, so they fold and pile up. Where neither plate sinks, they make high mountains.
+8. He could not explain what pushed the continents. A good idea is also doubted when scientists cannot see how it could work, even if the evidence fits. Maps and ages of the ocean floor changed their minds: they showed new ocean floor forming in the middle of the Atlantic.
 
 </details>

@@ -181,13 +181,18 @@ tr.flash>*{background:var(--lime)!important;color:var(--ink)!important}
 .plan tr.cur th,.plan tr.cur td:first-of-type{box-shadow:inset 0 -3px 0 var(--pinkfill)}
 .plan .wl{display:none}
 .mat{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;align-items:flex-start}
-.mat details{position:relative}
-.mat summary{list-style:none}
-.mat summary::-webkit-details-marker{display:none}
-.mat ul{position:absolute;z-index:3;top:calc(100% + 4px);left:0;min-width:270px;margin:0;padding:6px 0;list-style:none;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgb(0 0 0/.12)}
-.mat ul a{display:block;padding:9px 14px;text-decoration:none}
-.mat ul a:hover{background:var(--lime)}
-.udocs{margin-top:12px}.udocs>summary{list-style:none;width:max-content}.udocs>summary::-webkit-details-marker{display:none}.udocs .mat{margin-top:10px}
+/* under the week plan: what belongs to the unit, in three lists next to each other */
+.ug{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px 40px;align-items:start;margin-top:28px}
+.ug summary{list-style:none;display:flex;align-items:center;gap:8px;min-height:44px;border-top:2px solid currentColor;font-weight:700;font-size:17px;cursor:pointer}
+.ug summary::-webkit-details-marker{display:none}
+.ug summary::after{content:"▾";content:"▾"/"";margin-left:auto;font-size:24px;line-height:1}.ug details[open]>summary::after{content:"▴";content:"▴"/""}
+.ug summary:hover b{text-decoration:underline}
+.ug summary span,.ug li span{font-weight:400;font-size:15px;color:var(--soft)}
+.ug ul{list-style:none;margin:0;padding:0}
+.ug li{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;border-top:1px solid var(--line)}
+.ug li a{flex:1;min-height:44px;padding:10px 0;box-sizing:border-box;line-height:1.35;text-decoration:none}.ug li a:hover{text-decoration:underline}
+.ug li span{flex:none}
+.tod{margin:16px 0 0}
 .counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 26px;max-width:640px}
 .counts b{display:block;font-size:clamp(40px,5vw,60px);line-height:1;color:var(--hi)}
 .counts span{font-size:15px;color:#cdd5e6}
@@ -235,6 +240,11 @@ const REQI=gi=>gi===0?0:gi<3?1:2;
 const STATUS={draft:'Draft for review',approved:'Approved',prov:'Provisional'};
 /* data: _data/calendar.yml and _data/myp1.yml ... myp5.yml */
 const SRC={% endraw %}{{ site.data | jsonify }}{% raw %};
+/* titles of the explanation pages, for the skill links of a lesson (`skills` in the week plan) */
+const PT={% endraw %}{%- assign mats = site.pages | where: "layout", "material" -%}{ {%- for p in mats -%}{{ p.path | remove: ".md" | jsonify }}:{{ p.title | jsonify }}{% unless forloop.last %},{% endunless %}{%- endfor -%} }{% raw %};
+/* skill pages: in the topic Skills or one of its groups in _data/library.yml; they are listed apart from a unit's knowledge pages */
+const SKG=new Set(((SRC.library.topics||[]).find(t=>t.name==='Skills')||{groups:[]}).groups.concat('Skills'));
+const isSkill=p=>[].concat((SRC.library.pages||{})[p]||[]).some(n=>SKG.has(n));
 const CAL=SRC.calendar,TT=CAL.timetable,CL=CAL.closed,HOL=CAL.holidays;
 const DATA={weeks:CAL.weeks.map(x=>({w:x.w,n:x.note||''})),grades:{}};
 const FR={},START={},END={};
@@ -242,7 +252,7 @@ for(const g of G){
   const f=SRC['myp'+g.slice(4)],lessons=[],units=[];FR[g]=[];
   f.units.forEach(u=>{
     const ls=[];
-    u.lessons.forEach(it=>{const n=it.n||1;for(let i=1;i<=n;i++){lessons.push([0,it.t,it.k,it.f||'',n>1&&['prac','oip','d'].includes(it.k)?i+'/'+n:'',it.ki||'',(it.parts||[])[i-1]||'',it.doc||'',(it.docs||[])[i-1]||[]]);ls.push(lessons.length)}});
+    u.lessons.forEach(it=>{const n=it.n||1;for(let i=1;i<=n;i++){lessons.push([0,it.t,it.k,it.f||'',n>1&&['prac','oip','d'].includes(it.k)?i+'/'+n:'',it.ki||'',(it.parts||[])[i-1]||'',it.doc||'',(it.docs||[])[i-1]||[],it.skills||[]]);ls.push(lessons.length)}});
     if(u.kind==='subj')FR[g].push([u.title,u.key_concept,u.related_concepts,u.global_context,u.soi,[u.questions.factual,u.questions.conceptual,u.questions.debatable],u.exploration,u.atl,u.status]);
     else if(u.kind==='start')START[g]=[u.title,u.text];else END[g]=[u.title,u.text];
     const nt=u.lessons.filter(x=>x.k==='test').reduce((a,x)=>a+(x.n||1),0);
@@ -267,7 +277,7 @@ const M={};
 for(const g of G){
   const gd=DATA.grades[g],uo={};
   gd.units.forEach((u,i)=>u.ls.forEach(n=>uo[n]=i));
-  const ls=gd.lessons.map((l,i)=>({n:i+1,w:l[0],s:l[1],k:l[2],f:l[3],p:l[4],ki:l[5],pt:l[6],doc:l[7],docs:l[8],u:uo[i+1]}));
+  const ls=gd.lessons.map((l,i)=>({n:i+1,w:l[0],s:l[1],k:l[2],f:l[3],p:l[4],ki:l[5],pt:l[6],doc:l[7],docs:l[8],sk:l[9],u:uo[i+1]}));
   const byW={};ls.forEach(l=>(byW[l.w]=byW[l.w]||[]).push(l));
   for(const w in byW){const pos=TT[g].map((d,i)=>i).filter(i=>!closed(+w,TT[g][i]));byW[w].forEach((l,j)=>{l.c=pos[j];l.d=TT[g][pos[j]]})}
   const units=gd.units.map((u,i)=>{
@@ -424,13 +434,15 @@ function lmat(g,l){
   const a=t=>'<a class="btn ph" href="#">'+esc(t)+'</a>',m=M[g],lk=(h,t)=>'<a class="btn" href="'+esc(h)+'">'+esc(t)+'</a>';
   const sh=m.units[l.u]&&m.units[l.u].sheet?lk(m.units[l.u].sheet,'Status sheet (pdf)'):a('Status sheet');
   const prev=m.ls[l.n-2],afterTest=prev&&prev.k==='test';
-  if(l.k==='sec'){const n=l.s.split(' ')[0];return (l.ki?lk(l.ki,'Key ideas and practice: '+l.s):a('Key ideas '+n)+a('Check your understanding '+n))+(afterTest?sh:'')}
+  const sk=(l.sk||[]).map(p=>lk(p,'Skill: '+(PT[p]||p))).join('');
+  if(l.k==='sec'){const n=l.s.split(' ')[0];return (l.ki?lk(l.ki,'Key ideas and practice: '+l.s):a('Key ideas '+n)+a('Check your understanding '+n))+sk+(afterTest?sh:'')}
   if(l.k==='test')return (l.doc?lk(l.doc,'Practice '+l.s.toLowerCase()+' (pdf)'):a('Practice '+l.s.toLowerCase()))+sh;
   if(l.k==='rev')return sh+'<span class="soft">You get a copy of your test and the answers. Mark it yourself first, then compare with your teacher\'s marking.</span>';
-  if(l.k==='prac')return (l.docs.length?l.docs.map(d=>lk(d.f,d.t+' (pdf)')).join(''):l.doc?lk(l.doc,'Practical sheet (pdf)'):a('Practical sheet'))+'<button class="btn" data-go="lab">What goes in your lab report</button>'+a('Hand in through Toddle ↗');
+  if(l.k==='prac')return (l.docs.length?l.docs.map(d=>lk(d.f,d.t+' (pdf)')).join(''):l.doc?lk(l.doc,'Practical sheet (pdf)'):a('Practical sheet'))+sk+'<button class="btn" data-go="lab">What goes in your lab report</button>'+a('Hand in through Toddle ↗');
   if(l.k==='d')return l.p&&l.p.startsWith('1/')?a('Criterion D task sheet')+'<span class="soft">Start searching in class and go on at home. You write the task in class next lesson.</span>':a('Criterion D task sheet')+a('Hand in through Toddle ↗');
   if(l.k==='oip')return a('Open investigation guide')+a('Hand in through Toddle ↗');
-  if(l.k==='nos')return (l.ki?lk(l.ki,'Key ideas and practice: '+l.s):a('Key ideas: '+l.s))+l.docs.map(d=>lk(d.f,d.t+' (pdf)')).join('');
+  if(l.k==='nos')return (l.ki?lk(l.ki,'Key ideas and practice: '+l.s):a('Key ideas: '+l.s))+sk+l.docs.map(d=>lk(d.f,d.t+' (pdf)')).join('');
+  if(sk)return sk;
   return '<span class="soft">No new material. Catch up, or try the next level of Check your understanding.</span>';
 }
 function openL(i,sc){
@@ -468,21 +480,31 @@ function planTable(g,u){
   return h+'</tbody></table></div>';
 }
 function mats(g,u){
-  const subj=u.kind==='subj',lk=(h,t)=>'<a class="btn" href="'+esc(h)+'">'+esc(t)+'</a>',ph=t=>'<a class="btn ph" href="#">'+esc(t)+'</a>';
-  const pages=[];u.L.filter(l=>l.k==='sec'||l.k==='nos').forEach(l=>{if(!pages.some(p=>p.s===l.s))pages.push(l)});
-  const li=l=>'<li>'+(l.ki?'<a href="'+esc(l.ki)+'">'+esc(l.s)+'</a>':'<a class="ph" href="#">'+esc(l.s)+'</a>')+'</li>';
-  const docs=[];
-  if(u.sheet)docs.push(lk(u.sheet,'Status sheet (pdf)'));else if(subj)docs.push(ph('Status sheet'));
-  u.L.filter(l=>l.k==='test').forEach(l=>docs.push(l.doc?lk(l.doc,'Practice '+l.s.toLowerCase()+' (pdf)'):ph('Practice '+l.s.toLowerCase())));
-  u.L.filter(l=>l.k==='nos'&&l.docs.length).forEach(l=>l.docs.forEach(d=>docs.push(lk(d.f,d.t+' (pdf)'))));
-  const pr=[];u.L.filter(l=>l.k==='prac').forEach(l=>{if(!pr.some(x=>x.s===l.s))pr.push(l)});
-  pr.forEach(l=>{const t='Practical sheet'+(pr.length>1?': '+l.s.split(': ').slice(1).join(': '):''),ps=u.L.filter(x=>x.k==='prac'&&x.s===l.s);if(ps.some(x=>x.docs.length))ps.forEach((x,j)=>x.docs.forEach(d=>docs.push(lk(d.f,'Practical'+(ps.length>1?' lesson '+(j+1):'')+': '+d.t.toLowerCase()+' (pdf)'))));else docs.push(l.doc?lk(l.doc,t+' (pdf)'):ph(t))});
-  if(!pages.some(l=>l.ki)&&!docs.some(d=>!d.includes(' ph'))&&!subj)return '';
-  let h='<div class="mat">';
-  if(pages.length&&(subj||pages.some(l=>l.ki)))h+='<details><summary class="btn">Key ideas and practice <span aria-hidden="true">▾</span></summary><ul>'+pages.map(li).join('')+'</ul></details>';
-  if(subj)h+=ph('This unit in Toddle ↗');
-  h+='</div>';
-  if(docs.length){const open=shown>=u.w0&&shown<=u.w1;h+='<details class="udocs"'+(open?' open':'')+'><summary class="btn">Unit documents to print <span aria-hidden="true">▾</span></summary><div class="mat">'+docs.join('')+'</div></details>'}
+  const subj=u.kind==='subj';
+  /* the unit's pages in week plan order: knowledge pages (sections) and skill pages apart, as in the Library */
+  const pages=[],skills=[],seen=new Set();
+  const add=(h,t,skill)=>{const key=h||t;if(seen.has(key))return;seen.add(key);(skill?skills:pages).push({ki:h,s:t})};
+  u.L.forEach(l=>{
+    if(l.k==='sec'||l.k==='nos')add(l.ki,l.s,l.ki?isSkill(l.ki):l.k==='nos');
+    (l.sk||[]).forEach(p=>add(p,PT[p]||p,true));
+  });
+  const li=(h,t,w)=>'<li><a'+(h?' href="'+esc(h)+'"':' class="ph" href="#"')+'>'+esc(t)+'</a>'+(w?'<span>week '+w+'</span>':'')+'</li>';
+  /* pdfs to print, in the order of the lessons; the status sheet is for the whole unit */
+  const docs=[];let real=!!u.sheet;
+  const doc=(h,t,w)=>{if(h)real=true;docs.push(li(h,t,w))};
+  if(u.sheet||subj)doc(u.sheet,'Status sheet');
+  u.L.forEach(l=>{
+    if(l.k==='test')doc(l.doc,'Practice '+l.s.toLowerCase(),l.w);
+    if(l.k==='nos')l.docs.forEach(d=>doc(d.f,d.t,l.w));
+    if(l.k==='prac'){const ps=u.L.filter(x=>x.k==='prac'&&x.s===l.s);
+      if(ps.some(x=>x.docs.length))l.docs.forEach(d=>doc(d.f,'Practical'+(ps.length>1?' lesson '+(ps.indexOf(l)+1):'')+': '+d.t.toLowerCase(),l.w));
+      else if(ps[0]===l)doc(l.doc,'Practical sheet'+(u.L.some(x=>x.k==='prac'&&x.s!==l.s)?': '+l.s.split(': ').slice(1).join(': '):''),l.w)}
+  });
+  if(!pages.some(l=>l.ki)&&!skills.some(l=>l.ki)&&!real&&!subj)return '';
+  const open=shown>=u.w0&&shown<=u.w1,grp=(t,a)=>a.length?'<details'+(open?' open':'')+'><summary><b>'+t+'</b> <span>'+a.length+'</span></summary><ul>'+a.join('')+'</ul></details>':'';
+  const links=a=>a.map(l=>li(l.ki,l.s));
+  let h='<div class="ug">'+grp('Key ideas and practice',subj||pages.some(l=>l.ki)?links(pages):[])+grp('Skills',skills.some(l=>l.ki)?links(skills):[])+grp('To print (pdf)',docs)+'</div>';
+  if(subj)h+='<p class="tod"><a class="btn ph" href="#">This unit in Toddle ↗</a></p>';
   return h;
 }
 function sumT(g,u){
@@ -552,7 +574,6 @@ document.addEventListener('click',e=>{
   const pl=e.target.closest('[data-plan]');if(pl){document.querySelectorAll('tr.flash').forEach(r=>r.classList.remove('flash'));const r=document.getElementById(pl.dataset.plan);if(r){r.classList.add('flash');r.scrollIntoView({block:'center'})}return}
   const ph=e.target.closest('a.ph');if(ph)e.preventDefault();
   const brand=e.target.closest('a[href="#"]');if(brand&&!ph){e.preventDefault();if(location.hash){try{history.pushState('','',location.pathname+location.search)}catch(_){location.hash=''}}route()}
-  document.querySelectorAll('.mat details[open]').forEach(d=>{if(!d.contains(e.target))d.open=false});
 });
 addEventListener('hashchange',route);
 route();

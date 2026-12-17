@@ -1,14 +1,18 @@
 {%- comment -%}
 The explanation pages of one grade, in the order of the week plan.
 Use: {% include grade-pages.html gid="myp1" %}
-Sets gp_paths (source paths of the pages, e.g. materials/myp1/measuring.md) and gp_units
-(the unit of each page, same order). Order and unit come from the lessons with `ki` in
-_data/<gid>.yml; a link to a page that does not exist yet is skipped. Pages of the grade
-that no lesson links to come last, under "More pages", so none gets lost.
+Sets gp_paths (source paths of the pages, e.g. materials/myp1/measuring.md) and, in the same
+order, gp_units (the unit of each page), gp_nums (the section number, like 1.2, for the page of
+a section lesson, else empty) and gp_kinds ("s" for a skill page, "k" for a knowledge page;
+see is-skill.html). Order and unit come from the lessons in _data/<gid>.yml: first the page in
+`ki`, then the pages in `skills`. A link to a page that does not exist yet is skipped. Pages of
+the grade that no lesson links to come last, under "More pages", so none gets lost.
 {%- endcomment -%}
 {%- assign gp_all = site.pages | where: "layout", "material" -%}
 {%- assign gp_p = "" -%}
 {%- assign gp_u = "" -%}
+{%- assign gp_x = "" -%}
+{%- assign gp_k = "" -%}
 {%- assign gp_n = 0 -%}
 {%- for gp_unit in site.data[include.gid].units -%}
   {%- if gp_unit.kind == "subj" -%}
@@ -18,18 +22,26 @@ that no lesson links to come last, under "More pages", so none gets lost.
     {%- assign gp_label = gp_unit.title | default: "Pages" -%}
   {%- endif -%}
   {%- for gp_l in gp_unit.lessons -%}
-    {%- if gp_l.ki -%}
-      {%- assign gp_path = gp_l.ki | remove: ".html" | append: ".md" -%}
+    {%- capture gp_c -%}{{ gp_l.ki }}|{{ gp_l.skills | join: "|" }}{%- endcapture -%}
+    {%- assign gp_cs = gp_c | split: "|" -%}
+    {%- for gp_ki in gp_cs -%}
+      {%- if gp_ki == "" -%}{%- continue -%}{%- endif -%}
+      {%- assign gp_path = gp_ki | remove: ".html" | append: ".md" -%}
       {%- assign gp_needle = "|" | append: gp_path | append: "|" -%}
       {%- assign gp_probe = "|" | append: gp_p -%}
       {%- unless gp_probe contains gp_needle -%}
         {%- assign gp_hit = gp_all | where: "path", gp_path | first -%}
         {%- if gp_hit -%}
+          {%- assign gp_num = "" -%}
+          {%- if gp_l.k == "sec" and gp_ki == gp_l.ki -%}{%- assign gp_num = gp_l.t | split: " " | first -%}{%- endif -%}
+          {%- include is-skill.html key=gp_ki -%}
           {%- assign gp_p = gp_p | append: gp_path | append: "|" -%}
           {%- assign gp_u = gp_u | append: gp_label | append: "|" -%}
+          {%- assign gp_x = gp_x | append: gp_num | append: " |" -%}
+          {%- if is_skill -%}{%- assign gp_k = gp_k | append: "s|" -%}{%- else -%}{%- assign gp_k = gp_k | append: "k|" -%}{%- endif -%}
         {%- endif -%}
       {%- endunless -%}
-    {%- endif -%}
+    {%- endfor -%}
   {%- endfor -%}
 {%- endfor -%}
 {%- assign gp_rest = gp_all | where: "gid", include.gid | sort: "title" -%}
@@ -37,9 +49,15 @@ that no lesson links to come last, under "More pages", so none gets lost.
   {%- assign gp_needle = "|" | append: gp_r.path | append: "|" -%}
   {%- assign gp_probe = "|" | append: gp_p -%}
   {%- unless gp_probe contains gp_needle -%}
+    {%- assign gp_key = gp_r.path | remove: ".md" -%}
+    {%- include is-skill.html key=gp_key -%}
     {%- assign gp_p = gp_p | append: gp_r.path | append: "|" -%}
     {%- assign gp_u = gp_u | append: "More pages|" -%}
+    {%- assign gp_x = gp_x | append: " |" -%}
+    {%- if is_skill -%}{%- assign gp_k = gp_k | append: "s|" -%}{%- else -%}{%- assign gp_k = gp_k | append: "k|" -%}{%- endif -%}
   {%- endunless -%}
 {%- endfor -%}
 {%- assign gp_paths = gp_p | split: "|" -%}
 {%- assign gp_units = gp_u | split: "|" -%}
+{%- assign gp_nums = gp_x | split: "|" -%}
+{%- assign gp_kinds = gp_k | split: "|" -%}

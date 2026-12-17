@@ -1,5 +1,7 @@
-# Library page (/library/), view "By topic". The view "By grade" follows the week plans in
-# _data/myp1.yml ... myp5.yml by itself.
+# Library page (/library/), views "Knowledge" and "Skills". The view "By grade" follows the week
+# plans in _data/myp1.yml ... myp5.yml by itself.
+# Knowledge: each subject with its units. Skills: each group of the topic Skills with its pages
+# from MYP 1 to MYP 5; a skill page also links to the steps before and after it in its group.
 #
 # topics: the topics in the order of the page, each with its groups in order. A topic
 #   without pages is left out of the lists and only named in one line at the end.
@@ -34,6 +36,8 @@ pages:
   materials/myp1/observing-and-inferring: Observing and inquiring
   materials/myp1/measuring: Measuring and uncertainty
   materials/myp1/line-graphs: Tables and graphs
+  materials/myp1/testing-rocks: Observing and inquiring
+  materials/myp1/claim-and-evidence: [Observing and inquiring, Lab reports and evaluation]
   materials/myp2/fair-tests-variables: Observing and inquiring
   materials/myp2/tables-and-line-graphs: Tables and graphs
   materials/myp3/research-questions-and-hypotheses: Observing and inquiring

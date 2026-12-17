@@ -5,6 +5,7 @@
 # doc = link to a printable pdf for the lesson (practical sheet or practice test),
 # docs = per lesson of a practical (or of a nos lesson) a list of pdfs {t: title, f: file}, e.g. instructions per group and a sheet per student,
 # parts = a note per lesson (the step of a practical, or what else happens that lesson).
+# skills = skill pages the lesson teaches or uses (a list of paths like ki). They show as buttons at the lesson and under Skills in the Library.
 # A unit can have sheet = link to its status sheet (pdf). The unit's pdfs also show under the week plan.
 grade: "MYP 1"
 units:
@@ -17,7 +18,7 @@ units:
       - {k: nos, t: "Measuring", ki: "materials/myp1/measuring"}
       - {k: nos, t: "Drawing a line graph", ki: "materials/myp1/line-graphs"}
       - {k: nos, t: "Using a Bunsen burner", ki: "materials/myp1/bunsen-burner", docs: [[{t: "Prediction strip", f: "assets/worksheets/myp1/boiling-practical-prediction-strip.pdf"}]]}
-      - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 2, f: "formative", parts: ["Measure: heat the water, add cold water three times and write the temperature in your notebook", "Explain: draw your graph and compare it with your prediction"], docs: [[{t: "Instructions", f: "assets/worksheets/myp1/boiling-practical-1-instructions.pdf"}], [{t: "Instructions", f: "assets/worksheets/myp1/boiling-practical-2-instructions.pdf"}, {t: "Graph sheet", f: "assets/worksheets/myp1/boiling-practical-2-graph.pdf"}]]}
+      - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 2, f: "formative", skills: ["materials/myp1/bunsen-burner", "materials/myp1/measuring", "materials/myp1/line-graphs"], parts: ["Measure: heat the water, add cold water three times and write the temperature in your notebook", "Explain: draw your graph and compare it with your prediction"], docs: [[{t: "Instructions", f: "assets/worksheets/myp1/boiling-practical-1-instructions.pdf"}], [{t: "Instructions", f: "assets/worksheets/myp1/boiling-practical-2-instructions.pdf"}, {t: "Graph sheet", f: "assets/worksheets/myp1/boiling-practical-2-graph.pdf"}]]}
   - kind: subj
     subject: "Earth science"
     title: "Earth and Rocks 1"
@@ -34,14 +35,14 @@ units:
       debatable: "Should the people of Hellesylt move away because of Åkneset?"
     atl: "Thinking: look closely at a rock and use what you see as evidence."
     lessons:
-      - {k: sec, t: "1.1 Recap: the Earth’s layers, igneous and sedimentary rocks", ki: "materials/myp1/earth-layers-igneous-sedimentary"}
-      - {k: sec, t: "1.2 Metamorphic rocks", n: 2, ki: "materials/myp1/metamorphic-rocks"}
-      - {k: sec, t: "1.3 The rock cycle", n: 2, ki: "materials/myp1/rock-cycle"}
-      - {k: prac, t: "Guided practical: Which rock samples are igneous, sedimentary or metamorphic?", n: 2, f: "formative", parts: ["Measure: learn the four tests and record what you see", "Conclude: decide the type of each rock in your group, test again if you are not sure, then write your claims alone (criterion C)"], docs: [[{t: "Instructions", f: "assets/worksheets/myp1/rock-practical-1-instructions.pdf"}, {t: "Observation table", f: "assets/worksheets/myp1/rock-practical-1-observation-table.pdf"}], [{t: "Instructions", f: "assets/worksheets/myp1/rock-practical-2-instructions.pdf"}, {t: "Claim sheet", f: "assets/worksheets/myp1/rock-practical-2-claims.pdf"}]]}
+      - {k: sec, t: "1.1 Recap: the Earth’s layers, igneous and sedimentary rocks", ki: "materials/myp1/earth-layers-igneous-sedimentary", skills: ["materials/myp1/testing-rocks"]}
+      - {k: sec, t: "1.2 Metamorphic rocks", n: 2, ki: "materials/myp1/metamorphic-rocks", skills: ["materials/myp1/testing-rocks"]}
+      - {k: sec, t: "1.3 The rock cycle", n: 2, ki: "materials/myp1/rock-cycle", skills: ["materials/myp1/claim-and-evidence"]}
+      - {k: prac, t: "Guided practical: Which rock samples are igneous, sedimentary or metamorphic?", n: 2, f: "formative", skills: ["materials/myp1/testing-rocks", "materials/myp1/claim-and-evidence"], parts: ["Measure: learn the four tests and record what you see", "Conclude: decide the type of each rock in your group, test again if you are not sure, then write your claims alone (criterion C)"], docs: [[{t: "Instructions", f: "assets/worksheets/myp1/rock-practical-1-instructions.pdf"}, {t: "Observation table", f: "assets/worksheets/myp1/rock-practical-1-observation-table.pdf"}], [{t: "Instructions", f: "assets/worksheets/myp1/rock-practical-2-instructions.pdf"}, {t: "Claim sheet", f: "assets/worksheets/myp1/rock-practical-2-claims.pdf"}]]}
       - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."], doc: "assets/worksheets/myp1/practice-test-earth-and-rocks-1-mid-unit.pdf"}
       - {k: sec, t: "1.4 Plates and the moving crust", n: 2, parts: ["First 20 minutes: you get your mid-unit test back."], ki: "materials/myp1/plates"}
       - {k: sec, t: "1.5 Volcanoes and earthquakes", n: 2, ki: "materials/myp1/volcanoes-and-earthquakes"}
-      - {k: sec, t: "1.6 Glaciers and fjords in Norway", n: 2, ki: "materials/myp1/glaciers-and-fjords"}
+      - {k: sec, t: "1.6 Glaciers and fjords in Norway", n: 2, ki: "materials/myp1/glaciers-and-fjords", skills: ["materials/myp1/claim-and-evidence"]}
       - {k: buf, t: "Buffer: catch-up or extra practice", n: 2}
       - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp1/practice-test-earth-and-rocks-1-end-of-unit.pdf"}
       - {k: rev, t: "Test review and feedback"}

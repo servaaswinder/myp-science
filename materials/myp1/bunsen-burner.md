@@ -67,7 +67,7 @@ A yellow flame looks big and bright, so it seems hotter. It is not. The blue fla
 A **tripod** is a metal stand with three legs. A **gauze** is a square of wire mesh. It lies on the tripod and spreads the heat.
 
 1. Put the tripod on the mat. Put the gauze on top. Stand the burner under them.
-2. Pour the water into the beaker. Fill it no more than half. Put it on the gauze.
+2. Pour the water into the beaker. Fill it no more than two thirds. Put it on the gauze.
 3. Light the burner. Never carry a burner that is lit.
 4. Open the air inlet until the flame is blue. The tip of the small inner cone must be just under the gauze.
 5. Going to look away? Close the air inlet first.
@@ -79,7 +79,7 @@ Sara heats 150 mL of water in a 250 mL beaker. She wants 70 °C.
 
 She puts on glasses, ties back her hair and checks the tubing. She builds the tripod and gauze over the burner. She measures 150 mL of water in a measuring cylinder and pours it into the beaker. The beaker goes on the gauze.
 
-The air inlet is closed. She lights the lighter and holds it beside the barrel. Then she turns on the gas. The flame is yellow. She opens the air inlet until it is blue. A thermometer in a stand shows the temperature. At 62 °C she closes the air inlet to slow down. At 70 °C she turns off the gas tap. Then she waits. The gauze is still hot.
+The air inlet is closed. She lights the lighter and holds it beside the barrel. Then she turns on the gas. The flame is yellow. She opens the air inlet until it is blue. The thermometer stands in the water, and she stirs with it now and then. At 62 °C she turns the gas control knob down, so the blue flame gets smaller and the water heats more slowly. At 70 °C she closes the air inlet and turns off the gas tap. Then she waits. The gauze is still hot.
 
 ### Safety
 

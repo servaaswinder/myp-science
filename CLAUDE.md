@@ -8,6 +8,7 @@ Planningssite voor science MYP 1–5 aan Haugesund International School, voorjaa
 - Alleen openbaar materiaal: Key ideas, Check your understanding met antwoorden, practicum- en D-taakbladen, statusbladen, oefentoetsen. Denktaken, demo's, echte toetsen met correctievoorschrift en lesplannen horen hier NIET in.
 - Geen uitgeversmateriaal (Polaris/Boom): niets overnemen of vertalen.
 - Alles waar leerlingen op schrijven (practicumblad, oefentoets, statusblad, D-taak) is een printbare pdf in `assets/worksheets/` (12 pt schreefloos, regelafstand 1,5, geen cursief), gekoppeld met `doc:` bij de les of `sheet:` bij de unit. Op het scherm en in de Library alleen uitlegpagina's (`ki:`).
+- Library: bij een unit staan alleen kennispagina's. Vaardigheden (veiligheid, meten, grafieken, brander, gesteentetests, claim met bewijs) zijn aparte pagina's in het topic `Skills` van `_data/library.yml` en staan in de Library en het unitblok onder het kopje Skills. Een kennispagina beschrijft geen handeling of test, maar linkt naar de skill-pagina. Koppel een skill-pagina aan de les waar hij wordt aangeleerd of gebruikt met `skills: ["materials/mypN/<pagina>"]`.
 - Teksten op de site in het Engels: MYP 1–2 eenvoudig (korte zinnen, alledaagse woorden), MYP 3 ertussen, MYP 4–5 rijker. Niet alle teksten even lang of met dezelfde zinsbouw.
 - Code en commits in het Engels. Wijzigingen via een pull request.
 
