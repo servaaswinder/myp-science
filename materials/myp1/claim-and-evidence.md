@@ -70,7 +70,7 @@ A strong argument also says what the other side thinks. “Building somewhere el
 ### Advanced
 
 {:start="3"}
-3. Rock T has big crystals in all directions. It is very hard. It does not fizz. Write a claim about the type of rock with two pieces of evidence. Use [igneous and sedimentary rocks]({{ site.baseurl }}/materials/myp1/earth-layers-igneous-sedimentary).
+3. Rock T has big crystals in all directions and no bands. It is very hard. It does not fizz. Write a claim about the type of rock with two pieces of evidence. Use [igneous and sedimentary rocks]({{ site.baseurl }}/materials/myp1/earth-layers-igneous-sedimentary).
 4. Sam writes: “I think this rock is marble, because it is white.” Why is this weak evidence? Which test gives better evidence?
 
 ### Challenging
@@ -84,7 +84,7 @@ A strong argument also says what the other side thinks. “Building somewhere el
 
 1. Evidence: a and c. You can see them. Claims: b and d. They are ideas that explain what you see.
 2. Facts: a and c. You can measure them. Values: b and d. They say what matters to someone.
-3. For example: “I think rock T is igneous, because I see big crystals in all directions and it does not fizz.” Big crystals in all directions grow in melted rock that cools. No bands, so it is not metamorphic.
+3. For example: “I think rock T is igneous, because I see big crystals in all directions and no bands.” Big crystals in all directions grow in melted rock that cools slowly. Without bands it is not gneiss. It is hard and does not fizz, so it is not marble.
 4. Many rocks are white, so colour does not decide. The acid test gives better evidence: marble fizzes. The hand lens helps too: marble has shiny crystals that fit together.
 5. For example. Claim: the road should not go below this slope. Evidence: the slope moved 4 cm last year, four times faster than before. Reason: a slope that speeds up may fall soon. The other side could say: “The sensors give a warning, so the road can be closed in time.”
 6. Lisa uses a fact about the danger. But she does not say how likely a fall is, or that there is a warning system. Tom is right that a model is not a measurement. But a model still shows what could happen, so it is a reason to be careful. Both should say how fast the slope moves now.

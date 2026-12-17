@@ -24,10 +24,10 @@ The Earth is made of layers, one inside the other.
 
 | Layer | Depth | What it is like |
 |---|---|---|
-| **crust** | 0 to about 35 km | Thin, solid rock. We live on it. |
+| **crust** | 0 to about 35 km | Thin, solid rock. We live on it. Under the sea it is thinner. |
 | **mantle** | to 2900 km | Hot, solid rock. |
 | **outer core** | 2900 to 5150 km | Liquid iron and nickel. |
-| **inner core** | 5150 to 6371 km | Solid iron and nickel, about 5000 °C. |
+| **inner core** | 5150 to 6371 km | Solid iron and nickel, more than 5000 °C. |
 
 Nobody has dug to the middle. The deepest hole is only about 12 km. So how do we know? One kind of earthquake wave cannot go through a liquid, and it does not arrive on the far side of the Earth. So part of the Earth must be liquid.
 
@@ -39,7 +39,7 @@ A **mineral** is a natural solid with its own crystals, like quartz or calcite. 
 
 ### Igneous rocks
 
-Rock deep in the Earth can melt. Melted rock under the ground is **magma**. At the surface it is **lava**. When it cools, it turns solid and forms **crystals**, tiny pieces of mineral with a regular shape.
+Rock deep in the Earth can melt. Melted rock under the ground is **magma**. At the surface it is **lava**. When it cools, it turns solid and forms **crystals**, pieces of mineral with a regular shape.
 
 Slow cooling gives crystals time to grow big. Fast cooling gives tiny crystals. Granite cooled slowly, deep underground. Basalt cooled fast, after lava reached the surface.
 

@@ -34,7 +34,7 @@ In Norway you can see a lot of gneiss. Some of it was squashed in mountains that
 | Before | After | How you can tell |
 |---|---|---|
 | limestone | **marble** | Sparkly crystals. Fizzes with acid. |
-| shale | **slate** | Splits in flat sheets. Hard. |
+| shale | **slate** | Splits in thin, flat sheets. Harder than shale. |
 | sandstone | **quartzite** | Very hard. Does not fizz. |
 
 If you heat and squash slate even more, you get **schist**. It sparkles with tiny flakes. With still more heat and pressure you get **gneiss** (say: nice).
@@ -45,8 +45,9 @@ In some metamorphic rocks the flat crystals line up. They make **bands**, light 
 
 Layers in a sedimentary rock look like stripes too, but they are different.
 
-- Layers: flat, made of grains that are glued together. They can hold fossils.
-- Bands: often wavy, made of crystals that fit together. There are no fossils.
+Layers are flat. They are made of grains that are glued together, and they can hold fossils.
+
+Bands are often wavy. They are made of crystals that fit together, and there are no fossils.
 
 ### Hard or soft, fizz or no fizz
 

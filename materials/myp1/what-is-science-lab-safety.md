@@ -41,7 +41,7 @@ A **hazard** is something that can hurt you, like a flame, hot water or broken g
 
 Most lab rules protect your eyes, your skin and your hair.
 
-1. Wear safety glasses when you heat something.
+1. Wear safety glasses when you heat something or use chemicals.
 2. Tie long hair back.
 3. Stand up when you heat something.
 4. Never eat, drink or taste anything in the lab. Wash your hands after a practical.

@@ -47,7 +47,7 @@ From here it could melt (arrow 4) or be uplifted and worn away again (arrow 7).
 
 ### Common mistakes
 
-**“The cycle goes round in one direction.”** Not so. Arrow 6 skips the sediment, and a rock can stay the same for millions of years.
+**“The cycle goes round in one direction.”** Not so. Arrow 6 skips the sediment, and a rock can stay the same for millions of years. Some routes are not even drawn. Sedimentary rock at the surface weathers too, and becomes sediment again.
 
 **“It all happened long ago.”** It happens now. Lava turns solid in hours, and every river in Norway carries sand to the sea.
 
@@ -55,7 +55,7 @@ From here it could melt (arrow 4) or be uplifted and worn away again (arrow 7).
 
 The rock cycle needs energy. It comes from two places.
 
-Heat from deep inside the Earth melts rock, bakes and squeezes it, and moves the plates. It drives the changes deep down: heat and pressure, melting and uplift.
+Heat from deep inside the Earth melts rock, bakes and squeezes it, and moves the crust. It drives the changes deep down: heat and pressure, melting and uplift.
 
 Energy from the Sun drives the weather. The Sun warms air and water, so there is wind, rain, frost and rivers. They break rock and carry the pieces away. So weathering, erosion and deposition run on energy from the Sun.
 
@@ -98,7 +98,7 @@ You cannot watch a rock form. It takes far too long. So scientists use what a ro
 3. The crust moved and pushed the marble up (uplift). Then rain, ice and rivers wore away the rock on top. This took millions of years.
 4. a: the Sun. b: heat from inside the Earth. c: the Sun. For example: the Sun heats water, so it rises and falls as rain, and rivers carry the sand downhill.
 5. Arrow 6: igneous rock becomes metamorphic rock by heat and pressure, without melting and without becoming sediment first.
-6. No, that is not true. Sandstone gets very hot, so it melts (melting) and becomes magma. The magma cools underground (cooling) and makes granite-like igneous rock. Later uplift can bring it to the surface. It is slow: millions of years.
+6. No, that is not true. Sandstone is buried deep and gets very hot, so it melts (melting) and becomes magma. The magma cools underground (cooling) and makes granite-like igneous rock. Later uplift can bring it to the surface. It is slow: millions of years.
 7. Under the hand lens, marble has shiny crystals of the same size. Limestone has fine dull grains, and often shell pieces or fossils.
 
 </details>

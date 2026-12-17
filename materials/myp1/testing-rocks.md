@@ -42,7 +42,7 @@ Example. A builder tests two paving stones. A drop on stone M is gone after five
 
 ### 3. Scratch test: how hard is it?
 
-A harder thing scratches a softer thing. You use three tools: your fingernail, a copper coin and a steel nail. They go from soft to hard.
+A harder thing scratches a softer thing. You use three tools: your fingernail, a coin and a steel nail. They go from soft to hard.
 
 1. Pick a clean spot. Try your fingernail. No mark? Try the coin. Still no mark? Try the nail.
 2. Rub the mark with your finger. Powder rubs off. A scratch stays.
@@ -93,7 +93,7 @@ Different rocks can give the same result. Two rocks can both fizz. Two rocks can
 2. After the acid test you rinse the rock with water. A wet rock soaks up no more water, so the water drop would not work.
 3. You write: steel nail. The coin made no scratch, so the rock is harder than the coin.
 4. She should rub the line with her finger. If it rubs off, it is metal from the coin, not a scratch. Then the rock is harder than the coin.
-5. No. Calcite would fizz. It can still be sedimentary: most sandstone and shale have no calcite.
+5. No. Calcite would fizz. It can still be sedimentary: many sandstones and shales have no calcite.
 6. Limestone, chalk and marble all fizz, because all three have calcite. The hand lens helps. Marble has shiny crystals that fit together. Limestone has fine, dull grains, and often bits of shell.
 
 </details>

@@ -73,11 +73,11 @@ Two plates can move in three ways.
 | Push together | Rock crumples into mountains, or one plate sinks under the other | Himalaya, Andes |
 | Slide past | The plates grind along each other | San Andreas fault, California |
 
-Mountains form when two plates push together and neither sinks. The rock layers are squeezed and fold up. Heat and pressure also turn rock into [metamorphic rock]({{ site.baseurl }}/materials/myp1/metamorphic-rocks), such as Norway's gneiss, which formed when two ancient continents collided.
+The highest mountains form when two plates push together and neither sinks. The rock layers are squeezed and fold up. Heat and pressure also turn rock into [metamorphic rock]({{ site.baseurl }}/materials/myp1/metamorphic-rocks). Some of Norway's gneiss was squashed like this, when two ancient continents collided.
 
 ### Norway today
 
-Norway lies in the middle of the Eurasian plate. The nearest boundary is far away, in the Atlantic, and the ocean there keeps getting wider. So Norway and Greenland move apart about 2 cm a year. Because the boundary is far away, the mainland has no active volcanoes and only small earthquakes.
+Norway lies in the middle of the Eurasian plate. The nearest boundary is far away, in the Atlantic, and the ocean there keeps getting wider. So Norway and Greenland move apart about 2 cm a year. Because the boundary is far away, the mainland has no active volcanoes and mostly small earthquakes.
 
 ## Check your understanding
 

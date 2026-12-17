@@ -67,7 +67,7 @@ A yellow flame looks big and bright, so it seems hotter. It is not. The blue fla
 A **tripod** is a metal stand with three legs. A **gauze** is a square of wire mesh. It lies on the tripod and spreads the heat.
 
 1. Put the tripod on the mat. Put the gauze on top. Stand the burner under them.
-2. Pour the water into the beaker. Fill it no more than half. Put it on the gauze.
+2. Pour the water into the beaker. Fill it no more than two thirds. Put it on the gauze.
 3. Light the burner. Never carry a burner that is lit.
 4. Open the air inlet until the flame is blue. The tip of the small inner cone must be just under the gauze.
 5. Going to look away? Close the air inlet first.

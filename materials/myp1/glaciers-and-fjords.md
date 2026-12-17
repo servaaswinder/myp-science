@@ -28,26 +28,26 @@ A river cuts down into the ground and makes a narrow, V-shaped valley. A glacier
 
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 124" font-size="15" fill="currentColor" role="img" aria-label="Cross-section of one valley. A dashed V shows the valley cut by a river. A solid U-shape below it shows the same valley after a glacier wore it wider and flatter." style="display:block;width:100%;max-width:430px;height:auto;margin:16px 0"><path d="M10,12 L165,92 L320,12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 5"/><path d="M10,12 L22,72 Q30,98 62,98 L268,98 Q300,98 308,72 L320,12" fill="none" stroke="currentColor" stroke-width="2.4"/><text x="165" y="50" text-anchor="middle">V: river</text><text x="165" y="119" text-anchor="middle">U: glacier</text></svg><figcaption>One valley, two shapes. The dashed V was cut by a river. The solid U is the same valley after ice wore it away.</figcaption></figure>
 
-The last ice age was coldest about 20 000 years ago. Ice covered all of Norway, up to 2 km thick. The ice age ended about 11 700 years ago. A valley with no ice today keeps its U shape.
+The last ice age was coldest about 20 000 years ago. Ice covered almost all of Norway. In places it was more than 2 km thick. The ice age ended about 11 700 years ago. A valley with no ice today keeps its U shape.
 
 <figure><img src="{{ '/assets/img/myp1/glaciers-and-fjords-u-valley.jpg' | relative_url }}" alt="A wide valley in California seen from a viewpoint. Bare granite walls rise steeply on both sides of a flat, forested valley floor."><figcaption>Yosemite Valley in California. Ice cut this U-shaped valley. Photo: Zoshua Colah, Unsplash</figcaption></figure>
 
 ### How a fjord forms
 
-Many people think the sea cut the fjords. It did not: a river valley was often there first, ice made it deep and wide, and the sea came later.
+Many people think the sea cut the fjords. It did not. A river valley was often there first. Ice made it deep and wide, and the sea came later.
 
 1. A river cuts a V-shaped valley down to the coast.
 2. In the ice age, a glacier wears the valley into a deep U.
 3. The ice melts. The sea rises and flows into the U.
 4. The valley is now a fjord, with steep walls and deep water.
 
-The Sognefjord is up to about 1300 m deep. Near the sea a fjord is often much shallower. There the ice was thinner and dropped the stones it carried. This ridge on the sea floor is a **sill**.
+The Sognefjord is up to about 1300 m deep. Near the sea a fjord is often much shallower. There the ice was thinner, so it wore away less rock. It also dropped the stones it carried. This ridge on the sea floor is a **sill**.
 
 ### Clues that ice was there
 
 Ice leaves clues after it has gone: long scratches in the rock that all point the same way, and a big boulder sitting on a different kind of rock. Ice carried that boulder far from home. It is called an **erratic**.
 
-### Rockslides into fjords
+### Rockslides and giant waves
 
 Fjord walls are steep. Sometimes a huge block of rock slides into the water, and a giant wave forms. In 1936 about one million cubic metres of rock fell into a lake in western Norway. The wave killed 74 people.
 
@@ -112,10 +112,10 @@ Should people move away from a slope like this? Facts, like the speed of the cra
 <details markdown="1">
 <summary>Answers</summary>
 
-1. A glacier. The cross-section is a U shape, not a V. A river cuts a narrow V, and ice fills the whole valley and wears the floor and the walls.
-2. B, D, C, A: a river cuts a V-shaped valley (B), a glacier wears it into a U (D), the ice melts (C), and the sea flows into the valley (A).
+1. A glacier. The two clues are the steep walls and the wide, flat floor. Together they make a U shape. A river cuts a narrow V, and ice fills the whole valley and wears the floor and the walls.
+2. b, d, c, a: a river cuts a V-shaped valley (b), a glacier wears it into a U (d), the ice melts (c), and the sea flows into the valley (a).
 3. Abrasion: stones frozen in the ice scrape the rock like sandpaper. Plucking: water freezes in cracks, and the moving ice pulls loose pieces of rock away.
-4. The sill is at 5 km, because the water is only 60 m deep there. This is the shallowest place near the sea. Near its end the ice was thinner, so it dropped the stones it carried, and these built a ridge.
+4. The sill is at 5 km, because the water is only 60 m deep there. This is the shallowest place near the sea. Near its end the ice was thinner, so it wore away less rock there. It also dropped the stones it carried. That left a ridge.
 5. The crack widened 14.1 − 8.0 = 6.1 cm in 4 years. The speed is 6.1 ÷ 4 = 1.525 cm a year, so about 1.5 cm a year.
 6. (a) Measurement: someone can measure it. (b) Model: it says what could happen if the slope falls. (c) Nobody can know: nobody can tell the year a slope will fall.
 7. The process is deposition. The sand and stones can be buried under new layers, pressed together (compaction) and glued by minerals (cementation). They become a sedimentary rock.
