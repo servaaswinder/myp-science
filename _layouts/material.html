@@ -69,7 +69,29 @@ html{scroll-padding-top:90px}
 .rdp button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
 .toc{margin:0 0 28px;color:var(--soft)}
 .why{margin:-12px 0 24px;font-size:1.05rem}.hero{margin:-8px 0 20px}.hero img{max-height:33vh;object-fit:cover}.toc a{color:var(--ink)}.toc ol{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-wrap:wrap;gap:2px 18px}.toc li{margin:0}
-@media print{.rd,.toc,.top{display:none}html,html[data-size]{font-size:11pt}html[data-easy] body{letter-spacing:normal;word-spacing:normal}}
+@media print{.rd,.toc,.top,.ans,.cover{display:none}html,html[data-size]{font-size:11pt}html[data-easy] body{letter-spacing:normal;word-spacing:normal}}
+/* Wide screens: the text on the left, Check your understanding stays in view on the right.
+   A container query in rem, so a bigger text size goes back to one column when the columns get too narrow. */
+.w{container-type:inline-size}
+.ans{margin:4px 0 12px;padding:0;border:0}.ans summary{font-size:.88rem;width:fit-content;text-decoration:underline;text-underline-offset:3px}
+.ans[open]{padding-left:12px;border-left:3px solid var(--line)}
+.cover{display:none}
+@media screen{
+.split>details:not(.ans){display:none}
+@container (min-width:64rem){
+.in{max-width:1240px;padding-inline:max(5vw,16px)}
+.intro{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);column-gap:3rem;align-items:start}
+.intro>*{grid-column:1}.intro>.hero{grid-column:2;grid-row:1/span 9;margin:0}.hero img{max-height:300px}
+.cols{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);column-gap:3rem;align-items:start;margin-top:8px}
+.cols h2{margin-top:0}
+.check{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow-y:auto;overscroll-behavior:auto;margin-right:-12px;padding-right:12px;
+background:linear-gradient(var(--bg) 30%,transparent) 0 0/100% 40px no-repeat local,linear-gradient(transparent,var(--bg) 70%) 0 100%/100% 40px no-repeat local,linear-gradient(light-dark(#2d3d5f2e,#0009),transparent) 0 0/100% 10px no-repeat scroll,linear-gradient(transparent,light-dark(#2d3d5f2e,#0009)) 0 100%/100% 10px no-repeat scroll}
+.check h3{margin-top:20px}
+.cover{display:block;margin:0 0 4px;font-size:.92rem}
+.cover button{font:inherit;font-weight:600;color:inherit;background:none;border:1px solid var(--ink);border-radius:6px;min-height:40px;padding:0 14px;margin-right:10px;cursor:pointer}
+.cover button:hover{background:var(--lime)}
+.covered .know>:not(h2,h3){visibility:hidden}
+}}
 /* Print (A4): no navigation, light colours, answers on a new page with the answers open. */
 @page{size:A4;margin:18mm 18mm 20mm;@bottom-center{content:counter(page);font:9pt "Kumbh Sans",system-ui,sans-serif;color:#555}}
 @media print{
@@ -102,7 +124,7 @@ summary::-webkit-details-marker{display:none}
     <a class="home" href="{{ home }}">Home</a>{% for gid in hgids %}<a href="{{ home }}#{{ gid }}"{% if gid == page.gid %} aria-current="true"{% endif %}>{{ site.data[gid].grade }}</a>{% endfor %}<a href="{{ '/library/' | relative_url }}">Library</a>
   </nav>
 </div></header>
-<main class="in">
+<div class="w"><main class="in">
 <div class="back"><details class="rd"><summary aria-label="Reading settings">Aa Reading settings</summary>
 <div class="rdp">
 <div class="row" role="group" aria-label="Text size"><span class="lb">Text size</span><button data-k="size" data-v="">A</button><button data-k="size" data-v="2" style="font-size:1.15em">A</button><button data-k="size" data-v="3" style="font-size:1.3em">A</button></div>
@@ -111,6 +133,7 @@ summary::-webkit-details-marker{display:none}
 </div></details></div>
 {%- assign pg_key = page.path | remove: ".md" -%}{%- include is-skill.html key=pg_key -%}{%- assign pg_skill = is_skill -%}
 {%- if pg_skill -%}{%- assign pg_group = "Skills" -%}{%- assign pg_anchor = "skills" -%}{%- else -%}{%- assign pg_group = page.unit -%}{%- assign pg_anchor = "" -%}{%- endif %}
+<header class="intro">
 <nav class="meta crumbs" aria-label="Breadcrumb"><a href="{{ site.baseurl }}/#{{ page.gid }}">{{ page.grade }}</a> › <a href="{{ site.baseurl }}/library/#{{ page.gid }}">Library</a> › <a href="{{ site.baseurl }}/library/#{{ page.gid }}-{% if pg_skill %}skills{% else %}{%- include grade-pages.html gid=page.gid -%}{%- for pn_path in gp_paths -%}{%- if pn_path == page.path -%}{{ gp_units[forloop.index0] | slugify }}{%- break -%}{%- endif -%}{%- endfor -%}{% endif %}">{{ pg_group }}</a></nav>
 <h1>{{ page.title }}</h1>
 {%- if page.photo %}
@@ -119,7 +142,20 @@ summary::-webkit-details-marker{display:none}
 {%- if page.why %}
 <p class="why"><b>Why learn this?</b> {{ page.why }}</p>
 {%- endif %}
-{{ content }}
+</header>
+{%- comment -%} Split at the questions, so they can sit next to the text on a wide screen. {%- endcomment -%}
+{%- assign cyu = '<h2 id="check-your-understanding">' -%}
+{%- assign cparts = content | split: cyu %}
+<section class="cols">
+<section class="know">
+{{ cparts[0] }}
+</section>
+{%- if cparts.size == 2 %}
+<section class="check" aria-labelledby="check-your-understanding">
+{{ cyu }}{{ cparts[1] }}
+</section>
+{%- endif %}
+</section>
 {%- comment -%} Previous and next page of the same grade, in the order of the week plan:
 skill pages among skill pages, knowledge pages among knowledge pages, as in the Library. {%- endcomment -%}
 {%- include grade-pages.html gid=page.gid -%}
@@ -141,7 +177,7 @@ skill pages among skill pages, knowledge pages among knowledge pages, as in the 
 {%- if pn_next %}<a class="next" href="{{ pn_next.url | relative_url }}" rel="next"><span>Next →</span><b>{{ pn_next.title }}</b></a>{% endif %}
 </nav>
 {%- endif %}
-</main>
+</main></div>
 <script>
 /* Reading settings */
 (function(){var de=document.documentElement,keys={size:'size',easy:'easy',font:'font'};
@@ -152,6 +188,18 @@ document.querySelectorAll('.rdp button').forEach(function(b){b.addEventListener(
 var hs=[],cyu=false;document.querySelectorAll('main h2[id], main h3[id]').forEach(function(h){if(h.tagName==='H2'){if(/check your understanding/i.test(h.textContent)){hs.push(h);cyu=true}}else if(!cyu)hs.push(h)});var h1=document.querySelector('main h1');
 if(hs.length>=3&&h1){var nav=document.createElement('nav');nav.className='toc';nav.setAttribute('aria-label','On this page');
 nav.innerHTML='On this page<ol>'+hs.map(function(h){return '<li><a href="#'+h.id+'">'+h.textContent.replace(/[<&]/g,'')+'</a></li>'}).join('')+'</ol>';(document.querySelector('main .why')||document.querySelector('main .hero')||h1).after(nav)}
+})();
+</script>
+<script>
+/* Check your understanding: an answer under each question, and a button that covers the text (only the headings stay). */
+(function(){var c=document.querySelector('.check');if(!c)return;
+var q=c.querySelectorAll(':scope>ol>li'),a=c.querySelectorAll(':scope>details>ol>li');
+if(q.length&&q.length===a.length){q.forEach(function(li,i){var d=document.createElement('details');d.className='ans';
+d.innerHTML='<summary aria-label="Answer to question '+(i+1)+'">Answer</summary>'+a[i].innerHTML;li.append(d)});c.classList.add('split')}
+var p=document.createElement('p'),b=document.createElement('button'),cols=c.parentNode;p.className='cover';b.type='button';
+function show(){var on=cols.classList.contains('covered');b.textContent=on?'Show the text':'Cover the text'}
+b.addEventListener('click',function(){cols.classList.toggle('covered');show()});show();
+p.append(b,'Try it from memory first.');c.querySelector('h2').after(p);
 })();
 </script>
 <script>
