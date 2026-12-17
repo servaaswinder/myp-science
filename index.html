@@ -181,14 +181,18 @@ tr.flash>*{background:var(--lime)!important;color:var(--ink)!important}
 .plan tr.cur th,.plan tr.cur td:first-of-type{box-shadow:inset 0 -3px 0 var(--pinkfill)}
 .plan .wl{display:none}
 .mat{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;align-items:flex-start}
-.mat details{position:relative}
-@media(max-width:600px){.mat{position:relative}.mat details{position:static}.mat ul{max-width:calc(100vw - 32px)}}
-.mat summary{list-style:none}
-.mat summary::-webkit-details-marker{display:none}
-.mat ul{position:absolute;z-index:3;top:calc(100% + 4px);left:0;min-width:270px;margin:0;padding:6px 0;list-style:none;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgb(0 0 0/.12)}
-.mat ul a{display:block;padding:9px 14px;text-decoration:none}
-.mat ul a:hover{background:var(--lime)}
-.udocs{margin-top:12px}.udocs>summary{list-style:none;width:max-content}.udocs>summary::-webkit-details-marker{display:none}.udocs .mat{margin-top:10px}
+/* under the week plan: what belongs to the unit, in three lists next to each other */
+.ug{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px 40px;align-items:start;margin-top:28px}
+.ug summary{list-style:none;display:flex;align-items:center;gap:8px;min-height:44px;border-top:2px solid currentColor;font-weight:700;font-size:17px;cursor:pointer}
+.ug summary::-webkit-details-marker{display:none}
+.ug summary::after{content:"▾";content:"▾"/"";margin-left:auto;font-size:24px;line-height:1}.ug details[open]>summary::after{content:"▴";content:"▴"/""}
+.ug summary:hover b{text-decoration:underline}
+.ug summary span,.ug li span{font-weight:400;font-size:15px;color:var(--soft)}
+.ug ul{list-style:none;margin:0;padding:0}
+.ug li{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;border-top:1px solid var(--line)}
+.ug li a{flex:1;min-height:44px;padding:10px 0;box-sizing:border-box;line-height:1.35;text-decoration:none}.ug li a:hover{text-decoration:underline}
+.ug li span{flex:none}
+.tod{margin:16px 0 0}
 .counts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 26px;max-width:640px}
 .counts b{display:block;font-size:clamp(40px,5vw,60px);line-height:1;color:var(--hi)}
 .counts span{font-size:15px;color:#cdd5e6}
@@ -476,7 +480,7 @@ function planTable(g,u){
   return h+'</tbody></table></div>';
 }
 function mats(g,u){
-  const subj=u.kind==='subj',lk=(h,t)=>'<a class="btn" href="'+esc(h)+'">'+esc(t)+'</a>',ph=t=>'<a class="btn ph" href="#">'+esc(t)+'</a>';
+  const subj=u.kind==='subj';
   /* the unit's pages in week plan order: knowledge pages (sections) and skill pages apart, as in the Library */
   const pages=[],skills=[],seen=new Set();
   const add=(h,t,skill)=>{const key=h||t;if(seen.has(key))return;seen.add(key);(skill?skills:pages).push({ki:h,s:t})};
@@ -484,20 +488,23 @@ function mats(g,u){
     if(l.k==='sec'||l.k==='nos')add(l.ki,l.s,l.ki?isSkill(l.ki):l.k==='nos');
     (l.sk||[]).forEach(p=>add(p,PT[p]||p,true));
   });
-  const li=l=>'<li>'+(l.ki?'<a href="'+esc(l.ki)+'">'+esc(l.s)+'</a>':'<a class="ph" href="#">'+esc(l.s)+'</a>')+'</li>';
-  const docs=[];
-  if(u.sheet)docs.push(lk(u.sheet,'Status sheet (pdf)'));else if(subj)docs.push(ph('Status sheet'));
-  u.L.filter(l=>l.k==='test').forEach(l=>docs.push(l.doc?lk(l.doc,'Practice '+l.s.toLowerCase()+' (pdf)'):ph('Practice '+l.s.toLowerCase())));
-  u.L.filter(l=>l.k==='nos'&&l.docs.length).forEach(l=>l.docs.forEach(d=>docs.push(lk(d.f,d.t+' (pdf)'))));
-  const pr=[];u.L.filter(l=>l.k==='prac').forEach(l=>{if(!pr.some(x=>x.s===l.s))pr.push(l)});
-  pr.forEach(l=>{const t='Practical sheet'+(pr.length>1?': '+l.s.split(': ').slice(1).join(': '):''),ps=u.L.filter(x=>x.k==='prac'&&x.s===l.s);if(ps.some(x=>x.docs.length))ps.forEach((x,j)=>x.docs.forEach(d=>docs.push(lk(d.f,'Practical'+(ps.length>1?' lesson '+(j+1):'')+': '+d.t.toLowerCase()+' (pdf)'))));else docs.push(l.doc?lk(l.doc,t+' (pdf)'):ph(t))});
-  if(!pages.some(l=>l.ki)&&!skills.some(l=>l.ki)&&!docs.some(d=>!d.includes(' ph'))&&!subj)return '';
-  let h='<div class="mat">';
-  if(pages.length&&(subj||pages.some(l=>l.ki)))h+='<details><summary class="btn">Key ideas and practice <span aria-hidden="true">▾</span></summary><ul>'+pages.map(li).join('')+'</ul></details>';
-  if(skills.some(l=>l.ki))h+='<details><summary class="btn">Skills <span aria-hidden="true">▾</span></summary><ul>'+skills.map(li).join('')+'</ul></details>';
-  if(subj)h+=ph('This unit in Toddle ↗');
-  h+='</div>';
-  if(docs.length){const open=shown>=u.w0&&shown<=u.w1;h+='<details class="udocs"'+(open?' open':'')+'><summary class="btn">Unit documents to print <span aria-hidden="true">▾</span></summary><div class="mat">'+docs.join('')+'</div></details>'}
+  const li=(h,t,w)=>'<li><a'+(h?' href="'+esc(h)+'"':' class="ph" href="#"')+'>'+esc(t)+'</a>'+(w?'<span>week '+w+'</span>':'')+'</li>';
+  /* pdfs to print, in the order of the lessons; the status sheet is for the whole unit */
+  const docs=[];let real=!!u.sheet;
+  const doc=(h,t,w)=>{if(h)real=true;docs.push(li(h,t,w))};
+  if(u.sheet||subj)doc(u.sheet,'Status sheet');
+  u.L.forEach(l=>{
+    if(l.k==='test')doc(l.doc,'Practice '+l.s.toLowerCase(),l.w);
+    if(l.k==='nos')l.docs.forEach(d=>doc(d.f,d.t,l.w));
+    if(l.k==='prac'){const ps=u.L.filter(x=>x.k==='prac'&&x.s===l.s);
+      if(ps.some(x=>x.docs.length))l.docs.forEach(d=>doc(d.f,'Practical'+(ps.length>1?' lesson '+(ps.indexOf(l)+1):'')+': '+d.t.toLowerCase(),l.w));
+      else if(ps[0]===l)doc(l.doc,'Practical sheet'+(u.L.some(x=>x.k==='prac'&&x.s!==l.s)?': '+l.s.split(': ').slice(1).join(': '):''),l.w)}
+  });
+  if(!pages.some(l=>l.ki)&&!skills.some(l=>l.ki)&&!real&&!subj)return '';
+  const open=shown>=u.w0&&shown<=u.w1,grp=(t,a)=>a.length?'<details'+(open?' open':'')+'><summary><b>'+t+'</b> <span>'+a.length+'</span></summary><ul>'+a.join('')+'</ul></details>':'';
+  const links=a=>a.map(l=>li(l.ki,l.s));
+  let h='<div class="ug">'+grp('Key ideas and practice',subj||pages.some(l=>l.ki)?links(pages):[])+grp('Skills',skills.some(l=>l.ki)?links(skills):[])+grp('To print (pdf)',docs)+'</div>';
+  if(subj)h+='<p class="tod"><a class="btn ph" href="#">This unit in Toddle ↗</a></p>';
   return h;
 }
 function sumT(g,u){
@@ -567,7 +574,6 @@ document.addEventListener('click',e=>{
   const pl=e.target.closest('[data-plan]');if(pl){document.querySelectorAll('tr.flash').forEach(r=>r.classList.remove('flash'));const r=document.getElementById(pl.dataset.plan);if(r){r.classList.add('flash');r.scrollIntoView({block:'center'})}return}
   const ph=e.target.closest('a.ph');if(ph)e.preventDefault();
   const brand=e.target.closest('a[href="#"]');if(brand&&!ph){e.preventDefault();if(location.hash){try{history.pushState('','',location.pathname+location.search)}catch(_){location.hash=''}}route()}
-  document.querySelectorAll('.mat details[open]').forEach(d=>{if(!d.contains(e.target))d.open=false});
 });
 addEventListener('hashchange',route);
 route();
