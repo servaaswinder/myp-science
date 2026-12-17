@@ -63,3 +63,7 @@ pages:
   materials/myp2/resultant-force: Physics
   materials/myp2/friction: Physics
   materials/myp2/forces-and-motion: Physics
+  materials/myp3/steady-speed-model: Physics
+  materials/myp3/constant-acceleration-model: Physics
+  materials/myp3/force-friction-air-resistance: Physics
+  materials/myp3/gravity-and-g: Physics
