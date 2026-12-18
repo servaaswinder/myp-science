@@ -54,7 +54,7 @@ At moment 3 the air resistance is 800 N as well.
 
 resultant force = 800 N − 800 N = 0 N
 
-The forces are balanced, so her speed stays the same. This top speed is called the **terminal speed**. A skydiver who lies flat in the air has a terminal speed of about 55 m/s. That is 200 km/h.
+The forces are balanced, so her speed stays the same. This top speed is called the **terminal speed**. On the news and in films you often hear terminal velocity. It means the same thing. A skydiver who lies flat in the air has a terminal speed of about 55 m/s. That is 200 km/h.
 
 ### The jump as a speed-time graph
 

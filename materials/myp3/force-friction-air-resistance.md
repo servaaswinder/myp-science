@@ -47,7 +47,7 @@ At 15 m/s the air resistance is 0.04 N.
 
 resultant force = 0.12 N − 0.04 N = 0.08 N, downwards
 
-The hailstone still speeds up, but less quickly than at the start. At 25 m/s the air resistance has grown to 0.12 N. The resultant force is now 0 N, so the speed no longer changes. This steady speed is the **terminal speed** of the hailstone. It does not hang still: its speed stays what it is, 25 m/s.
+The hailstone still speeds up, but less quickly than at the start. At 25 m/s the air resistance has grown to 0.12 N. The resultant force is now 0 N, so the speed no longer changes. This steady speed is the **terminal speed** of the hailstone. Many books and videos call it terminal velocity. Velocity is speed in a given direction, and you meet it in MYP 4. It does not hang still: its speed stays what it is, 25 m/s.
 
 ### Two models in one fall
 
