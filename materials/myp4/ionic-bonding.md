@@ -81,7 +81,7 @@ Ionic bonds are strong and act in every direction, so it takes a lot of energy t
 ### Advanced
 
 {:start="4"}
-4. Calcium chloride is spread on icy roads. It is the same substance as in the solutions of [Types of chemical reactions]({{ site.baseurl }}/materials/myp4/types-of-reactions).
+4. Calcium chloride is spread on icy roads. You saw a solution of it react in the lessons on [types of chemical reactions]({{ site.baseurl }}/materials/myp4/types-of-reactions).
     1. Explain why its formula is CaCl<sub>2</sub> and not CaCl.
     2. Calculate the relative formula mass of calcium chloride. Use Ca = 40.1 and Cl = 35.5.
     3. Calculate the amount, in mol, in 55.5 g of calcium chloride.

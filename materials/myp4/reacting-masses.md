@@ -75,9 +75,9 @@ Use these values. A<sub>r</sub>: H 1.0 · C 12.0 · O 16.0 · Cu 63.5 · Zn 65.4
 ### Challenging
 
 {:start="7"}
-7. A camping stove burns 220 g of propane: C<sub>3</sub>H<sub>8</sub>(g) + 5O<sub>2</sub>(g) → 3CO<sub>2</sub>(g) + 4H<sub>2</sub>O(g).
+7. A camping fuel bottle holds 144 g of pentane. It burns completely: C<sub>5</sub>H<sub>12</sub>(l) + 8O<sub>2</sub>(g) → 5CO<sub>2</sub>(g) + 6H<sub>2</sub>O(g).
     1. Calculate the mass of carbon dioxide that forms.
-    2. The carbon dioxide has three times the mass of the propane. Explain where the extra mass comes from.
+    2. The carbon dioxide has about three times the mass of the pentane. Explain where the extra mass comes from.
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -88,6 +88,6 @@ Use these values. A<sub>r</sub>: H 1.0 · C 12.0 · O 16.0 · Cu 63.5 · Zn 65.4
 4. n = 12.7 ÷ 63.5 = 0.200 mol of copper. 2 mol of Cu reacts with 1 mol of O<sub>2</sub>, so 0.100 mol of oxygen. m = 0.100 × 32.0 = 3.20 g.
 5. It doubles, to 0.40 g. Twice the mass of zinc is twice the amount in mol, and every mol of zinc gives one mol of hydrogen. The condition is that the acid is still in excess, so that the zinc is the reactant that runs out.
 6. The 2 and the 1 count particles (or moles), not grams. A copper atom and an oxygen molecule have different masses. In grams, 12.7 g of copper reacts with 3.20 g of oxygen, which is about 4 to 1.
-7. a. M of C<sub>3</sub>H<sub>8</sub> = 3 × 12.0 + 8 × 1.0 = 44.0 g/mol. n = 220 ÷ 44.0 = 5.00 mol. 1 mol of propane gives 3 mol of CO<sub>2</sub>, so 15.0 mol. m = 15.0 × 44.0 = 660 g. b. From oxygen in the air. Each propane molecule gives three molecules of carbon dioxide, and the six oxygen atoms in them were not part of the fuel.
+7. a. M of C<sub>5</sub>H<sub>12</sub> = 5 × 12.0 + 12 × 1.0 = 72.0 g/mol. n = 144 ÷ 72.0 = 2.00 mol. 1 mol of pentane gives 5 mol of CO<sub>2</sub>, so 10.0 mol. m = 10.0 × 44.0 = 440 g. b. From oxygen in the air. Each pentane molecule gives five molecules of carbon dioxide, and the ten oxygen atoms in them were not part of the fuel.
 
 </details>
