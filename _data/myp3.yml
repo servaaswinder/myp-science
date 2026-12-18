@@ -8,8 +8,8 @@ units:
     title: "Getting started"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
     lessons:
-      - {k: nos, t: "Research questions and hypotheses", n: 2, ki: "materials/myp3/research-questions-and-hypotheses"}
-      - {k: nos, t: "Repeats, averages and anomalies", n: 2, ki: "materials/myp3/repeats-averages-anomalies"}
+      - {k: nos, t: "Investigating: research question and hypothesis", n: 2, ki: "materials/myp3/research-questions-and-hypotheses"}
+      - {k: nos, t: "Measuring: repeats, means and anomalies", n: 2, ki: "materials/myp3/repeats-averages-anomalies"}
   - kind: subj
     subject: "Physics"
     title: "Classical Mechanics 1"
@@ -60,7 +60,7 @@ units:
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "2.5 Solutions, solubility and saturation", n: 2}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: prac, t: "Semi-open practical: How does temperature affect the solubility of a salt?", n: 4, f: "summative", parts: ["Practice: plan an investigation for a different question, with variables and a hypothesis", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
+      - {k: prac, t: "Semi-open practical: How does temperature affect the solubility of a salt?", n: 4, f: "summative", skills: ["materials/myp3/research-questions-and-hypotheses", "materials/myp3/repeats-averages-anomalies"], parts: ["Practice: plan an investigation for a different question, with variables and a hypothesis", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
       - {k: sec, t: "2.6 Water, hydrogen bonds and surface tension", n: 2}
       - {k: sec, t: "2.7 Acids, bases, pH and indicators", n: 2}
       - {k: sec, t: "2.8 Strong or concentrated? Household acids and bases", n: 2}
@@ -102,5 +102,5 @@ units:
     title: "Open investigation"
     text: "You choose your own research question, plan the investigation, carry it out and write a lab report. It takes six lessons. You get feedback on criteria B and C."
     lessons:
-      - {k: oip, t: "Open investigation: What affects your heart rate and how fast it recovers?", n: 6, f: "formative"}
+      - {k: oip, t: "Open investigation: What affects your heart rate and how fast it recovers?", n: 6, f: "formative", skills: ["materials/myp3/research-questions-and-hypotheses", "materials/myp3/repeats-averages-anomalies"]}
       - {k: buf, t: "Buffer: catch-up or extra practice", n: 5}

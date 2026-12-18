@@ -13,8 +13,8 @@ units:
     title: "Getting started"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
     lessons:
-      - {k: nos, t: "Fair tests: variables", ki: "materials/myp2/fair-tests-variables"}
-      - {k: nos, t: "Tables and line graphs", ki: "materials/myp2/tables-and-line-graphs"}
+      - {k: nos, t: "Investigating: fair tests and variables", ki: "materials/myp2/fair-tests-variables"}
+      - {k: nos, t: "Graphs: the line of best fit", ki: "materials/myp2/tables-and-line-graphs"}
   - kind: subj
     subject: "Physics"
     title: "Motion and Forces 2"
@@ -71,7 +71,7 @@ units:
       - {k: sec, t: "2.6 The immune system and white blood cells", n: 2}
       - {k: sec, t: "2.7 Diseases caused by fungi, bacteria and viruses", n: 2}
       - {k: sec, t: "2.8 Preventing and curing diseases; microbes in history", n: 2}
-      - {k: prac, t: "Semi-open practical: Which hand-washing method removes the most microbes?", n: 4, f: "summative", parts: ["Practice: plan a fair test for a different question", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
+      - {k: prac, t: "Semi-open practical: Which hand-washing method removes the most microbes?", n: 4, f: "summative", skills: ["materials/myp2/fair-tests-variables", "materials/myp2/bar-charts"], parts: ["Practice: plan a fair test for a different question", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
       - {k: test, t: "End-of-unit test", f: "summative"}
       - {k: rev, t: "Test review and feedback"}
       - {k: d, t: "Criterion D task: Antibiotic resistance: should antibiotics be harder to get?", n: 2, f: "summative"}
@@ -107,4 +107,4 @@ units:
     title: "Open investigation"
     text: "You choose your own research question, plan the investigation, carry it out and write a lab report. It takes six lessons. You get feedback on criteria B and C."
     lessons:
-      - {k: oip, t: "Open investigation: What affects the bounce height of a ball?", n: 6, f: "formative"}
+      - {k: oip, t: "Open investigation: What affects the bounce height of a ball?", n: 6, f: "formative", skills: ["materials/myp2/fair-tests-variables", "materials/myp2/tables-and-line-graphs"]}

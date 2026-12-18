@@ -1,6 +1,6 @@
 ---
 layout: material
-title: Writing a claim with evidence
+title: "Evidence: writing a claim"
 grade: MYP 1
 gid: myp1
 unit: Earth and Rocks 1

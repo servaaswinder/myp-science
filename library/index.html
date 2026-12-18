@@ -80,6 +80,7 @@ h1{font-size:clamp(36px,4.6vw,52px);line-height:1.05;margin:0 0 .3em}
 .r{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px}
 .g{flex:none;font-size:15px;color:var(--soft)}
 .nm{flex:none;min-width:2.3em;color:var(--soft);font-variant-numeric:tabular-nums}.t:has(>.nm){display:flex}
+.steps .nm{min-width:1.5em}
 .sn{display:block;margin-top:4px;font-size:14px;line-height:1.45;color:var(--soft)}
 mark{background:var(--hi);color:#2d3d5f}
 .empty{color:var(--soft);margin:0}
@@ -256,20 +257,33 @@ mark{background:var(--hi);color:#2d3d5f}
 <section class="view" id="skills" aria-labelledby="hs">
 <h2 id="hs">Skills</h2>
 {%- assign t = lib.topics | where: "name", "Skills" | first %}
-<p class="vt">{{ t.text }} From MYP 1 to MYP 5 you see the next steps of each skill.</p>
+<p class="vt">{{ t.text }} Each row is one line of skills. The numbers show the order of the steps, from MYP 1 to MYP 5.</p>
 {%- for gname in t.groups -%}
   {%- assign needle = "|" | append: gname | append: "|" -%}
+  {%- comment -%} The pages of the group in the order of _data/library.yml: that is the order of the steps.
+  A line numbers its steps; a group under `loose` does not. {%- endcomment -%}
+  {%- assign step = 0 -%}
+  {%- assign cells = "" -%}
+  {%- for e in lib.pages -%}
+    {%- assign probe = e[1] | join: "|" | prepend: "|" | append: "|" -%}
+    {%- unless probe contains needle -%}{%- continue -%}{%- endunless -%}
+    {%- assign path = e[0] | append: ".md" -%}
+    {%- assign p = mats | where: "path", path | first -%}
+    {%- unless p -%}{%- continue -%}{%- endunless -%}
+    {%- assign step = step | plus: 1 -%}
+    {%- assign pnum = "" -%}{%- unless t.loose contains gname -%}{%- assign pnum = step -%}{%- endunless -%}
+    {%- capture cell %}{% include library-item.html p=p num=pnum line=gname %}{% endcapture -%}
+    {%- assign cells = cells | append: p.gid | append: "@@" | append: cell | append: "##" -%}
+  {%- endfor -%}
+  {%- assign cells = cells | split: "##" -%}
   {%- capture body -%}
     {%- for gid in gids -%}
       {%- assign sk = "" -%}
-      {%- for path in all_paths -%}
-        {%- assign p = mats | where: "path", path | first -%}
-        {%- if p.gid != gid -%}{%- continue -%}{%- endif -%}
-        {%- assign key = path | remove: ".md" -%}
-        {%- assign probe = lib.pages[key] | join: "|" | prepend: "|" | append: "|" -%}
-        {%- if probe contains needle -%}
+      {%- for c in cells -%}
+        {%- assign cp = c | split: "@@" -%}
+        {%- if cp[0] == gid -%}
           {%- capture sk %}{{ sk }}
-      {% include library-item.html p=p %}{% endcapture -%}
+      {{ cp[1] }}{% endcapture -%}
         {%- endif -%}
       {%- endfor -%}
       {%- if sk != "" %}
@@ -323,7 +337,7 @@ function load(){
   return req;
 }
 function own(li){
-  const t=li.querySelector('.t').textContent,g=li.dataset.g||'',u=li.closest('[data-u]')?.dataset.u||'';
+  const t=li.dataset.t||li.querySelector('.t').textContent,g=li.dataset.g||'',u=li.closest('[data-u]')?.dataset.u||'';
   return {t,g,x:'',h:fold([t,g,g.replace(' ',''),u].join(' '))};
 }
 function parse(s){

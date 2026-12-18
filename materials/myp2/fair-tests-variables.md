@@ -1,6 +1,6 @@
 ---
 layout: material
-title: "Fair tests: variables"
+title: "Investigating: fair tests and variables"
 grade: MYP 2
 gid: myp2
 unit: Getting started

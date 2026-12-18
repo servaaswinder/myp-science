@@ -1,6 +1,6 @@
 ---
 layout: material
-title: Repeats, averages and anomalies
+title: "Measuring: repeats, means and anomalies"
 grade: MYP 3
 gid: myp3
 unit: Getting started
@@ -51,7 +51,7 @@ With hands on hips all five jumps count.
 
 ### How many decimals in a mean?
 
-The calculator gives 152.25 cm, but the pupil read the tape measure in whole centimetres. A mean gets as many decimals as the measurements, so here you write 152 cm.
+The calculator gives 152.25 cm, but the pupil read the tape measure in whole centimetres. In MYP 2 you already [left such decimals out]({{ site.baseurl }}/materials/myp2/tables-and-line-graphs#a-table-with-repeats). Here is the rule: a mean gets as many decimals as the measurements. So you write 152 cm.
 
 The rule works the same way with decimals. Times of 9.4 s, 9.7 s and 9.5 s give 9.5333 on the calculator, so the mean is 9.5 s. Writing 9.5333 s would look more exact than the stopwatch was read.
 

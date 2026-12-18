@@ -1,0 +1,14 @@
+{%- comment -%}
+Sets st_short: the title of a skill page without the name of its line in front, for a place
+where the line is already named in a heading ("Graphs: bar charts" under Graphs reads "Bar charts").
+Any other title stays as it is. Use: {% include skill-title.html title=p.title line="Graphs" %}
+{%- endcomment -%}
+{%- assign st_short = include.title -%}
+{%- assign st_pre = include.line | append: ": " -%}
+{%- assign st_head = include.title | slice: 0, st_pre.size -%}
+{%- if st_head == st_pre and include.title.size > st_pre.size -%}
+  {%- assign st_rest = include.title | remove_first: st_pre -%}
+  {%- assign st_cut = st_rest.size | minus: 1 -%}
+  {%- assign st_tail = st_rest | slice: 1, st_cut -%}
+  {%- assign st_short = st_rest | slice: 0, 1 | upcase | append: st_tail -%}
+{%- endif -%}

@@ -1,6 +1,6 @@
 ---
 layout: material
-title: Uncertainties, best-fit lines
+title: "Graphs: error bars and gradient"
 grade: MYP 5
 gid: myp5
 unit: Getting started
@@ -10,8 +10,9 @@ why: "In the Diploma Programme, and in almost any scientific work after school, 
 ## Key ideas
 
 <div class="key" markdown="1">
-For repeated readings, the best value is the **mean**, and its **uncertainty** is **half the range**: (highest − lowest) ÷ 2.
-On a graph this is an **error bar**, from mean − uncertainty to mean + uncertainty. A **line of best fit** passes through every error bar, with points on both sides of it.
+You find the mean of repeated readings and its uncertainty, half the range, as in [MYP 4]({{ site.baseurl }}/materials/myp4/uncertainties).
+On a graph that uncertainty becomes an **error bar**, from mean − uncertainty to mean + uncertainty. A **line of best fit** passes through every error bar, with points on both sides of it.
+The steepest and the least steep line that still fit inside all the bars give the uncertainty of the **gradient**.
 </div>
 
 This page follows one set of data from the raw readings to a gradient with its uncertainty. A group heated a beaker of water with an electric heater and read the temperature every minute. They did the whole run three times, with fresh water each time.
@@ -27,11 +28,11 @@ This page follows one set of data from the raw readings to a gradient with its u
 
 ### 1. Mean and uncertainty
 
-Take the row for 2 min. The mean is (29.4 + 29.9 + 30.6) ÷ 3 = 29.9667 °C, while the range is 30.6 − 29.4 = 1.2 °C and half of that is 0.6 °C.
+Take the row for 2 min. The mean is (29.4 + 29.9 + 30.6) ÷ 3 = 29.9667 °C, while the range is 30.6 − 29.4 = 1.2 °C and half of that is 0.6 °C. The page of [MYP 4]({{ site.baseurl }}/materials/myp4/uncertainties) explains why half the range is a fair measure.
 
 ### 2. Rounding
 
-Round the uncertainty to 1 significant figure first, then round the mean to the same decimal place. Here that gives (30.0 ± 0.6) °C, with the zero kept. Writing 29.9667 °C would claim that the group knows the temperature to a ten-thousandth of a degree, although the three runs differ by more than a degree.
+In MYP 4 the value and its uncertainty already ended at the same decimal place. One step is new: round the uncertainty to 1 significant figure first, and only then round the mean to match. Here that gives (30.0 ± 0.6) °C, with the zero kept. Writing 29.9667 °C would claim that the group knows the temperature to a ten-thousandth of a degree, although the three runs differ by more than a degree.
 
 ### 3. Error bars
 
@@ -72,16 +73,9 @@ The uncertainty is half the difference between these two gradients: (5.50 − 5.
 
 ## Two things the example does not show
 
-**A single reading** has an uncertainty as well, although there is no range to halve. You met both rules in [MYP 4]({{ site.baseurl }}/materials/myp4/uncertainties).
+A single reading has an uncertainty as well, although there is no range to halve. It comes from the instrument, and the two rules for it are on the page of [MYP 4]({{ site.baseurl }}/materials/myp4/uncertainties). When repeated readings spread more than that, as the temperatures above do, half the range is the honest value.
 
-| Instrument | Uncertainty | Example |
-|---|---|---|
-| digital display | ± 1 in the last digit | a stopwatch showing 1.27 s: ± 0.01 s |
-| scale with marks | ± half the smallest division | a ruler with millimetre marks: ± 0.5 mm |
-
-When repeated readings spread more than that, as the temperatures above do, half the range is the honest value.
-
-**An anomaly** is a reading far away from the others. Check it and repeat the measurement if you can, then leave it out of the mean and say in your report that you did.
+A reading far away from the others is an [anomaly]({{ site.baseurl }}/materials/myp3/repeats-averages-anomalies#an-anomaly-in-a-table): it stays in your table, but you leave it out of the mean and say so in your report.
 
 In an MYP 5 lab report all of this belongs under “processed data with uncertainties”.
 
@@ -93,36 +87,32 @@ In an MYP 5 lab report all of this belongs under “processed data with uncertai
     1. Calculate the mean.
     2. Calculate the uncertainty.
     3. Write the result as mean ± uncertainty, with the right number of decimal places.
-2. State the uncertainty of a single reading on
-    1. a digital balance that shows 24.6 g.
-    2. a measuring cylinder with a mark every 2 mL.
 
 ### Advanced
 
-{:start="3"}
-3. Five readings of the temperature of a room: 21.4, 21.8, 21.5, 24.9 and 21.6 °C.
+{:start="2"}
+2. Five readings of the temperature of a room: 21.4, 21.8, 21.5, 24.9 and 21.6 °C.
     1. Which reading is an anomaly, and what should you do with it?
     2. Write the result as mean ± uncertainty.
-4. A spring is loaded with 1.0, 2.0, 3.0 and 4.0 N. Its extensions are (2.1 ± 0.2) cm, (3.9 ± 0.2) cm, (6.2 ± 0.3) cm and (8.0 ± 0.2) cm. A student draws the line extension = 2.0 cm/N × load. Does this line pass through every error bar? Show how you checked.
+3. A spring is loaded with 1.0, 2.0, 3.0 and 4.0 N. Its extensions are (2.1 ± 0.2) cm, (3.9 ± 0.2) cm, (6.2 ± 0.3) cm and (8.0 ± 0.2) cm. A student draws the line extension = 2.0 cm/N × load. Does this line pass through every error bar? Show how you checked.
 
 ### Challenging
 
-{:start="5"}
-5. A line of best fit on a graph of distance (m) against time (s) passes through (0.5 s, 1.2 m) and (4.5 s, 9.6 m). The steepest line through all the error bars has a gradient of 2.3 m/s and the least steep one 1.9 m/s.
+{:start="4"}
+4. A line of best fit on a graph of distance (m) against time (s) passes through (0.5 s, 1.2 m) and (4.5 s, 9.6 m). The steepest line through all the error bars has a gradient of 2.3 m/s and the least steep one 1.9 m/s.
     1. Calculate the gradient of the line of best fit, with a unit, and state what it tells you.
     2. Write the gradient as value ± uncertainty.
-6. Two groups timed the same fall. One found (2.35 ± 0.04) s, the other (2.41 ± 0.03) s. Do their results agree? Explain.
-7. The line of best fit on this page is T = 19.0 + 5.4 t (T in °C, t in min). Use it to predict the temperature of the water after 20 minutes. Explain why this prediction cannot be right, and what that tells you about the straight-line model.
+5. Two groups timed the same fall. One found (2.35 ± 0.04) s, the other (2.41 ± 0.03) s. Do their results agree? Explain.
+6. The line of best fit on this page is T = 19.0 + 5.4 t (T in °C, t in min). Use it to predict the temperature of the water after 20 minutes. Explain why this prediction cannot be right, and what that tells you about the straight-line model.
 
 <details markdown="1">
 <summary>Answers</summary>
 
 1. a. 7.05 ÷ 5 = 1.41 s. b. The range is 1.45 − 1.37 = 0.08 s, so the uncertainty is 0.04 s. c. (1.41 ± 0.04) s.
-2. a. ± 0.1 g. b. ± 1 mL.
-3. a. 24.9 °C is far from the others. Check it (was someone holding the thermometer?), repeat if you can, leave it out of the mean and mention it in your report. b. The other four: mean 86.3 ÷ 4 = 21.575 °C, range 0.4 °C, uncertainty 0.2 °C, so (21.6 ± 0.2) °C.
-4. Yes. The line gives 2.0, 4.0, 6.0 and 8.0 cm. The error bars run from 1.9 to 2.3, 3.7 to 4.1, 5.9 to 6.5 and 7.8 to 8.2 cm, and each value from the line lies inside its bar.
-5. a. (9.6 − 1.2) m ÷ (4.5 − 0.5) s = 8.4 m ÷ 4.0 s = 2.1 m/s. The gradient of a distance–time graph is the speed. b. (2.3 − 1.9) ÷ 2 = 0.2 m/s, so the speed is (2.1 ± 0.2) m/s.
-6. Yes. The first result runs from 2.31 to 2.39 s and the second from 2.38 to 2.44 s. The two ranges overlap (2.38 to 2.39 s), so the results agree within their uncertainties.
-7. 19.0 + 5.4 × 20 = 127 °C. Water in an open beaker boils at about 100 °C and gets no hotter, so 127 °C is impossible. Even before it boils, hot water loses more and more heat to the room and the graph flattens. The line is supported by measurements between 1 and 6 minutes only. Following it far beyond them assumes that the straight-line model keeps working, and here it does not: that is a limit of the model.
+2. a. 24.9 °C is far from the others. Check it (was someone holding the thermometer?), repeat if you can, leave it out of the mean and mention it in your report. b. The other four: mean 86.3 ÷ 4 = 21.575 °C, range 0.4 °C, uncertainty 0.2 °C, so (21.6 ± 0.2) °C.
+3. Yes. The line gives 2.0, 4.0, 6.0 and 8.0 cm. The error bars run from 1.9 to 2.3, 3.7 to 4.1, 5.9 to 6.5 and 7.8 to 8.2 cm, and each value from the line lies inside its bar.
+4. a. (9.6 − 1.2) m ÷ (4.5 − 0.5) s = 8.4 m ÷ 4.0 s = 2.1 m/s. The gradient of a distance–time graph is the speed. b. (2.3 − 1.9) ÷ 2 = 0.2 m/s, so the speed is (2.1 ± 0.2) m/s.
+5. Yes. The first result runs from 2.31 to 2.39 s and the second from 2.38 to 2.44 s. The two ranges overlap (2.38 to 2.39 s), so the results agree within their uncertainties.
+6. 19.0 + 5.4 × 20 = 127 °C. Water in an open beaker boils at about 100 °C and gets no hotter, so 127 °C is impossible. Even before it boils, hot water loses more and more heat to the room and the graph flattens. The line is supported by measurements between 1 and 6 minutes only. Following it far beyond them assumes that the straight-line model keeps working, and here it does not: that is a limit of the model.
 
 </details>

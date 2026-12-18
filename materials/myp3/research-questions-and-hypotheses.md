@@ -1,6 +1,6 @@
 ---
 layout: material
-title: Research questions and hypotheses
+title: "Investigating: research question and hypothesis"
 grade: MYP 3
 gid: myp3
 unit: Getting started
@@ -22,7 +22,7 @@ In MYP 2 you planned [fair tests]({{ site.baseurl }}/materials/myp2/fair-tests-v
 
 ### A question you can test
 
-A **research question** is the question that your investigation has to answer. It is **testable** when measurements can answer it, and for that it must name both variables.
+A **research question** is the question that your investigation has to answer. It is **testable** when measurements can answer it. In MYP 1 that was called a [science question]({{ site.baseurl }}/materials/myp1/what-is-science-lab-safety#what-is-science). A testable question does one thing more, because it names both variables.
 
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" font-size="16" fill="currentColor" role="img" aria-label="The research question How does the number of star jumps affect your heart rate straight afterwards, with two parts marked. The number of star jumps is underlined once: the independent variable, what you change. Your heart rate is underlined twice: the dependent variable, what you measure." style="display:block;width:100%;max-width:520px;height:auto;margin:16px 0"><text x="6" y="28" font-size="17" textLength="77" lengthAdjust="spacingAndGlyphs">How does</text><text x="88.0" y="28" font-size="17" font-weight="bold" textLength="202" lengthAdjust="spacingAndGlyphs">the number of star jumps</text><line x1="88.0" y1="35" x2="290.0" y2="35" stroke="currentColor" stroke-width="1.5"/><text x="88.0" y="55" font-size="14" textLength="257" lengthAdjust="spacingAndGlyphs">independent variable: what you change</text><text x="6" y="98" font-size="17" textLength="46" lengthAdjust="spacingAndGlyphs">affect</text><text x="57.0" y="98" font-size="17" font-weight="bold" textLength="121" lengthAdjust="spacingAndGlyphs">your heart rate</text><path d="M57.0,105h121M57.0,109h121" stroke="currentColor" stroke-width="1.5"/><text x="183.0" y="98" font-size="17" textLength="156" lengthAdjust="spacingAndGlyphs">straight afterwards?</text><text x="57.0" y="129" font-size="14" textLength="253" lengthAdjust="spacingAndGlyphs">dependent variable: what you measure</text></svg><figcaption>A testable research question names both variables.</figcaption></figure>
 

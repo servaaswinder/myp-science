@@ -1,6 +1,6 @@
 ---
 layout: material
-title: Observing and inferring
+title: "Evidence: observing and inferring"
 grade: MYP 1
 gid: myp1
 unit: Getting started
