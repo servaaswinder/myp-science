@@ -55,7 +55,7 @@ The hailstone still speeds up, but less quickly than at the start. At 25 m/s the
 
 In the first second the air resistance is still small. The weight is almost the only force, so the speed grows by almost the same amount in every tenth of a second, and the [constant-acceleration model]({{ site.baseurl }}/materials/myp3/constant-acceleration-model) fits. After about 6 s the forces are balanced and the steady-speed model fits. In between neither model fits, because the acceleration gets smaller all the time.
 
-One question is still open. What happens when a falling object is heavier, but has the same shape? You find that out in the practical with paper cake cases.
+One question is still open. Air resistance grows with the speed, but how fast? Does twice the speed give twice the air resistance? You find that out in the practical with paper cake cases.
 
 ## Check your understanding
 
