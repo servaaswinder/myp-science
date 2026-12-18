@@ -241,7 +241,7 @@ const STATUS={draft:'Draft for review',approved:'Approved',prov:'Provisional'};
 /* data: _data/calendar.yml and _data/myp1.yml ... myp5.yml */
 const SRC={% endraw %}{{ site.data | jsonify }}{% raw %};
 /* titles of the explanation pages, for the skill links of a lesson (`skills` in the week plan) */
-const PT={% endraw %}{%- assign mats = site.pages | where: "layout", "material" -%}{ {%- for p in mats -%}{{ p.path | remove: ".md" | jsonify }}:{{ p.title | jsonify }}{% unless forloop.last %},{% endunless %}{%- endfor -%} }{% raw %};
+const PT={% endraw %}{%- assign mats = site.pages | where: "layout", "material" -%}{ {%- for p in mats -%}{%- assign pt_k = p.path | remove: ".md" -%}{%- include skill-num.html key=pt_k title=p.title -%}{{ pt_k | jsonify }}:{{ sn_title | jsonify }}{% unless forloop.last %},{% endunless %}{%- endfor -%} }{% raw %};
 /* skill pages: in the topic Skills or one of its groups in _data/library.yml; they are listed apart from a unit's knowledge pages */
 const SKG=new Set(((SRC.library.topics||[]).find(t=>t.name==='Skills')||{groups:[]}).groups.concat('Skills'));
 const isSkill=p=>[].concat((SRC.library.pages||{})[p]||[]).some(n=>SKG.has(n));
@@ -252,7 +252,7 @@ for(const g of G){
   const f=SRC['myp'+g.slice(4)],lessons=[],units=[];FR[g]=[];
   f.units.forEach(u=>{
     const ls=[];
-    u.lessons.forEach(it=>{const n=it.n||1;for(let i=1;i<=n;i++){lessons.push([0,it.t,it.k,it.f||'',n>1&&['prac','oip','d'].includes(it.k)?i+'/'+n:'',it.ki||'',(it.parts||[])[i-1]||'',it.doc||'',(it.docs||[])[i-1]||[],it.skills||[]]);ls.push(lessons.length)}});
+    u.lessons.forEach(it=>{const n=it.n||1;for(let i=1;i<=n;i++){lessons.push([0,it.k==='nos'&&it.ki&&isSkill(it.ki)&&PT[it.ki]?PT[it.ki]:it.t,it.k,it.f||'',n>1&&['prac','oip','d'].includes(it.k)?i+'/'+n:'',it.ki||'',(it.parts||[])[i-1]||'',it.doc||'',(it.docs||[])[i-1]||[],it.skills||[]]);ls.push(lessons.length)}});
     if(u.kind==='subj')FR[g].push([u.title,u.key_concept,u.related_concepts,u.global_context,u.soi,[u.questions.factual,u.questions.conceptual,u.questions.debatable],u.exploration,u.atl,u.status]);
     else if(u.kind==='start')START[g]=[u.title,u.text];else END[g]=[u.title,u.text];
     const nt=u.lessons.filter(x=>x.k==='test').reduce((a,x)=>a+(x.n||1),0);

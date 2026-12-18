@@ -1,0 +1,29 @@
+{%- comment -%}
+Sets sn_title: the title of a page with its step in its line of skills, counted by the site
+("Graphs: drawing a line graph" becomes "Graphs 1: drawing a line graph"). The step is the place of
+the page among the pages of its group in _data/library.yml, so nothing is numbered by hand.
+Other titles, and pages in a group under `loose`, stay as they are.
+Use: {% include skill-num.html key="materials/myp1/line-graphs" title=p.title %}
+{%- endcomment -%}
+{%- assign sn_title = include.title -%}
+{%- assign sn_topic = site.data.library.topics | where: "name", "Skills" | first -%}
+{%- assign sn_names = site.data.library.pages[include.key] | join: "|" | split: "|" -%}
+{%- for sn_name in sn_names -%}
+  {%- unless sn_topic.groups contains sn_name -%}{%- continue -%}{%- endunless -%}
+  {%- if sn_topic.loose contains sn_name -%}{%- continue -%}{%- endif -%}
+  {%- assign sn_pre = sn_name | append: ": " -%}
+  {%- assign sn_head = include.title | slice: 0, sn_pre.size -%}
+  {%- unless sn_head == sn_pre -%}{%- continue -%}{%- endunless -%}
+  {%- assign sn_needle = "|" | append: sn_name | append: "|" -%}
+  {%- assign sn_n = 0 -%}
+  {%- for sn_e in site.data.library.pages -%}
+    {%- assign sn_probe = sn_e[1] | join: "|" | prepend: "|" | append: "|" -%}
+    {%- if sn_probe contains sn_needle -%}
+      {%- assign sn_n = sn_n | plus: 1 -%}
+      {%- if sn_e[0] == include.key -%}{%- break -%}{%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign sn_rest = include.title | remove_first: sn_pre -%}
+  {%- assign sn_title = sn_name | append: " " | append: sn_n | append: ": " | append: sn_rest -%}
+  {%- break -%}
+{%- endfor -%}

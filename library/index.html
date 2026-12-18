@@ -146,7 +146,7 @@ in the order of _data/library.yml. Entries "path@@line@@step@@total". {%- endcom
     <p class="empty">No pages yet.</p>
   {%- endif -%}
   {%- comment -%} Skills first, apart from the units; a unit only lists its knowledge pages.
-  The skills follow the order of the lines; a page in a line shows its step on the right. {%- endcomment -%}
+  The skills follow the order of the lines; the title shows the step ("Graphs 2: …"). {%- endcomment -%}
   {%- assign skset = "|" -%}
   {%- for path in gp_paths -%}
     {%- if gp_kinds[forloop.index0] == "s" -%}{%- assign skset = skset | append: path | append: "|" -%}{%- endif -%}
@@ -159,10 +159,8 @@ in the order of _data/library.yml. Entries "path@@line@@step@@total". {%- endcom
     {%- unless skset contains needle -%}{%- continue -%}{%- endunless -%}
     {%- assign placed = placed | append: lp[0] | append: "|" -%}
     {%- assign p = mats | where: "path", lp[0] | first -%}
-    {%- assign aside = "" -%}
-    {%- unless sk_topic.loose contains lp[1] -%}{%- capture aside %}step {{ lp[2] }} of {{ lp[3] }}{% endcapture -%}{%- endunless -%}
     {%- capture sk %}{{ sk }}
-      {% include library-item.html p=p aside=aside %}{% endcapture -%}
+      {% include library-item.html p=p %}{% endcapture -%}
   {%- endfor -%}
   {%- for path in gp_paths -%}
     {%- if gp_kinds[forloop.index0] == "s" -%}
