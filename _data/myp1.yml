@@ -14,9 +14,9 @@ units:
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
     lessons:
       - {k: nos, t: "What is science? Lab safety", n: 2, ki: "materials/myp1/what-is-science-lab-safety"}
-      - {k: nos, t: "Observing vs inferring", ki: "materials/myp1/observing-and-inferring"}
-      - {k: nos, t: "Measuring", ki: "materials/myp1/measuring"}
-      - {k: nos, t: "Drawing a line graph", ki: "materials/myp1/line-graphs"}
+      - {k: nos, t: "Evidence: observing and inferring", ki: "materials/myp1/observing-and-inferring"}
+      - {k: nos, t: "Measuring: reading a scale", ki: "materials/myp1/measuring"}
+      - {k: nos, t: "Graphs: drawing a line graph", ki: "materials/myp1/line-graphs"}
       - {k: nos, t: "Using a Bunsen burner", ki: "materials/myp1/bunsen-burner", docs: [[{t: "Prediction strip", f: "assets/worksheets/myp1/boiling-practical-prediction-strip.pdf"}]]}
       - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 2, f: "formative", skills: ["materials/myp1/bunsen-burner", "materials/myp1/measuring", "materials/myp1/line-graphs"], parts: ["Measure: heat the water, add cold water three times and write the temperature in your notebook", "Explain: draw your graph and compare it with your prediction"], docs: [[{t: "Instructions", f: "assets/worksheets/myp1/boiling-practical-1-instructions.pdf"}], [{t: "Instructions", f: "assets/worksheets/myp1/boiling-practical-2-instructions.pdf"}, {t: "Graph sheet", f: "assets/worksheets/myp1/boiling-practical-2-graph.pdf"}]]}
   - kind: subj
@@ -63,7 +63,7 @@ units:
     lessons:
       - {k: sec, t: "2.1 Measuring distance and time", n: 2}
       - {k: sec, t: "2.2 Calculating speed", n: 2}
-      - {k: prac, t: "Semi-open practical: How does ramp height affect the average speed of a toy car?", n: 4, f: "summative", parts: ["Practice: plan a fair test for a different question", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
+      - {k: prac, t: "Semi-open practical: How does ramp height affect the average speed of a toy car?", n: 4, f: "summative", skills: ["materials/myp1/measuring", "materials/myp1/line-graphs"], parts: ["Practice: plan a fair test for a different question", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
       - {k: sec, t: "2.3 Distance-time graphs", n: 2}
       - {k: sec, t: "2.4 Speeding up and slowing down", n: 2}
       - {k: sec, t: "2.5 Reading speed-time graphs", n: 2}

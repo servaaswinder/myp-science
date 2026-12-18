@@ -1,6 +1,6 @@
 ---
 layout: material
-title: Measuring
+title: "Measuring: reading a scale"
 grade: MYP 1
 gid: myp1
 unit: Getting started

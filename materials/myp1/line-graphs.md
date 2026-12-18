@@ -1,6 +1,6 @@
 ---
 layout: material
-title: Drawing a line graph
+title: "Graphs: drawing a line graph"
 grade: MYP 1
 gid: myp1
 unit: Getting started
@@ -37,7 +37,7 @@ A class grows a bean seedling on a window sill. Every 2 days they measure its he
 
 ### The line
 
-Do not join the dots with a ruler. Every measurement is a little bit off. Two people can read the same cylinder and get different numbers. A line from dot to dot copies all those small mistakes and zigzags. One line close to the points shows the real pattern.
+Do not join the dots with a ruler. Every measurement is a little bit off. Two people can read the same cylinder and get different numbers. A line from dot to dot follows every measurement that is a little bit off, so it zigzags. One line close to the points shows the real pattern.
 
 So the line does not have to touch every point. Try to get about as many points above it as below it.
 

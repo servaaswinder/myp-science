@@ -1,6 +1,9 @@
 {%- comment -%}
 Below a skill page: the lessons that use the skill (from `skills:` in _data/myp1.yml ... myp5.yml)
-and the nearest pages of the same skill group (_data/library.yml) in a lower and a higher grade.
+and the place of the page in its line. A line is a group of the topic Skills in _data/library.yml;
+the order of the pages there is the order of the steps. The block counts the steps itself
+("Step 2 of 4 in Graphs") and links to the step before and after, so nothing is numbered by hand.
+A group under `loose` is not a line: its other pages are listed without a step count.
 A part without links is left out. Use: {% include skill-links.html key="materials/myp1/measuring" %}
 {%- endcomment -%}
 {%- assign sl_home = "/" | relative_url -%}
@@ -16,40 +19,47 @@ A part without links is left out. Use: {% include skill-links.html key="material
     {%- endfor -%}{%- endfor -%}
   {%- endfor -%}
 {%- endcapture -%}
-{%- assign sl_g = page.gid | remove: "myp" | plus: 0 -%}
+{%- assign sl_topic = site.data.library.topics | where: "name", "Skills" | first -%}
 {%- assign sl_names = site.data.library.pages[include.key] | join: "|" | split: "|" -%}
 {%- capture sl_steps -%}
   {%- for sl_name in sl_names -%}
+    {%- unless sl_topic.groups contains sl_name -%}{%- continue -%}{%- endunless -%}
+    {%- comment -%} The pages of this group, in the order of _data/library.yml. {%- endcomment -%}
     {%- assign sl_needle = "|" | append: sl_name | append: "|" -%}
-    {%- assign sl_lo = 0 -%}{%- assign sl_hi = 9 -%}
+    {%- assign sl_keys = "" -%}
     {%- for sl_e in site.data.library.pages -%}
       {%- assign sl_probe = sl_e[1] | join: "|" | prepend: "|" | append: "|" -%}
       {%- if sl_probe contains sl_needle -%}
-        {%- assign sl_parts = sl_e[0] | split: "/" -%}{%- assign sl_eg = sl_parts[1] | remove: "myp" | plus: 0 -%}
-        {%- if sl_eg < sl_g and sl_eg > sl_lo -%}{%- assign sl_lo = sl_eg -%}{%- endif -%}
-        {%- if sl_eg > sl_g and sl_eg < sl_hi -%}{%- assign sl_hi = sl_eg -%}{%- endif -%}
+        {%- assign sl_path = sl_e[0] | append: ".md" -%}
+        {%- assign sl_p = site.pages | where: "path", sl_path | first -%}
+        {%- if sl_p -%}{%- assign sl_keys = sl_keys | append: sl_e[0] | append: "|" -%}{%- endif -%}
       {%- endif -%}
     {%- endfor -%}
-    {%- capture sl_li -%}
+    {%- assign sl_keys = sl_keys | split: "|" -%}
+    {%- assign sl_at = -1 -%}
+    {%- for sl_k in sl_keys -%}{%- if sl_k == include.key -%}{%- assign sl_at = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+    {%- if sl_at < 0 or sl_keys.size < 2 -%}{%- continue -%}{%- endif -%}
+    {%- if sl_topic.loose contains sl_name %}
+<section><h2>More skills: {{ sl_name }}</h2>
+<ul>
+      {%- for sl_k in sl_keys -%}
+        {%- if sl_k == include.key -%}{%- continue -%}{%- endif -%}
+        {%- assign sl_path = sl_k | append: ".md" -%}{%- assign sl_p = site.pages | where: "path", sl_path | first %}
+<li><a href="{{ sl_p.url | relative_url }}">{{ sl_p.title | escape_once }}</a>{% if sl_p.gid != page.gid %} <span>{{ sl_p.grade }}</span>{% endif %}</li>
+      {%- endfor %}
+</ul></section>
+    {%- else %}
+<section><h2>Step {{ sl_at | plus: 1 }} of {{ sl_keys.size }} in {{ sl_name }}</h2>
+<ul>
       {%- for sl_i in (1..2) -%}
-        {%- if sl_i == 1 -%}{%- assign sl_want = sl_lo -%}{%- assign sl_word = "Step before" -%}{%- else -%}{%- assign sl_want = sl_hi -%}{%- assign sl_word = "Next step" -%}{%- endif -%}
-        {%- for sl_e in site.data.library.pages -%}
-          {%- assign sl_probe = sl_e[1] | join: "|" | prepend: "|" | append: "|" -%}
-          {%- assign sl_parts = sl_e[0] | split: "/" -%}{%- assign sl_eg = sl_parts[1] | remove: "myp" | plus: 0 -%}
-          {%- if sl_eg == sl_want and sl_probe contains sl_needle -%}
-            {%- assign sl_path = sl_e[0] | append: ".md" -%}
-            {%- assign sl_p = site.pages | where: "path", sl_path | first -%}
-            {%- if sl_p %}
-<li><span>{{ sl_word }}, {{ sl_p.grade }}</span> <a href="{{ sl_p.url | relative_url }}">{{ sl_p.title | escape_once }}</a></li>
-            {%- endif -%}
-          {%- endif -%}
-        {%- endfor -%}
-      {%- endfor -%}
-    {%- endcapture -%}
-    {%- if sl_li != "" %}
-<h3>{{ sl_name }}</h3>
-<ul>{{ sl_li }}
-</ul>
+        {%- if sl_i == 1 -%}{%- assign sl_j = sl_at | minus: 1 -%}{%- assign sl_word = "Step before" -%}{%- else -%}{%- assign sl_j = sl_at | plus: 1 -%}{%- assign sl_word = "Next step" -%}{%- endif -%}
+        {%- if sl_j < 0 or sl_j >= sl_keys.size -%}{%- continue -%}{%- endif -%}
+        {%- assign sl_path = sl_keys[sl_j] | append: ".md" -%}{%- assign sl_p = site.pages | where: "path", sl_path | first -%}
+        {%- include skill-title.html title=sl_p.title line=sl_name %}
+<li><span>{{ sl_word }}, {{ sl_p.grade }}</span> <a href="{{ sl_p.url | relative_url }}">{{ st_short | escape_once }}</a></li>
+      {%- endfor %}
+<li><a href="{{ '/library/' | relative_url }}#skills">All steps in {{ sl_name }}</a></li>
+</ul></section>
     {%- endif -%}
   {%- endfor -%}
 {%- endcapture -%}
@@ -60,9 +70,6 @@ A part without links is left out. Use: {% include skill-links.html key="material
 <ul>{{ sl_use }}
 </ul></section>
 {%- endif -%}
-{%- if sl_steps != "" %}
-<section><h2>This skill in other grades</h2>{{ sl_steps }}
-</section>
-{%- endif %}
+{{ sl_steps }}
 </section>
 {%- endif -%}

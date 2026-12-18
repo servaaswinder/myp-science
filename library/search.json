@@ -28,6 +28,6 @@ Search index for the Library page: one entry per explanation page with key (path
 {%- endcapture -%}
 {%- assign text = text | replace: "</td>", " · </td>" | replace: "</th>", " · </th>" | replace: "</h2>", " · </h2>" | replace: "</h3>", " · </h3>" | replace: "</h4>", " · </h4>" | replace: "</summary>", " · </summary>" | strip_html | replace: "&nbsp;", " " | replace: "&lt;", "<" | replace: "&gt;", ">" | replace: "&quot;", '"' | replace: "&#39;", "'" | replace: "&amp;", "&" | normalize_whitespace | strip -%}
 {%- unless forloop.first %},{% endunless %}
-{"k":{{ key | jsonify }},"t":{{ p.title | jsonify }},"g":{{ p.grade | jsonify }},"u":{{ p.unit | jsonify }},"p":{{ topics | strip | jsonify }},"x":{{ text | jsonify }}}
+{%- include skill-num.html key=key title=p.title -%}{"k":{{ key | jsonify }},"t":{{ sn_title | jsonify }},"g":{{ p.grade | jsonify }},"u":{{ p.unit | jsonify }},"p":{{ topics | strip | jsonify }},"x":{{ text | jsonify }}}
 {%- endfor %}
 ]

@@ -8,9 +8,9 @@ units:
     title: "Getting started"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
     lessons:
-      - {k: nos, t: "Models and evidence", ki: "materials/myp5/models-and-evidence"}
-      - {k: nos, t: "Uncertainties, best-fit lines", ki: "materials/myp5/uncertainties-best-fit-lines"}
-      - {k: nos, t: "Evaluating a method", ki: "materials/myp5/evaluating-a-method"}
+      - {k: nos, t: "Evidence: testing a model", ki: "materials/myp5/models-and-evidence"}
+      - {k: nos, t: "Graphs: error bars and gradient", ki: "materials/myp5/uncertainties-best-fit-lines"}
+      - {k: nos, t: "Investigating: evaluating your method", ki: "materials/myp5/evaluating-a-method"}
   - kind: subj
     subject: "Physics"
     title: "Electricity and Magnetism"
@@ -29,7 +29,7 @@ units:
       - {k: sec, t: "1.1 Recap: current, potential difference and resistance"}
       - {k: sec, t: "1.2 Recap: circuits and circuit symbols"}
       - {k: sec, t: "1.3 Ohm's law: V = IR", n: 2}
-      - {k: prac, t: "Semi-open practical: How does one property of a wire (length, thickness or material) affect its resistance?", n: 4, f: "summative", parts: ["Practice: plan an investigation with a sensible range and controlled variables", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
+      - {k: prac, t: "Semi-open practical: How does one property of a wire (length, thickness or material) affect its resistance?", n: 4, f: "summative", skills: ["materials/myp5/uncertainties-best-fit-lines", "materials/myp5/evaluating-a-method"], parts: ["Practice: plan an investigation with a sensible range and controlled variables", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
       - {k: sec, t: "1.4 Resistors in series and parallel", n: 2}
       - {k: test, t: "Mid-unit test", f: "formative"}
       - {k: rev, t: "Test review and feedback"}
@@ -66,7 +66,7 @@ units:
       - {k: sec, t: "2.6 Properties of acids and bases", n: 2}
       - {k: sec, t: "2.7 Neutralisation and forming salts", n: 2}
       - {k: sec, t: "2.8 Concentration calculations and titration", n: 2}
-      - {k: prac, t: "Guided practical: Titration: do different vinegars contain what the label says?", n: 4, f: "formative"}
+      - {k: prac, t: "Guided practical: Titration: do different vinegars contain what the label says?", n: 4, f: "formative", skills: ["materials/myp5/evaluating-a-method"]}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: test, t: "End-of-unit test", f: "summative"}
       - {k: rev, t: "Test review and feedback"}
@@ -103,5 +103,5 @@ units:
     title: "Individual investigation"
     text: "You investigate your own question in six lessons and write a full lab report with background theory, data processing and an evaluation. It is practice for the internal assessment in the Diploma Programme."
     lessons:
-      - {k: oip, t: "Individual investigation (bridge to DP): What affects how fast an enzyme works?", n: 6, f: "formative"}
+      - {k: oip, t: "Individual investigation (bridge to DP): What affects how fast an enzyme works?", n: 6, f: "formative", skills: ["materials/myp5/uncertainties-best-fit-lines", "materials/myp5/evaluating-a-method"]}
       - {k: buf, t: "Buffer: catch-up or extra practice"}

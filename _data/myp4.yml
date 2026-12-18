@@ -8,9 +8,9 @@ units:
     title: "Getting started"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
     lessons:
-      - {k: nos, t: "Reliability and validity", ki: "materials/myp4/reliability-and-validity"}
-      - {k: nos, t: "Uncertainties", ki: "materials/myp4/uncertainties"}
-      - {k: nos, t: "Structure of a lab report", ki: "materials/myp4/structure-of-a-lab-report"}
+      - {k: nos, t: "Investigating: reliable and valid", ki: "materials/myp4/reliability-and-validity"}
+      - {k: nos, t: "Measuring: uncertainties", ki: "materials/myp4/uncertainties"}
+      - {k: nos, t: "Investigating: the lab report", ki: "materials/myp4/structure-of-a-lab-report"}
   - kind: subj
     subject: "Chemistry"
     title: "Reactions and Bonding 2"
@@ -30,7 +30,7 @@ units:
       - {k: sec, t: "1.2 Types of chemical reactions", n: 2}
       - {k: sec, t: "1.3 Balancing equations; conservation of mass"}
       - {k: sec, t: "1.4 Reacting masses: a recap"}
-      - {k: prac, t: "Semi-open practical: How does the mass of carbonate affect the mass of CO2 released?", n: 4, f: "formative"}
+      - {k: prac, t: "Semi-open practical: How does the mass of carbonate affect the mass of CO2 released?", n: 4, f: "formative", skills: ["materials/myp4/structure-of-a-lab-report", "materials/myp4/uncertainties", "materials/myp4/reliability-and-validity"]}
       - {k: test, t: "Mid-unit test", f: "formative"}
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "1.5 Ionic bonding and naming ionic compounds", n: 2}
@@ -63,7 +63,7 @@ units:
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "2.5 Newton's first and third laws", n: 2}
       - {k: sec, t: "2.6 Newton's second law", n: 2}
-      - {k: prac, t: "Semi-open practical: How does the accelerating force affect the acceleration of a trolley?", n: 4, f: "summative", parts: ["Practice: plan an investigation and choose a good range of values", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
+      - {k: prac, t: "Semi-open practical: How does the accelerating force affect the acceleration of a trolley?", n: 4, f: "summative", skills: ["materials/myp4/structure-of-a-lab-report", "materials/myp4/uncertainties", "materials/myp4/reliability-and-validity"], parts: ["Practice: plan an investigation and choose a good range of values", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
       - {k: sec, t: "2.7 Momentum", n: 2}
       - {k: sec, t: "2.8 Mechanical energy and its conservation", n: 2}
       - {k: test, t: "End-of-unit test", f: "summative"}
@@ -100,5 +100,5 @@ units:
     title: "Open investigation"
     text: "You choose your own research question, plan the investigation, carry it out and write a lab report. It takes six lessons. You get feedback on criteria B and C."
     lessons:
-      - {k: oip, t: "Open investigation: What affects the change in mass of potato pieces in a solution?", n: 6, f: "formative"}
+      - {k: oip, t: "Open investigation: What affects the change in mass of potato pieces in a solution?", n: 6, f: "formative", skills: ["materials/myp4/structure-of-a-lab-report", "materials/myp4/uncertainties", "materials/myp4/reliability-and-validity"]}
       - {k: buf, t: "Review and catch-up", n: 3}

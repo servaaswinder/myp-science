@@ -1,6 +1,6 @@
 ---
 layout: material
-title: Structure of a lab report
+title: "Investigating: the lab report"
 grade: MYP 4
 gid: myp4
 unit: Getting started
@@ -26,14 +26,14 @@ The question names both variables and the values you will test. The background g
 
 ### 2. A hypothesis explained with theory
 
-This is a prediction with a reason, and the reason comes from your background theory.
+As in [MYP 3]({{ site.baseurl }}/materials/myp3/research-questions-and-hypotheses#writing-the-hypothesis), a hypothesis is a prediction with a reason. The reason now comes from your background theory.
 
 > If the concentration is higher, the ribbon will react in less time. The same volume of acid then contains more acid particles, so they collide with the magnesium more often.
 {: .eg}
 
 ### 3. Variables: why and how you control them
 
-In earlier years a list of [control variables]({{ site.baseurl }}/materials/myp3/research-questions-and-hypotheses) was enough. Now each one needs a **why** (what would it do to the result?) and a **how** (which instrument, which value?).
+In MYP 2 you already wrote [how you keep each control variable the same]({{ site.baseurl }}/materials/myp2/fair-tests-variables). The **why** is new: what would this variable do to the result if it changed? The how now names the instrument and the value as well.
 
 > Independent: the concentration (0.5, 1.0, 1.5 and 2.0 mol/dm³). Dependent: the time until the ribbon has disappeared, with a stopwatch. Control variables: the length of the ribbon, 3.0 cm measured with a ruler, because a longer piece takes longer to react. Also the temperature of the acid, checked with a thermometer and kept at room temperature, because warmer acid reacts faster.
 {: .eg}

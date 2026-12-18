@@ -70,7 +70,7 @@ A speed that you measure yourself is also an average. Measure over a long distan
 
 {:start="7"}
 7. Tor times a toy car over 2 m. He does it three times: 1.8 s, 2.2 s and 2.0 s.
-    1. Calculate the average time. Look back at [tables and line graphs]({{ site.baseurl }}/materials/myp2/tables-and-line-graphs) if you forgot how.
+    1. Calculate the mean time. Look back at [tables and line graphs]({{ site.baseurl }}/materials/myp2/tables-and-line-graphs) if you forgot how.
     2. Calculate the speed of the car.
     3. Suggest why the three times are not the same.
 8. A dog runs at 15 m/s. A scooter rides at 45 km/h. Calculate which one is faster.

@@ -1,26 +1,33 @@
 # Library page (/library/), views "Knowledge" and "Skills". The view "By grade" follows the week
 # plans in _data/myp1.yml ... myp5.yml by itself.
 # Knowledge: each subject with its units. Skills: each group of the topic Skills with its pages
-# from MYP 1 to MYP 5; a skill page also links to the steps before and after it in its group.
+# from MYP 1 to MYP 5.
 #
 # topics: the topics in the order of the page, each with its groups in order. A topic
 #   without pages is left out of the lists and only named in one line at the end.
 # pages: each explanation page (its path without .md, the same as `ki` in the week plan)
 #   with the name of its group, or of its topic when that topic has no groups.
-#   A page can go in more than one group: [Measuring and uncertainty, Tables and graphs].
-#   Group names must differ from each other.
+#   Group names must differ from each other, and must be spelled the same in `groups` and here.
 # A page that is missing here, or has a name that is not in topics, shows under "Other",
 # so a new page never gets lost.
+#
+# Skills: a group is a learning line. The ORDER of its pages below is the order of the steps:
+# the site counts them ("Step 2 of 4 in Graphs") and links each page to the step before and
+# after it (_includes/skill-links.html), so a new page only needs a line in the right place.
+# The title of a page in a line starts with the name of the line: "Graphs: the line of best fit".
+# A group under `loose` is not a line (its pages do not build on each other): no step count.
+# Keep each skill page in one group.
 topics:
   - name: Skills
     text: "How scientists work. You use these skills in every practical, in every grade."
     groups:
-      - Safety
-      - Observing and inquiring
-      - Measuring and uncertainty
-      - Tables and graphs
-      - Lab reports and evaluation
-      - Models
+      - In the lab
+      - Investigating
+      - Measuring
+      - Graphs
+      - Evidence
+    loose:
+      - In the lab
   - name: Physics
     groups: []
   - name: Chemistry
@@ -31,24 +38,30 @@ topics:
     groups: []
 
 pages:
-  materials/myp1/what-is-science-lab-safety: Safety
-  materials/myp1/bunsen-burner: Safety
-  materials/myp1/observing-and-inferring: Observing and inquiring
-  materials/myp1/measuring: Measuring and uncertainty
-  materials/myp1/line-graphs: Tables and graphs
-  materials/myp1/testing-rocks: Observing and inquiring
-  materials/myp1/claim-and-evidence: [Observing and inquiring, Lab reports and evaluation]
-  materials/myp2/fair-tests-variables: Observing and inquiring
-  materials/myp2/tables-and-line-graphs: Tables and graphs
-  materials/myp2/bar-charts: Tables and graphs
-  materials/myp3/research-questions-and-hypotheses: Observing and inquiring
-  materials/myp3/repeats-averages-anomalies: Measuring and uncertainty
-  materials/myp4/reliability-and-validity: Measuring and uncertainty
-  materials/myp4/uncertainties: Measuring and uncertainty
-  materials/myp4/structure-of-a-lab-report: Lab reports and evaluation
-  materials/myp5/models-and-evidence: Models
-  materials/myp5/uncertainties-best-fit-lines: [Measuring and uncertainty, Tables and graphs]
-  materials/myp5/evaluating-a-method: Lab reports and evaluation
+  # In the lab (not a line)
+  materials/myp1/what-is-science-lab-safety: In the lab
+  materials/myp1/bunsen-burner: In the lab
+  materials/myp1/testing-rocks: In the lab
+  # Investigating
+  materials/myp2/fair-tests-variables: Investigating
+  materials/myp3/research-questions-and-hypotheses: Investigating
+  materials/myp4/reliability-and-validity: Investigating
+  materials/myp4/structure-of-a-lab-report: Investigating
+  materials/myp5/evaluating-a-method: Investigating
+  # Measuring
+  materials/myp1/measuring: Measuring
+  materials/myp3/repeats-averages-anomalies: Measuring
+  materials/myp4/uncertainties: Measuring
+  # Graphs
+  materials/myp1/line-graphs: Graphs
+  materials/myp2/tables-and-line-graphs: Graphs
+  materials/myp2/bar-charts: Graphs
+  materials/myp5/uncertainties-best-fit-lines: Graphs
+  # Evidence
+  materials/myp1/observing-and-inferring: Evidence
+  materials/myp1/claim-and-evidence: Evidence
+  materials/myp5/models-and-evidence: Evidence
+  # Knowledge pages
   materials/myp1/earth-layers-igneous-sedimentary: Earth science
   materials/myp1/metamorphic-rocks: Earth science
   materials/myp1/rock-cycle: Earth science
@@ -63,3 +76,7 @@ pages:
   materials/myp2/resultant-force: Physics
   materials/myp2/friction: Physics
   materials/myp2/forces-and-motion: Physics
+  materials/myp3/steady-speed-model: Physics
+  materials/myp3/constant-acceleration-model: Physics
+  materials/myp3/force-friction-air-resistance: Physics
+  materials/myp3/gravity-and-g: Physics

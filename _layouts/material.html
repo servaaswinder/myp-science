@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ page.title }} · {{ page.grade }} science</title>
+{%- assign pg_key = page.path | remove: ".md" -%}{%- include skill-num.html key=pg_key title=page.title -%}{%- assign pg_title = sn_title -%}
+<title>{{ pg_title }} · {{ page.grade }} science</title>
 <link rel="icon" type="image/png" sizes="32x32" href="{{ site.baseurl }}/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{{ site.baseurl }}/assets/favicon-192.png">
 <link rel="apple-touch-icon" href="{{ site.baseurl }}/assets/apple-touch-icon.png">
@@ -137,7 +138,7 @@ summary::-webkit-details-marker{display:none}
 {%- if pg_skill -%}{%- assign pg_group = "Skills" -%}{%- assign pg_anchor = "skills" -%}{%- else -%}{%- assign pg_group = page.unit -%}{%- assign pg_anchor = "" -%}{%- endif %}
 <header class="intro">
 <nav class="meta crumbs" aria-label="Breadcrumb"><a href="{{ site.baseurl }}/#{{ page.gid }}">{{ page.grade }}</a> › <a href="{{ site.baseurl }}/library/#{{ page.gid }}">Library</a> › <a href="{{ site.baseurl }}/library/#{{ page.gid }}-{% if pg_skill %}skills{% else %}{%- include grade-pages.html gid=page.gid -%}{%- for pn_path in gp_paths -%}{%- if pn_path == page.path -%}{{ gp_units[forloop.index0] | slugify }}{%- break -%}{%- endif -%}{%- endfor -%}{% endif %}">{{ pg_group }}</a></nav>
-<h1>{{ page.title }}</h1>
+<h1>{{ pg_title }}</h1>
 {%- if page.photo %}
 <figure class="hero"><img src="{{ page.photo | relative_url }}" alt="{{ page.photo_alt | escape }}">{% if page.photo_caption %}<figcaption>{{ page.photo_caption }}</figcaption>{% endif %}</figure>
 {%- endif %}
@@ -178,8 +179,8 @@ skill pages among skill pages, knowledge pages among knowledge pages, as in the 
 {%- unless pn_found -%}{%- assign pn_prev = nil -%}{%- endunless -%}
 {%- if pn_prev or pn_next %}
 <nav class="pn" aria-label="More {{ page.grade }} pages">
-{%- if pn_prev %}<a class="prev" href="{{ pn_prev.url | relative_url }}" rel="prev"><span>← Previous</span><b>{{ pn_prev.title }}</b></a>{% endif -%}
-{%- if pn_next %}<a class="next" href="{{ pn_next.url | relative_url }}" rel="next"><span>Next →</span><b>{{ pn_next.title }}</b></a>{% endif %}
+{%- if pn_prev %}{%- assign pn_k = pn_prev.path | remove: ".md" -%}{%- include skill-num.html key=pn_k title=pn_prev.title -%}<a class="prev" href="{{ pn_prev.url | relative_url }}" rel="prev"><span>← Previous</span><b>{{ sn_title }}</b></a>{% endif -%}
+{%- if pn_next %}{%- assign pn_k = pn_next.path | remove: ".md" -%}{%- include skill-num.html key=pn_k title=pn_next.title -%}<a class="next" href="{{ pn_next.url | relative_url }}" rel="next"><span>Next →</span><b>{{ sn_title }}</b></a>{% endif %}
 </nav>
 {%- endif %}
 </main></div>

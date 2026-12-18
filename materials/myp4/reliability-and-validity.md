@@ -1,6 +1,6 @@
 ---
 layout: material
-title: Reliability and validity
+title: "Investigating: reliable and valid"
 grade: MYP 4
 gid: myp4
 unit: Getting started
@@ -20,11 +20,11 @@ Results are **reliable** if repeating the measurement gives nearly the same resu
 
 ### Validity: is the method right?
 
-Validity is decided by the design, before you have measured anything. Two questions settle it. Does the method measure the thing the research question is about? And does only the independent variable change, while every other variable stays the same? You can weigh pupils very precisely, but their mass will not tell you who runs fastest.
+Validity is decided by the design, before you have measured anything. Two questions settle it. Does the method measure the thing the research question is about? And does only the independent variable change, while every other variable stays the same? That second question is the [fair test]({{ site.baseurl }}/materials/myp2/fair-tests-variables) of MYP 2. You can weigh pupils very precisely, but their mass will not tell you who runs fastest.
 
 ### Reliability: do repeats agree?
 
-Reliability shows in the results. When repeated measurements stay close together you can trust them more, whereas a single result tells you very little, because you cannot see how much it would change next time. So repeat each measurement at least three times, take the mean, and measure something that is easy to judge the same way twice, such as a clear end point.
+Reliability shows in the results. When repeated measurements stay close together you can trust them more, whereas a single result tells you very little, because you cannot see how much it would change next time. So [repeat each measurement]({{ site.baseurl }}/materials/myp3/repeats-averages-anomalies) at least three times, take the mean, and measure something that is easy to judge the same way twice, such as a clear end point.
 
 ### Reliable is not the same as accurate
 

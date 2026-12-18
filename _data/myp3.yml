@@ -8,31 +8,33 @@ units:
     title: "Getting started"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
     lessons:
-      - {k: nos, t: "Research questions and hypotheses", n: 2, ki: "materials/myp3/research-questions-and-hypotheses"}
-      - {k: nos, t: "Repeats, averages and anomalies", n: 2, ki: "materials/myp3/repeats-averages-anomalies"}
+      - {k: nos, t: "Investigating: research question and hypothesis", n: 2, ki: "materials/myp3/research-questions-and-hypotheses"}
+      - {k: nos, t: "Measuring: repeats, means and anomalies", n: 2, ki: "materials/myp3/repeats-averages-anomalies"}
   - kind: subj
     subject: "Physics"
     title: "Classical Mechanics 1"
-    status: prov
+    status: approved
     key_concept: "Relationships"
     related_concepts: "Movement, models"
     global_context: "Orientation in space and time"
     exploration: "Exploring space: from Galileo’s falling objects to rockets launched from Andøya in northern Norway."
-    soi: "Galileo’s models of falling objects still work today, from paper cones in the lab to astronauts on the Moon."
+    soi: "Galileo’s models of falling objects still work today, from paper cake cases in the lab to astronauts on the Moon."
     questions:
       factual: "What is g, and what is its value on Earth?"
-      conceptual: "Why does a heavy paper cone fall faster than a light one, while a hammer and a feather fall equally fast on the Moon?"
+      conceptual: "Why does a stack of paper cake cases fall faster than one case, while a hammer and a feather fall equally fast on the Moon?"
       debatable: "Should Norway spend money on launching rockets from Andøya?"
     atl: "Thinking: test a model with your own measurements and say where it fits and where it does not."
+    sheet: "assets/worksheets/myp3/classical-mechanics-1-status-sheet.pdf"
     lessons:
-      - {k: sec, t: "1.1 The steady-speed model", n: 2}
-      - {k: sec, t: "1.2 The constant-acceleration model", n: 2}
-      - {k: sec, t: "1.3 Force, friction and air resistance", n: 2}
+      - {k: sec, t: "1.1 The steady-speed model", n: 2, ki: "materials/myp3/steady-speed-model"}
+      - {k: sec, t: "1.2 The constant-acceleration model", n: 2, ki: "materials/myp3/constant-acceleration-model"}
+      - {k: sec, t: "1.3 Force, friction and air resistance", n: 2, ki: "materials/myp3/force-friction-air-resistance"}
+      - {k: prac, t: "Guided practical: How does the air resistance on a paper cake case depend on its speed?", n: 3, f: "formative", skills: ["materials/myp3/repeats-averages-anomalies"], parts: ["Measure: drop stacks of 1 to 4 cake cases and time the last part of the fall. You get your practical sheet.", "Process: mean times, terminal speeds, air resistance and your graph. Bring your practical sheet.", "Conclude and evaluate: you write your conclusion and evaluation alone (criterion C). Bring your practical sheet."], doc: "assets/worksheets/myp3/cake-cases-practical.pdf"}
+      - {k: sec, t: "1.4 Gravitational force and g", n: 2, ki: "materials/myp3/gravity-and-g"}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: prac, t: "Guided practical: How does mass affect the fall of paper cones?", n: 4, f: "formative"}
-      - {k: sec, t: "1.4 Gravitational force and g", n: 2}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."], doc: "assets/worksheets/myp3/practice-test-classical-mechanics-1-end-of-unit.pdf"}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."]}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: test, t: "End-of-unit test", f: "summative"}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Chemistry"
@@ -58,7 +60,7 @@ units:
       - {k: rev, t: "Test review and feedback"}
       - {k: sec, t: "2.5 Solutions, solubility and saturation", n: 2}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: prac, t: "Semi-open practical: How does temperature affect the solubility of a salt?", n: 4, f: "summative", parts: ["Practice: plan an investigation for a different question, with variables and a hypothesis", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
+      - {k: prac, t: "Semi-open practical: How does temperature affect the solubility of a salt?", n: 4, f: "summative", skills: ["materials/myp3/research-questions-and-hypotheses", "materials/myp3/repeats-averages-anomalies"], parts: ["Practice: plan an investigation for a different question, with variables and a hypothesis", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
       - {k: sec, t: "2.6 Water, hydrogen bonds and surface tension", n: 2}
       - {k: sec, t: "2.7 Acids, bases, pH and indicators", n: 2}
       - {k: sec, t: "2.8 Strong or concentrated? Household acids and bases", n: 2}
@@ -100,5 +102,5 @@ units:
     title: "Open investigation"
     text: "You choose your own research question, plan the investigation, carry it out and write a lab report. It takes six lessons. You get feedback on criteria B and C."
     lessons:
-      - {k: oip, t: "Open investigation: What affects your heart rate and how fast it recovers?", n: 6, f: "formative"}
+      - {k: oip, t: "Open investigation: What affects your heart rate and how fast it recovers?", n: 6, f: "formative", skills: ["materials/myp3/research-questions-and-hypotheses", "materials/myp3/repeats-averages-anomalies"]}
       - {k: buf, t: "Buffer: catch-up or extra practice", n: 5}
