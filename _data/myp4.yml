@@ -26,20 +26,22 @@ units:
       debatable: "Should Norway pay to store CO2 under the North Sea?"
     atl: "Communication (communication skills): use chemical symbols, formulas and IUPAC names accurately."
     lessons:
-      - {k: sec, t: "1.1 Where we are: equations and moles"}
+      - {k: sec, t: "1.1 Where we are: formulas, equations and moles"}
       - {k: sec, t: "1.2 Types of chemical reactions", n: 2}
-      - {k: sec, t: "1.3 Balancing equations; conservation of mass"}
-      - {k: sec, t: "1.4 Reacting masses: a recap"}
-      - {k: prac, t: "Semi-open practical: How does the mass of carbonate affect the mass of CO2 released?", n: 4, f: "formative", skills: ["materials/myp4/structure-of-a-lab-report", "materials/myp4/uncertainties", "materials/myp4/reliability-and-validity"]}
-      - {k: test, t: "Mid-unit test", f: "formative"}
-      - {k: rev, t: "Test review and feedback"}
-      - {k: sec, t: "1.5 Ionic bonding and naming ionic compounds", n: 2}
-      - {k: sec, t: "1.6 Polyatomic ions", n: 2}
-      - {k: sec, t: "1.7 Covalent, giant covalent and metallic bonding", n: 2}
-      - {k: sec, t: "1.8 IUPAC nomenclature", n: 2}
-      - {k: test, t: "End-of-unit test", f: "summative"}
-      - {k: rev, t: "Test review and feedback"}
+      - {k: sec, t: "1.3 Conservation of mass and balancing equations"}
+      - {k: sec, t: "1.4 Reacting masses"}
+      - {k: prac, t: "Semi-open practical: How does the mass of carbonate affect the mass of CO2 released?", n: 4, f: "formative", skills: ["materials/myp4/structure-of-a-lab-report", "materials/myp4/uncertainties", "materials/myp4/reliability-and-validity"], parts: ["Plan: write your own plan with variables and a method (criterion B, feedback only)", "Measure: do the practical and collect your data", "Process: table, graph and the line you predicted with moles", "Conclude and evaluate: write your conclusion and evaluation in class (criterion C, feedback only)"]}
+      - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."]}
       - {k: d, t: "Criterion D task: Should Norway pay to store CO2 under the North Sea?", n: 2, f: "formative"}
+      - {k: sec, t: "1.5 Ionic bonding, formulas and names", n: 2, parts: ["First 20 minutes: you get your mid-unit test back.", ""]}
+      - {k: sec, t: "1.6 Polyatomic ions"}
+      - {k: sec, t: "1.7 Covalent, giant covalent and metallic bonding", n: 2}
+      - {k: sec, t: "1.8 Naming molecular compounds"}
+      - {k: buf, t: "Buffer: catch-up before the winter break"}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."]}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."]}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
+      - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Physics"
     title: "Classical Mechanics 2"
