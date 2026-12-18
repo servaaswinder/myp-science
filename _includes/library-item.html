@@ -1,5 +1,6 @@
 {%- comment -%}One page in a Library list. Use: {% include library-item.html p=page_object grade=true num="1.2" %}
-`line` (Skills view): the name of the line in the heading above, left out of the title; data-t keeps the full title for the search.{%- endcomment -%}
+`line` (Skills view): the name of the line in the heading above, left out of the title; data-t keeps the full title for the search.
+`aside`: short text on the right instead of the grade, e.g. "step 2 of 4".{%- endcomment -%}
 {%- assign li_num = include.num | strip -%}
 {%- include skill-title.html title=include.p.title line=include.line -%}
-<li data-k="{{ include.p.path | remove: '.md' }}" data-g="{{ include.p.grade }}"{% if st_short != include.p.title %} data-t="{{ include.p.title | escape_once }}"{% endif %}><a href="{{ include.p.url | relative_url }}"><span class="r"><span class="t">{% if li_num != "" %}<span class="nm">{{ li_num }}</span>{% endif %}{{ st_short | escape_once }}</span>{% if include.grade %}<span class="g">{{ include.p.grade }}</span>{% endif %}</span></a></li>
+<li data-k="{{ include.p.path | remove: '.md' }}" data-g="{{ include.p.grade }}"{% if st_short != include.p.title %} data-t="{{ include.p.title | escape_once }}"{% endif %}><a href="{{ include.p.url | relative_url }}"><span class="r"><span class="t">{% if li_num != "" %}<span class="nm">{{ li_num }}</span>{% endif %}{{ st_short | escape_once }}</span>{% if include.aside and include.aside != "" %}<span class="g">{{ include.aside }}</span>{% elsif include.grade %}<span class="g">{{ include.p.grade }}</span>{% endif %}</span></a></li>
