@@ -440,7 +440,7 @@ function lmat(g,l){
   if(l.k==='test')return (l.doc?lk(l.doc,'Practice '+l.s.toLowerCase()+' (pdf)'):a('Practice '+l.s.toLowerCase()))+ds+sh;
   if(l.k==='rev')return sh+'<span class="soft">You get a copy of your test and the answers. Mark it yourself first, then compare with your teacher\'s marking.</span>';
   if(l.k==='prac')return (l.docs.length?l.docs.map(d=>lk(d.f,d.t+' (pdf)')).join(''):l.doc?lk(l.doc,'Practical sheet (pdf)'):a('Practical sheet'))+sk+'<button class="btn" data-go="lab">What goes in your lab report</button>'+a('Hand in through Toddle ↗');
-  if(l.k==='d')return l.p&&l.p.startsWith('1/')?a('Criterion D task sheet')+'<span class="soft">Start searching in class and go on at home. You write the task in class next lesson.</span>':a('Criterion D task sheet')+a('Hand in through Toddle ↗');
+  if(l.k==='d'){const ts=l.doc?lk(l.doc,'Criterion D task sheet (pdf)'):a('Criterion D task sheet');return l.p&&l.p.startsWith('1/')?ts+'<span class="soft">Start searching in class and go on at home. You write the task in class next lesson.</span>':ts+a('Hand in through Toddle ↗')}
   if(l.k==='oip')return a('Open investigation guide')+a('Hand in through Toddle ↗');
   if(l.k==='nos')return (l.ki?lk(l.ki,'Key ideas and practice: '+l.s):a('Key ideas: '+l.s))+sk+l.docs.map(d=>lk(d.f,d.t+' (pdf)')).join('');
   if(sk)return sk;
@@ -498,6 +498,7 @@ function mats(g,u){
   u.L.forEach(l=>{
     if(l.k==='test')doc(l.doc,'Practice '+l.s.toLowerCase(),l.w);
     if(l.k==='nos')l.docs.forEach(d=>doc(d.f,d.t,l.w));
+    if(l.k==='d'&&l.doc&&u.L.find(x=>x.k==='d'&&x.s===l.s)===l)doc(l.doc,'Criterion D task sheet',l.w);
     if(l.k==='prac'){const ps=u.L.filter(x=>x.k==='prac'&&x.s===l.s);
       if(ps.some(x=>x.docs.length))l.docs.forEach(d=>doc(d.f,'Practical'+(ps.length>1?' lesson '+(ps.indexOf(l)+1):'')+': '+d.t.toLowerCase(),l.w));
       else if(ps[0]===l)doc(l.doc,'Practical sheet'+(u.L.some(x=>x.k==='prac'&&x.s!==l.s)?': '+l.s.split(': ').slice(1).join(': '):''),l.w)}
