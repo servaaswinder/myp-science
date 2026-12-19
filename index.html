@@ -256,7 +256,7 @@ for(const g of G){
     if(u.kind==='subj')FR[g].push([u.title,u.key_concept,u.related_concepts,u.global_context,u.soi,[u.questions.factual,u.questions.conceptual,u.questions.debatable],u.exploration,u.atl,u.status]);
     else if(u.kind==='start')START[g]=[u.title,u.text];else END[g]=[u.title,u.text];
     const nt=u.lessons.filter(x=>x.k==='test').reduce((a,x)=>a+(x.n||1),0);
-    units.push({kind:u.kind,subject:u.subject,chapters:u.kind==='subj'?Array.from({length:nt},(_,i)=>i+1):undefined,ls,sheet:u.sheet||''});
+    units.push({kind:u.kind,subject:u.subject,chapters:u.kind==='subj'?Array.from({length:nt},(_,i)=>i+1):undefined,ls,sheet:u.sheet||'',data:u.data||''});
   });
   let j=0;
   for(let w=1;w<=25&&j<lessons.length;w++){if(HOL[w])continue;for(const d of TT[g])if(!(CL[w]||[]).includes(d)&&j<lessons.length)lessons[j++][0]=w}
@@ -286,7 +286,7 @@ for(const g of G){
     if(u.kind==='start'){[t,txt]=START[g];sub='nos'}
     else if(u.kind==='end'){[t,txt]=END[g];sub='open'}
     else{const f=FR[g][gd.units.slice(0,i).filter(x=>x.kind==='subj').length];t=f[0];fr=f;sub=SUB[u.subject]}
-    return {i,kind:u.kind,subject:u.subject,ch:u.chapters,t,txt,fr,sub,L,w0:Math.min(...ws),w1:Math.max(...ws),sheet:u.sheet};
+    return {i,kind:u.kind,subject:u.subject,ch:u.chapters,t,txt,fr,sub,L,w0:Math.min(...ws),w1:Math.max(...ws),sheet:u.sheet,data:u.data};
   });
   ls.forEach(l=>{const u=units[l.u];l.sub=u.kind==='end'&&l.k==='buf'?'buf':u.sub});
   M[g]={ls,units,byW,ch:gd.chapters};
@@ -433,10 +433,11 @@ let curG=null;
 function lmat(g,l){
   const a=t=>'<a class="btn ph" href="#">'+esc(t)+'</a>',m=M[g],lk=(h,t)=>'<a class="btn" href="'+esc(h)+'">'+esc(t)+'</a>';
   const sh=m.units[l.u]&&m.units[l.u].sheet?lk(m.units[l.u].sheet,'Status sheet (pdf)'):a('Status sheet');
+  const ds=m.units[l.u]&&m.units[l.u].data?lk(m.units[l.u].data,'Data sheet (pdf)'):'';
   const prev=m.ls[l.n-2],afterTest=prev&&prev.k==='test';
   const sk=(l.sk||[]).map(p=>lk(p,'Skill: '+(PT[p]||p))).join('');
   if(l.k==='sec'){const n=l.s.split(' ')[0];return (l.ki?lk(l.ki,'Key ideas and practice: '+l.s):a('Key ideas '+n)+a('Check your understanding '+n))+sk+(afterTest?sh:'')}
-  if(l.k==='test')return (l.doc?lk(l.doc,'Practice '+l.s.toLowerCase()+' (pdf)'):a('Practice '+l.s.toLowerCase()))+sh;
+  if(l.k==='test')return (l.doc?lk(l.doc,'Practice '+l.s.toLowerCase()+' (pdf)'):a('Practice '+l.s.toLowerCase()))+ds+sh;
   if(l.k==='rev')return sh+'<span class="soft">You get a copy of your test and the answers. Mark it yourself first, then compare with your teacher\'s marking.</span>';
   if(l.k==='prac')return (l.docs.length?l.docs.map(d=>lk(d.f,d.t+' (pdf)')).join(''):l.doc?lk(l.doc,'Practical sheet (pdf)'):a('Practical sheet'))+sk+'<button class="btn" data-go="lab">What goes in your lab report</button>'+a('Hand in through Toddle ↗');
   if(l.k==='d')return l.p&&l.p.startsWith('1/')?a('Criterion D task sheet')+'<span class="soft">Start searching in class and go on at home. You write the task in class next lesson.</span>':a('Criterion D task sheet')+a('Hand in through Toddle ↗');
@@ -493,6 +494,7 @@ function mats(g,u){
   const docs=[];let real=!!u.sheet;
   const doc=(h,t,w)=>{if(h)real=true;docs.push(li(h,t,w))};
   if(u.sheet||subj)doc(u.sheet,'Status sheet');
+  if(u.data)doc(u.data,'Data sheet');
   u.L.forEach(l=>{
     if(l.k==='test')doc(l.doc,'Practice '+l.s.toLowerCase(),l.w);
     if(l.k==='nos')l.docs.forEach(d=>doc(d.f,d.t,l.w));

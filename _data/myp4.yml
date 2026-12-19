@@ -26,6 +26,7 @@ units:
       debatable: "Should Norway pay to store CO2 under the North Sea?"
     atl: "Communication (communication skills): use chemical symbols, formulas and IUPAC names accurately."
     sheet: "assets/worksheets/myp4/reactions-and-bonding-2-status-sheet.pdf"
+    data: "assets/worksheets/data-sheet-chemistry.pdf"
     lessons:
       - {k: sec, t: "1.1 Where we are: formulas, equations and moles", ki: "materials/myp4/formulas-equations-moles"}
       - {k: sec, t: "1.2 Types of chemical reactions", n: 2, ki: "materials/myp4/types-of-reactions"}
