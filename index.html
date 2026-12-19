@@ -78,7 +78,7 @@ th{font-weight:600;text-align:left}
 :is(td,.x).phys{background:var(--phys-t)}:is(td,.x).chem{background:var(--chem-t)}:is(td,.x).bio{background:var(--bio-t)}:is(td,.x).earth{background:var(--earth-t)}:is(td,.x).nos{background:var(--nos-t)}:is(td,.x).open{background:var(--open-t)}:is(td,.x).buf{background:var(--buf-t)}
 :is(td,.x).test{background:var(--test);color:var(--testink)}
 :is(td,.x).d{background:var(--d-t)}
-td.off{color:var(--soft);font-style:italic}
+td.off{color:var(--soft)}
 .week :is(td,th):has(>a.cell){position:relative;cursor:pointer}
 .week a.cell,.week a.x{text-decoration:none;color:inherit}
 .week a.cell::after{content:'';position:absolute;inset:0}
@@ -177,7 +177,7 @@ tr.flash>*{background:var(--lime)!important;color:var(--ink)!important}
 .plan tbody th{font-size:18px}
 .plan td.test{background:var(--test);color:var(--testink)}
 .plan td.d{background:var(--d-t)}
-.plan .other{color:var(--soft);font-style:italic}
+.plan .other{color:var(--soft)}
 .plan tr.cur th,.plan tr.cur td:first-of-type{box-shadow:inset 0 -3px 0 var(--pinkfill)}
 .plan .wl{display:none}
 .mat{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;align-items:flex-start}
@@ -510,8 +510,10 @@ function mats(g,u){
   if(subj)h+='<p class="tod"><a class="btn ph" href="#">This unit in Toddle ↗</a></p>';
   return h;
 }
+/* a task split over separate lessons (same kind and title in one unit) counts once */
+const first=(ls,l)=>!ls.some(x=>x.n<l.n&&x.u===l.u&&x.k===l.k&&x.s===l.s);
 function sumT(g,u){
-  const it=u.L.filter(l=>(l.f||'').startsWith('summative')&&(l.k==='test'||((l.k==='d'||l.k==='prac')&&(!l.p||l.p.startsWith('1/')))));
+  const it=u.L.filter(l=>(l.f||'').startsWith('summative')&&(l.k==='test'||((l.k==='d'||l.k==='prac')&&(!l.p||l.p.startsWith('1/'))&&first(u.L,l))));
   if(!it.length)return '';
   const cr=l=>l.k==='test'?'A':l.k==='prac'?(l.s.startsWith('Guided')?'C':'B C'):'D';
   const nm=l=>l.s;
@@ -537,8 +539,8 @@ function assess(g){
     if(l.k==='test'){cr='A';t=l.s}
     else if((l.k==='prac'||l.k==='oip')&&(!l.p||l.p.startsWith('1/'))){cr=l.s.startsWith('Guided')||l.s.startsWith('First practical')?'C':'BC';t=l.s}
     else if(l.k==='d'&&(!l.p||l.p.startsWith('1/'))){cr='D';t=l.s}
-    if(!cr)return;
-    const last=l.p?m.ls.filter(x=>x.s===l.s).slice(-1)[0].w:l.w;
+    if(!cr||!first(m.ls,l))return;
+    const last=m.ls.filter(x=>x.s===l.s&&x.k===l.k&&x.u===l.u).slice(-1)[0].w;
     const sa=(l.f||'').startsWith('summative');
     if(sa)[...cr].forEach(c=>n[c]++);
     rows.push('<tr><th scope="row">'+(last>l.w?l.w+'–'+last:l.w)+'</th><td>'+esc(t)+'</td><td class="u">'+esc(uname(g,m.units[l.u]))+'</td>'+'ABCD'.split('').map(c=>'<td class="c">'+(cr.includes(c)?(sa?'<span class="sa-t" aria-label="criterion '+c+', summative">SA</span>':l.f?'<span class="fa-t" aria-label="criterion '+c+', formative">FA</span>':'<span aria-label="criterion '+c+'">●</span>'):'')+'</td>').join('')+'</tr>');
