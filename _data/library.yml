@@ -80,6 +80,14 @@ pages:
   materials/myp3/constant-acceleration-model: Physics
   materials/myp3/force-friction-air-resistance: Physics
   materials/myp3/gravity-and-g: Physics
+  materials/myp5/current-pd-resistance: Physics
+  materials/myp5/circuits-and-meters: Physics
+  materials/myp5/ohms-law: Physics
+  materials/myp5/series-and-parallel: Physics
+  materials/myp5/electrical-power-and-energy: Physics
+  materials/myp5/magnets-and-magnetic-fields: Physics
+  materials/myp5/earths-magnetic-field: Physics
+  materials/myp5/electromagnets: Physics
   materials/myp4/formulas-equations-moles: Chemistry
   materials/myp4/types-of-reactions: Chemistry
   materials/myp4/conservation-of-mass: Chemistry
