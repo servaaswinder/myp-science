@@ -40,8 +40,6 @@ button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--pinkfill);outline-offset:2px}
 .band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
 .in{max-width:1240px;margin-inline:auto}
-.mock{background:var(--lime);font-size:14px;padding:8px max(5vw,16px)}
-.mock p{max-width:1240px;margin:0 auto}
 .top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
 .top .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap}
 .brand{text-decoration:none;font-weight:700;font-size:21px;line-height:1.15}
@@ -62,9 +60,9 @@ th{font-weight:600;text-align:left}
 .gl{list-style:none;padding:0;margin:24px 0 0;border-top:1px solid var(--line)}
 .gl a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 12px;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none;min-height:44px}
 .gl a:hover{background:var(--lime)}
+.gl a{padding-block:16px}
 .gl b{font-size:22px;margin-right:8px}
-.gl small{grid-column:1;font-size:15px;color:var(--soft)}
-.gl em{grid-row:1/3;grid-column:2;font-style:normal;font-size:22px}
+.gl em{font-style:normal;font-size:22px}
 .wh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
 .wh h2{font-size:clamp(22px,2.4vw,28px);margin:0 auto 0 0}
 .step{min-width:44px;min-height:44px;border:1px solid var(--line);background:var(--bg);border-radius:6px;font-size:20px;cursor:pointer}
@@ -84,29 +82,34 @@ td.off{color:var(--soft)}
 .week a.cell::after{content:'';position:absolute;inset:0}
 .week :is(td,th):has(>a.cell):hover,.week a.x:hover{box-shadow:inset 0 0 0 2px currentColor}
 .week a:focus-visible{outline:none}.week :is(td,th):has(>a.cell:focus-visible),.week a.x:focus-visible{outline:3px solid var(--pinkfill);outline-offset:-3px}
-.cu a{display:block;text-decoration:none}.cu a:hover b{text-decoration:underline}
 .lb{display:block;width:100%;padding:0;border:0;background:none;color:inherit;text-align:inherit;cursor:pointer;font:inherit;line-height:inherit}.lb::after{content:'';position:absolute;inset:0}.lb:focus-visible{outline:none}
 .plan td:has(>.lb){position:relative;cursor:pointer}.plan td:has(>.lb):hover{box-shadow:inset 0 0 0 2px currentColor}.plan td:has(>.lb:focus-visible){outline:3px solid var(--pinkfill);outline-offset:-3px}
 .plan td.pick,.plan td.pick:hover{box-shadow:inset 0 0 0 3px var(--pinkfill)}
 .plan tr.det td{background:var(--lime);padding:14px 16px 16px}.plan tr.det .mat{margin-top:10px}.plan tr.det .dt{font-size:18px;line-height:1.35;margin:2px 0 0}
 .kc .ex{display:block;margin-top:3px;font-size:15px;color:var(--soft)}
 .lab.sah{margin-top:24px}.sa{list-style:none;padding:0;margin:0}.sa li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}.sa b{font-weight:700}
-.libl{margin:16px 0 0;font-size:15px;color:var(--soft)}.libl a{color:var(--ink);font-weight:600}
-.cuh{margin:26px 0 2px}.cu{list-style:none;padding:0;margin:0;display:grid;gap:0 32px}@media(min-width:700px){.cu{grid-template-columns:repeat(2,minmax(0,1fr))}}.cu li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}.cu time{display:block;font-size:14px;color:var(--soft)}
 .hol{padding:28px;border:1px solid var(--line);font-size:18px}
-/* rhythm */
+@media(max-width:600px){.wkcol{display:none}}
 .lime{background:var(--lime)}
 .navyb{background:var(--navy);color:var(--on)}
-.two{display:grid;gap:24px clamp(28px,4vw,64px)}
-@media(min-width:900px){.two{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}}
-.rh{display:flex;flex-wrap:wrap;gap:16px 14px;margin:8px 0 18px}
-.rg{flex:none;width:min-content;min-width:var(--min,0)}
-.rb{display:flex;gap:3px}.rb .c{flex:none;width:24px;display:grid;place-items:center;cursor:default}.rb .c:hover{filter:none}
-.rb i{flex:1;background:var(--phys-m)}
-.rb i.t{background:var(--navy)}.rb i.r{background:var(--phys-t)}.rb i.p{background:var(--phys-d)}.rb i.d{background:var(--pinkfill)}
-:root .lime .rb i.t{background:light-dark(#2d3d5f,#dde5f2)}
-.rg p{font-size:14px;margin:8px 0 0;line-height:1.35}
-.rg b{display:block}
+/* how a unit runs: one unit as an example, a block per lesson in groups of a week, then what the marked blocks mean */
+.ex{margin-top:6px;max-width:1000px}
+.ex h3{margin:0}
+.exs{font-size:15px;color:var(--soft);margin:2px 0 14px}
+.wkb{display:flex;gap:10px}
+.wkb>div{flex:var(--n) 1 0;min-width:0;display:flex;flex-direction:column;gap:4px}
+.wkb small{font-size:13px;color:var(--soft);white-space:nowrap}
+.wkb .row{display:flex;gap:3px}
+.wkb .row span,.kl i{flex:1;height:34px;border-radius:3px;display:grid;place-items:center;font:700 13px/1 "Kumbh Sans",system-ui,sans-serif;font-style:normal;color:#2d3d5f;background:var(--phys-m)}
+.wkb .row .t,.kl .t{background:var(--stest);color:var(--stestink)}
+.wkb .row .p,.kl .p{background:var(--phys-dd);color:#fff}
+.wkb .row .d,.kl .d{background:#b35862;color:#fff}
+.kl{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:0 32px}
+@media(min-width:760px){.kl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.kl{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.kl li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start;padding:10px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.4}
+.kl i{width:24px;height:28px}
+@media(max-width:600px){.wkb{gap:6px}.wkb .row{gap:2px}.wkb .row span{height:28px;font-size:11px}.wkb>div+div .w{display:none}}
 /* criteria */
 .crit{display:grid;gap:28px;margin-top:8px}
 @media(min-width:640px){.crit{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -135,29 +138,31 @@ td.off{color:var(--soft)}
 .jump button,.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid currentColor;border-radius:6px;background:transparent;cursor:pointer;text-decoration:none;font-weight:600;font-size:15px}
 .jump button:hover,.btn:hover{background:var(--lime);color:#2d3d5f}
 .calw{margin-top:4px}
-.cal,.labs{display:grid;grid-template-columns:3.4em repeat(25,minmax(22px,1fr));gap:3px;min-width:700px}
+.cal,.labs{display:grid;grid-template-columns:4.6em repeat(25,minmax(22px,1fr));gap:3px;min-width:700px}
 .wn{font-size:13px;text-align:center;color:var(--soft);padding:2px 0}
 .wn.now{background:var(--navy);color:var(--on);border-radius:3px}
+.wn{align-self:end}
+/* corner of the overview: weeks run to the right, the lessons of a week down */
+.ax{position:relative;min-height:34px;font-size:12px;line-height:1;color:var(--soft);white-space:nowrap}
+.ax span{position:absolute}.ax span:first-child{right:6px;top:0}.ax span:last-child{left:0;bottom:0}
 .dl{font-size:13px;font-weight:600;align-self:center}
 .c{height:30px;border:0;border-radius:3px;padding:0;font:700 13px/1 "Kumbh Sans",system-ui,sans-serif;color:#2d3d5f;cursor:pointer}
 .c:hover{filter:brightness(.92)}.c.t{box-shadow:inset 0 0 0 2px light-dark(transparent,#e7ebf4)}
 .c.off{background:repeating-linear-gradient(135deg,var(--line) 0 2px,transparent 2px 6px);cursor:default}
+.c.today{outline:3px solid var(--pinkfill);outline-offset:1px}
 .c[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:1px}
+.c.past{opacity:.3}.c.past:hover{opacity:.6}.c.past[aria-pressed=true]{opacity:1}
+.c.today[aria-pressed=true]{outline-color:var(--pinkfill)}
 .labs{margin-top:10px}
 .labs button{all:unset;cursor:pointer;font-size:14px;font-weight:600;line-height:1.25;padding:4px 6px 0 0;border-top:2px solid currentColor;margin-right:4px;overflow:hidden}
 .labs button:focus-visible{outline:3px solid var(--pinkfill)}
 .labs button:empty{border:0}.labs button span{display:block;font-weight:400;color:var(--soft)}
-.lp{display:grid;gap:8px 48px;margin-top:18px;padding:18px 0;border-top:1px solid var(--line)}
-@media(min-width:900px){.lp{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.lp{margin-top:18px;padding:18px 0 0;border-top:1px solid var(--line)}
 .lpm{font-size:15px;color:var(--soft);margin:0}
 .lpt{font-size:clamp(20px,2vw,24px);line-height:1.3;margin:4px 0 14px}
-.lpw{list-style:none;padding:0;margin:0}
-.lpw li{padding:7px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.35}
-.lpw li span{display:inline-block;width:3.6em;color:var(--soft)}
-.lpw li.me{font-weight:700}
-.lpw li.me span{color:inherit}
 tr.flash>*{background:var(--lime)!important;color:var(--ink)!important}
-.cap{font-size:14px;margin-top:12px}
+/* navy band between the overview and the units */
+.fp{padding-block:clamp(24px,3vw,40px)}.fp h2{margin:0}.fp p{margin:6px 0 0}
 .unit{border-top:1px solid var(--line)}.unit.phys{background:var(--phys-t)}.unit.chem{background:var(--chem-t)}.unit.bio{background:var(--bio-t)}.unit.earth{background:var(--earth-t)}
 .um{font-size:15px;color:var(--soft);margin-bottom:4px}
 .frame{display:grid;gap:20px clamp(28px,4vw,64px);margin:20px 0 28px}
@@ -179,6 +184,7 @@ tr.flash>*{background:var(--lime)!important;color:var(--ink)!important}
 .plan td.d{background:var(--d-t)}
 .plan .other{color:var(--soft)}
 .plan tr.cur th,.plan tr.cur td:first-of-type{box-shadow:inset 0 -3px 0 var(--pinkfill)}
+.plan tr.past>*{opacity:.5}
 .plan .wl{display:none}
 .mat{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;align-items:flex-start}
 /* under the week plan: what belongs to the unit, in three lists next to each other */
@@ -209,11 +215,49 @@ footer b{color:var(--on);font-size:18px}
 .week tbody th{width:auto;border:0}.week tr{border-bottom:1px solid var(--line)}.week td{padding:6px 8px!important;padding-inline-start:calc(8em + 8px)!important}.week td::before{margin-inline-start:calc(-8em - 0px)}
 .plan .wl{display:inline}.plan tbody th{border:0}.plan tr{border-bottom:1px solid var(--line)}.plan td.test,.plan td.d{padding:6px 8px 6px calc(8em + 8px)}
 .asg td.c{text-align:start}.stack tr.det td{padding:12px!important}.stack tr.det td::before{display:none}}
+/* "on this page" on wide screens: a tick per part, a shorter one per week. The tick at your place sticks out;
+   names fade in as the pointer comes near (script: tocDraw) */
+.toc{display:none}
+@media(min-width:1100px){
+.toc{display:flex;flex-direction:column;position:fixed;left:6px;top:50%;transform:translateY(-50%);z-index:4}
+.ti{all:unset;box-sizing:border-box;position:relative;display:flex;align-items:center;width:48px;height:var(--th,15px);cursor:pointer}
+.ti i{display:block;width:16px;height:2px;border-radius:1px;background:var(--ink);opacity:.4}
+.ti span{position:absolute;left:44px;top:50%;transform:translate(var(--dx,-6px),-50%);font-size:12px;line-height:1;white-space:nowrap;color:var(--soft);opacity:max(var(--o,0),var(--fo,0));pointer-events:none;text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 3px var(--bg)}
+.toc:has(:focus-visible){--fo:1}
+.ti.mi span{display:none}.ti.mi.f span{display:block}
+.ti.on span,.ti.f span{color:var(--ink);font-weight:700}.ti.f span{opacity:1}
+.ti.dk i{background:#e7ebf4}.ti.dk span{color:#cdd5e6;text-shadow:0 0 3px var(--navy),0 0 3px var(--navy),0 0 3px var(--navy)}.ti.dk:is(.on,.f) span{color:#fff}
+.ti:focus-visible{outline:2px solid var(--pinkfill);outline-offset:0}
+}
+/* phone: the overview turned a quarter: weeks down, the lessons of a week across */
+.vc{display:none}
+@media(max-width:600px){
+.brand span{display:none}.top{padding-block:6px}
+.jump{gap:4px 20px;margin:10px 0 18px}
+.jump button{min-height:36px;padding:0;border:0;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.jump button::after{content:" ↓";content:" ↓"/""}
+.jump button:hover{background:none;color:inherit}
+.btn{min-height:36px;padding:0 10px;font-size:14px}
+.calw,.lp{display:none}
+.vc{display:grid;grid-template-columns:3.3em repeat(var(--k),minmax(0,1fr));gap:4px;margin-top:4px}
+.vc .hd{position:sticky;top:var(--toph,0px);z-index:2;background:var(--bg);padding:8px 0 6px;font-size:13px;font-weight:600;text-align:center;box-shadow:4px 0 var(--bg),0 1px var(--line),4px 1px var(--line)}
+.vc .hd:first-child{text-align:left;font-weight:400;color:var(--soft)}
+.vc .wk{display:flex;flex-direction:column;justify-content:center;padding:0 4px;border-radius:4px;font-size:15px;font-weight:700;line-height:1.1}
+.vc .wk small{font-size:11px;font-weight:400;color:var(--soft)}
+.vc .wk.now{background:var(--navy);color:var(--on)}.vc .wk.now small{color:#cdd5e6}
+.vc .c{height:36px;border-radius:4px}
+.vc .vh{grid-column:2/-1;display:flex;align-items:center;min-height:36px;padding:0 10px;border-radius:4px;font-size:13px;color:var(--soft);background:repeating-linear-gradient(135deg,var(--line) 0 2px,transparent 2px 6px)}
+.vc .ur{grid-column:1/-1;margin:0;padding:14px 0 2px;font-size:15px;line-height:1.3}
+.vc .ur span{color:var(--soft)}
+.vc .det{grid-column:1/-1;margin:2px 0 8px;padding:14px 14px 16px;border-radius:4px;background:var(--lime)}
+.vc .det .lpt{font-size:18px}
+.vc .more{grid-column:1/-1;justify-self:start;min-height:36px;padding:0;border:0;background:none;font-size:14px;color:var(--soft);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.vc:not(.all) .pw,.vc.all .pwalt{display:none}
+}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<div class="mock"><p>This site is still being built. The week plan and the unit frames are drafts, and the links to materials do not work yet.</p></div>
 <header class="top"><div class="in">
   <a class="brand" href="#">Science MYP 1–5<span>Haugesund International School · Servaas Winder</span></a>
   <nav class="nav" aria-label="Grades">
@@ -237,7 +281,6 @@ const REQ=[['MYP 1','State and outline',['A research question','A prediction wit
 ['MYP 2 and 3','Describe',['A research question with some background','A hypothesis with scientific reasoning','Variables and how you control them','A method that collects enough data, with repeats','Means in a table and a graph with a line of best fit','A conclusion that uses your data and the science','An evaluation of your method, with improvements']],
 ['MYP 4 and 5','Explain and evaluate',['A research question with background theory','A hypothesis explained with theory','Variables: why and how you control them','A method you design on your own','Processed data with uncertainties','A conclusion explained with theory','An evaluation of hypothesis and method, with improvements and extensions']]];
 const REQI=gi=>gi===0?0:gi<3?1:2;
-const STATUS={draft:'Draft for review',approved:'Approved',prov:'Provisional'};
 /* data: _data/calendar.yml and _data/myp1.yml ... myp5.yml */
 const SRC={% endraw %}{{ site.data | jsonify }}{% raw %};
 /* titles of the explanation pages, for the skill links of a lesson (`skills` in the week plan) */
@@ -286,7 +329,9 @@ for(const g of G){
     if(u.kind==='start'){[t,txt]=START[g];sub='nos'}
     else if(u.kind==='end'){[t,txt]=END[g];sub='open'}
     else{const f=FR[g][gd.units.slice(0,i).filter(x=>x.kind==='subj').length];t=f[0];fr=f;sub=SUB[u.subject]}
-    return {i,kind:u.kind,subject:u.subject,ch:u.chapters,t,txt,fr,sub,L,w0:Math.min(...ws),w1:Math.max(...ws),sheet:u.sheet,data:u.data};
+    const w0=Math.min(...ws),w1=Math.max(...ws);
+    if(u.kind==='start')t=w0===w1?'Introduction week':'Introduction weeks';
+    return {i,kind:u.kind,subject:u.subject,ch:u.chapters,t,txt,fr,sub,L,w0,w1,sheet:u.sheet,data:u.data};
   });
   ls.forEach(l=>{const u=units[l.u];l.sub=u.kind==='end'&&l.k==='buf'?'buf':u.sub});
   M[g]={ls,units,byW,ch:gd.chapters};
@@ -308,6 +353,9 @@ const cls=l=>l.k==='test'?'test':l.k==='d'?'d':l.sub;
 const today=new Date();today.setHours(12);
 const CUR=(()=>{const w=Math.floor((today-mon(1))/(7*864e5))+1;return w>=1&&w<=25?w:null})();
 const WKND=today.getDay()===0||today.getDay()===6;
+/* a lesson is past, today or still to come */
+const dk=x=>x.getFullYear()*1e4+x.getMonth()*100+x.getDate();
+const lstate=l=>{const a=dk(dd(l.w,l.d)),b=dk(today);return a===b?'today':a<b?'past':''};
 let shown=CUR?(WKND&&CUR<25?CUR+1:CUR):today<mon(1)?1:25;
 while(HOL[shown]&&shown<25)shown++;
 
@@ -328,31 +376,21 @@ function weekTable(w){
     }
     h+='</tr>';
   }
-  return h+'</tbody></table></div><p class="cap soft">Click a lesson to open it in the week plan with its materials.'+(NOTE[w]?' '+esc(NOTE[w]):'')+'</p>';
+  return h+'</tbody></table></div>';
 }
-function coming(w){
-  const ws=[];for(let x=w;x<=25&&ws.length<3;x++)if(!HOL[x])ws.push(x);
-  const it=[];
-  for(const g of G)for(const l of M[g].ls){
-    if(!ws.includes(l.w))continue;
-    let t=null;
-    if(l.k==='test')t='<b>'+esc(l.s)+'</b>: '+esc(M[g].units[l.u].t)
-    else if(l.k==='d'&&(!l.p||l.p.startsWith('1/')))t='<b>Criterion D task</b>: '+esc(l.s.replace('Criterion D task: ',''));
-    else if((l.k==='prac'||l.k==='oip')&&(!l.p||l.p.startsWith('1/')))t='<b>'+esc(l.s.split(': ')[0])+' starts</b>'+(l.s.includes(': ')?': '+esc(l.s.split(': ').slice(1).join(': ')):'');
-    if(t)it.push({w:l.w,d:l.d,g,t,l});
-  }
-  it.sort((a,b)=>a.w-b.w||a.d-b.d||a.g.localeCompare(b.g));
-  const head='<h3 class="cuh">Coming up in weeks '+ws[0]+'–'+ws[ws.length-1]+'</h3>';
-  if(!it.length)return head+'<p class="soft">No tests, practicals or D tasks.</p>';
-  return head+'<ul class="cu">'+it.slice(0,8).map(x=>'<li><a href="'+lh(x.g,x.l)+'"><time>'+DAYS[x.d]+' '+ds(dd(x.w,x.d))+' · '+x.g+'</time>'+x.t+'</a></li>').join('')+'</ul>';
-}
-function nowUnit(g,w){const l=(M[g].byW[w]||[])[0];if(!l)return HOL[w]?HOL[w]:'No lessons this week';const u=M[g].units[l.u];return (u.kind==='subj'?'Unit '+subjN(g,u)+': ':'')+u.t}
 function homeWeek(){
-  document.getElementById('wkt').innerHTML=weekTable(shown);document.getElementById('cu').innerHTML=coming(shown);
+  document.getElementById('wkt').innerHTML=weekTable(shown);
   document.getElementById('wkh').textContent='Week '+shown+' · '+wr(shown);
   document.getElementById('wkl').textContent=CUR===shown?'This week':CUR&&shown===CUR+1?'Next week':shown===1&&!CUR?'First week of the semester':'Week '+shown;
   document.getElementById('prev').disabled=shown<=1;document.getElementById('next').disabled=shown>=25;
-  document.querySelectorAll('.gl small').forEach((s,i)=>s.textContent='Week '+shown+': '+nowUnit(G[i],shown));
+}
+/* one unit as an example: a block per lesson, grouped per week, then what the marked blocks are */
+function unitExample(){
+  const seq=[...Array(8).fill(''),'t','',...Array(4).fill('p'),...Array(8).fill(''),'t','','d','d'];
+  let h='<div class="ex"><h3>Example: a physics unit of '+seq.length+' lessons</h3><p class="exs">One block is one lesson.</p><div class="wkb" aria-hidden="true">';
+  for(let i=0;i<seq.length;i+=4){const q=seq.slice(i,i+4);h+='<div style="--n:'+q.length+'"><small><span class="w">Week </span>'+(i/4+1)+'</small><div class="row">'+q.map(k=>'<span'+(k?' class="'+k+'"':'')+'>'+k.toUpperCase()+'</span>').join('')+'</div></div>'}
+  return h+'</div><ul class="kl">'+[['t','Mid-unit test.','20 minutes on sections 1–4. You get feedback, it does not count for your grade.'],['p','Practical.','Four lessons, right after its section. You write the lab report in class.'],['t','End-of-unit test.','30 minutes on the whole unit. This one counts.'],['d','Criterion D task.','Start in class, search at home, write in class.']]
+    .map(([k,b,t])=>'<li><i class="'+k+'" aria-hidden="true">'+k.toUpperCase()+'</i><span><b>'+b+'</b> '+t+'</span></li>').join('')+'</ul></div>';
 }
 const stairs=hl=>'<div class="stairs">'+REQ.map(([h,v,r],i)=>'<div class="st'+(hl==null?'':i===hl?' now':'')+'" style="--i:'+i+'"><h3>'+h+'</h3><p class="tag">'+esc(v)+(hl===i?' · this is you':'')+'</p><ol>'+r.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol></div>').join('')+'</div>';
 function home(){
@@ -361,29 +399,18 @@ function home(){
   <div>
     <h1>Science, MYP&nbsp;1–5</h1>
     <p class="lead">Here you can see what we do in each lesson and find the materials you need. Pick your grade.</p>
-    <ul class="gl">${G.map(g=>`<li><a href="#${g.replace(' ','').toLowerCase()}"><span><b>${g}</b><span class="soft">Grade ${GR[g]}</span></span><em aria-hidden="true">→</em><small></small></a></li>`).join('')}</ul>
-    <p class="libl">Need a page from another week? All explanation pages are in the <a href="library/">Library</a>.</p>
+    <ul class="gl">${G.map(g=>`<li><a href="#${g.replace(' ','').toLowerCase()}"><span><b>${g}</b><span class="soft">Grade ${GR[g]}</span></span><em aria-hidden="true">→</em></a></li>`).join('')}</ul>
   </div>
-  <div>
+  <div class="wkcol">
     <div class="wh"><h2><span id="wkl" class="soft" style="display:block;font-size:15px;font-weight:600"></span><span id="wkh"></span></h2>
       <button class="step" id="prev" aria-label="Previous week">←</button><button class="step" id="next" aria-label="Next week">→</button></div>
     <div id="wkt"></div>
-    <div id="cu"></div>
   </div>
 </div></section>
-<section class="band lime"><div class="in two">
-  <div><h2>How a unit runs</h2><p>A unit takes about six weeks and is about one science, such as physics or biology. It has eight sections. You take a mid-unit test after section 4 and an end-of-unit test after section 8. The big practical comes right after the section it belongs to, before the test, and you write a lab report about it. When it counts for your grade, it takes four lessons. In the first you practise planning. In the other three you plan, measure and write your report in class, and those count. Some units also have a criterion D task about science in society.</p><p>There are three kinds of big practical. In a guided practical you get the question and the method, and we mark your results and conclusion (criterion C). In a semi-open practical you get the question and plan the method yourself (B and C). In an open practical you get a topic and choose your own question (B and C). Each year you get a bit more freedom.</p></div>
-  <div>
-    <p class="soft" style="font-size:14px;margin:0">One block is one lesson. Example: a physics unit of 26 lessons.</p>
-    <div class="rh">
-      ${[1,2].map(c=>`<div class="rg" style="--n:10"><div class="rb">${'<span class="c" style="background:var(--phys-m)"></span>'.repeat(8)}<span class="c t" style="background:var(--stest);color:var(--stestink)">T</span><span class="c" style="background:var(--phys-m)"></span></div><p><b>${c===1?'Sections 1–4':'Sections 5–8'}</b>Two lessons each, then the ${c===1?'mid-unit':'end-of-unit'} test and a test review</p></div>`+(c===1?`<div class="rg" style="--n:4;--min:84px"><div class="rb">${'<span class="c" style="background:var(--phys-dd);color:#fff">P</span>'.repeat(4)}</div><p><b>Practical</b>Right after its section, before the test, with a lab report</p></div>`:'')).join('')}
-      <div class="rg" style="--n:2;--min:96px"><div class="rb">${'<span class="c" style="background:#b35862;color:#fff">D</span>'.repeat(2)}</div><p><b>D task</b>Start in class, search at home, write in class</p></div>
-    </div>
-  </div>
-</div></section>
+<section class="band lime"><div class="in"><h2>How a unit runs</h2>${unitExample()}</div></section>
 <section class="band navyb"><div class="in">
   <h2>Four criteria, each marked 0–8</h2>
-  <p class="soft" style="max-width:52em">Your work is marked with the MYP science rubrics. A rubric is a table that describes each level. Formative tasks give you feedback, so you can get better. Summative tasks give you a mark from 0 to 8. Each criterion gets a summative mark at least twice a year: in the autumn and in the spring. MYP 2 uses the Year 3 rubrics and MYP 4 the Year 5 rubrics. You find your grades in the June report.</p>
+  <p class="soft" style="max-width:52em">Each criterion gets a summative mark at least twice a year, in the autumn and in the spring. MYP 2 uses the Year 3 rubrics and MYP 4 the Year 5 rubrics. Your grades are in the June report.</p>
   <div class="crit">
     <div><b>A</b><h3>Knowing and understanding</h3><p>Can you explain the science and use it in a new situation? The mid-unit and end-of-unit tests check this.</p></div>
     <div><b>B</b><h3>Inquiring and designing</h3><p>You plan a practical with a research question, a hypothesis, variables and a method.</p></div>
@@ -402,26 +429,53 @@ function home(){
 }
 
 /* grade */
+const rowl=g=>{const tt=TT[g];return tt.map((d,i)=>DAYS[d]+(tt.filter(x=>x===d).length>1?' '+(tt.slice(0,i+1).filter(x=>x===d).length):''))};
+/* one block of the overview; past lessons fade, today's lesson gets a pink edge */
+function cellBtn(l,w,d,x){
+  const k=l.k,lt=k==='test'?'T':k==='d'?'D':k==='prac'?'P':'',st=lstate(l);
+  const bg=k==='test'?'background:var(--stest);color:var(--stestink)':k==='d'?'background:#b35862;color:#fff':k==='prac'?'background:var(--'+l.sub+'-dd);color:#fff':'background:var(--'+l.sub+'-m)';
+  return '<button class="c'+(k==='test'?' t':'')+(st?' '+st:'')+(x||'')+'" data-i="'+(l.n-1)+'" data-w="'+w+'" style="'+bg+'" aria-label="Week '+w+', '+DAYS[d]+' '+ds(dd(w,d))+': '+esc(l.s)+(st==='today'?' (today)':'')+'">'+lt+'</button>';
+}
 function strip(g){
-  const m=M[g],tt=TT[g];
-  const rl=tt.map((d,i)=>DAYS[d]+(tt.filter(x=>x===d).length>1?' '+(tt.slice(0,i+1).filter(x=>x===d).length):''));
-  let h='<div class="scroll calw"><div class="cal" role="group" aria-label="All lessons of the semester"><span></span>'+Array.from({length:25},(_,i)=>'<span class="wn'+(i+1===CUR?' now':'')+'">'+(i+1)+'</span>').join('');
+  const m=M[g],tt=TT[g],rl=rowl(g);
+  let h='<div class="scroll calw"><div class="cal" role="group" aria-label="All lessons of the semester"><span class="ax" aria-hidden="true"><span>Week →</span><span>Lesson ↓</span></span>'+Array.from({length:25},(_,i)=>'<span class="wn'+(i+1===CUR?' now':'')+'">'+(i+1)+'</span>').join('');
   tt.forEach((d,c)=>{
     h+='<span class="dl">'+rl[c]+'</span>';
     for(let w=1;w<=25;w++){
       const l=(m.byW[w]||[]).find(x=>x.c===c);
-      if(!l){h+='<span class="c off" title="'+(HOL[w]||'No school')+'"></span>';continue}
-      const k=l.k,lt=k==='test'?'T':k==='d'?'D':k==='prac'?'P':'';
-      const st=k==='test'?'background:var(--stest);color:var(--stestink)':k==='d'?'background:#b35862;color:#fff':k==='prac'?'background:var(--'+l.sub+'-dd);color:#fff':'background:var(--'+l.sub+'-m)';
-      h+='<button class="c'+(k==='test'?' t':'')+'" data-i="'+(l.n-1)+'" style="'+st+'" aria-label="Week '+w+', '+DAYS[d]+' '+ds(dd(w,d))+': '+esc(l.s)+'">'+lt+'</button>';
+      h+=l?cellBtn(l,w,d):'<span class="c off" title="'+(HOL[w]||'No school')+'"></span>';
     }
   });
   h+='</div><div class="labs"><span></span>';
   const us=m.units;
   us.forEach((u,i)=>{const a=u.w0,b=i<us.length-1?Math.max(a+1,us[i+1].w0):26;
     h+='<button style="grid-column:'+(a+1)+'/'+(b+1)+'" data-go="u'+i+'" title="'+esc(u.t)+'">'+(u.kind==='subj'?'Unit '+subjN(g,u):u.kind==='start'?'':'Project')+'<span>'+(u.kind==='subj'?esc(u.t):'')+'</span></button>'});
-  h+='</div></div>';
-  return h+'<p class="cap soft">Every block is one lesson. Click one to see what we do that day and that week. T is a test, D a criterion D task and P a practical with a lab report. Striped blocks mean no school.</p><div class="lp" id="lp" aria-live="polite"></div>';
+  return h+'</div></div>';
+}
+/* phone: weeks down, lessons across; weeks that are over stay folded away */
+const urow=(g,u,x)=>'<p class="ur'+x+'"><b>'+(u.kind==='subj'?'Unit '+subjN(g,u):u.kind==='start'?esc(u.t):'Project')+'</b>'+(u.kind==='start'?'':' <span>'+esc(u.t)+'</span>')+'</p>';
+function vstrip(g){
+  const m=M[g],tt=TT[g],past=CUR&&CUR>1?Math.min(CUR,26)-1:0,more=past>1?' weeks 1–'+past:' week 1';
+  let h='<div class="vc" style="--k:'+tt.length+'" role="group" aria-label="All lessons of the semester"><span class="hd">Week</span>'+rowl(g).map(x=>'<span class="hd">'+x+'</span>').join('');
+  if(past)h+='<button class="more" data-more="'+more+'">Show'+more+'</button>';
+  for(let w=1;w<=25;w++){
+    const pw=w<=past?' pw':'';
+    m.units.forEach(u=>{if(u.w0===w)h+=urow(g,u,pw)});
+    if(past&&w===past+1){const u=m.units.find(u=>u.w0<w&&w<=u.w1);if(u)h+=urow(g,u,' pwalt')}
+    h+='<span class="wk'+(w===CUR?' now':'')+pw+'" data-w="'+w+'">'+w+'<small>'+ds(mon(w))+'</small></span>';
+    if(HOL[w]){h+='<span class="vh'+pw+'" data-w="'+w+'">'+HOL[w]+'</span>';continue}
+    tt.forEach((d,c)=>{const l=(m.byW[w]||[]).find(x=>x.c===c);h+=l?cellBtn(l,w,d,pw):'<span class="c off'+pw+'" data-w="'+w+'" title="No school"></span>'});
+  }
+  return h+'</div>';
+}
+function openV(b){
+  const vc=b.closest('.vc'),was=b.getAttribute('aria-pressed')==='true';
+  vc.querySelectorAll('.det').forEach(x=>x.remove());
+  vc.querySelectorAll('.c[aria-pressed]').forEach(x=>x.removeAttribute('aria-pressed'));
+  if(was)return;
+  b.setAttribute('aria-pressed','true');
+  const ws=vc.querySelectorAll('[data-w="'+b.dataset.w+'"]');
+  ws[ws.length-1].insertAdjacentHTML('afterend','<div class="det">'+lpanel(+b.dataset.i)+'</div>');
 }
 const DAYL=['Monday','Tuesday','Wednesday','Thursday','Friday'];
 function full(l){
@@ -458,20 +512,24 @@ function openL(i,sc){
   r.insertAdjacentHTML('afterend','<tr class="det"><td colspan="'+r.children.length+'" data-l=""><p class="lpm">Week '+l.w+' · '+DAYL[l.d]+' '+ds(dd(l.w,l.d))+'</p><p class="dt">'+full(l)+'</p><div class="mat">'+lmat(curG,l)+'</div></td></tr>');
   if(sc)c.scrollIntoView({block:'center'});
 }
+function lpanel(i){
+  const l=M[curG].ls[i],u=M[curG].units[l.u];
+  return '<p class="lpm">Week '+l.w+' · '+DAYL[l.d]+' '+ds(dd(l.w,l.d))+' · '+esc(uname(curG,u))+(u.kind==='subj'?': '+esc(u.t):'')+'</p><p class="lpt">'+full(l)+'</p><button class="btn" data-open="'+i+'">Open in the full planning</button>';
+}
 function showL(i){
-  const m=M[curG],l=m.ls[i],u=m.units[l.u],lp=document.getElementById('lp');if(!lp||!l)return;
+  const l=M[curG].ls[i],lp=document.getElementById('lp');if(!lp||!l)return;
   document.querySelectorAll('.cal .c[aria-pressed]').forEach(b=>b.removeAttribute('aria-pressed'));
   document.querySelector('.cal .c[data-i="'+i+'"]')?.setAttribute('aria-pressed','true');
-  lp.innerHTML='<div><p class="lpm">Week '+l.w+' · '+DAYL[l.d]+' '+ds(dd(l.w,l.d))+' · '+esc(uname(curG,u))+(u.kind==='subj'?': '+esc(u.t):'')+'</p><p class="lpt">'+full(l)+'</p><button class="btn" data-open="'+i+'">Open in the week plan</button></div>'
-    +'<ol class="lpw" aria-label="Week '+l.w+'">'+m.byW[l.w].map(x=>'<li'+(x===l?' class="me"':'')+'><span>'+DAYS[x.d]+'</span>'+txt(x)+'</li>').join('')+'</ol>';
+  lp.innerHTML=lpanel(i);
 }
 function planTable(g,u){
   const m=M[g],tt=TT[g];
   const heads=tt.map((d,i)=>DAYS[d]+(tt.filter(x=>x===d).length>1?' '+(tt.slice(0,i+1).filter(x=>x===d).length):''));
   let h='<div class="scroll"><table class="plan stack"><thead><tr><th scope="col">Week</th><th scope="col">Dates</th>'+heads.map(x=>'<th scope="col">'+x+'</th>').join('')+'<th scope="col">Notes</th></tr></thead><tbody>';
   for(let w=u.w0;w<=u.w1;w++){
-    if(HOL[w]){h+='<tr><th scope="row"><span class="wl">Week </span>'+w+'</th><td>'+wr(w)+'</td><td colspan="'+(tt.length+1)+'" class="other">'+HOL[w]+'</td></tr>';continue}
-    h+='<tr id="u'+u.i+'w'+w+'"'+(w===CUR?' class="cur"':'')+'><th scope="row"><span class="wl">Week </span>'+w+'</th><td>'+wr(w)+'</td>';
+    const pr=CUR&&w<CUR?' class="past"':'';
+    if(HOL[w]){h+='<tr'+pr+'><th scope="row"><span class="wl">Week </span>'+w+'</th><td>'+wr(w)+'</td><td colspan="'+(tt.length+1)+'" class="other">'+HOL[w]+'</td></tr>';continue}
+    h+='<tr id="u'+u.i+'w'+w+'"'+(w===CUR?' class="cur"':pr)+'><th scope="row"><span class="wl">Week </span>'+w+'</th><td>'+wr(w)+'</td>';
     tt.forEach((d,c)=>{const l=(m.byW[w]||[]).find(x=>x.c===c);
       if(!l){h+='<td class="other">'+(closed(w,d)?'No school':'')+'</td>';return}
       if(l.u!==u.i){h+='<td class="other">'+esc(uname(g,m.units[l.u]))+'</td>';return}
@@ -522,7 +580,7 @@ function sumT(g,u){
 function unitBand(g,u){
   const m=M[g];
   let meta=(u.kind==='subj'?uname(g,u)+' · '+u.subject:u.kind==='start'?'All grades start here':'End of the semester')+' · '+(u.w0===u.w1?'week '+u.w0:'weeks '+u.w0+'–'+u.w1);
-  if(u.kind==='subj'){const k=subjN(g,u);const sn=[...new Set(u.L.filter(l=>l.k==='sec').map(l=>l.s.split(' ')[0]))];meta+=' · sections '+sn[0]+'–'+sn[sn.length-1];if(u.fr)meta+=' · '+STATUS[u.fr[8]]}
+  if(u.kind==='subj'){const k=subjN(g,u);const sn=[...new Set(u.L.filter(l=>l.k==='sec').map(l=>l.s.split(' ')[0]))];meta+=' · sections '+sn[0]+'–'+sn[sn.length-1]}
   let h='<section class="band unit '+(u.kind==='subj'?u.sub:'')+'" id="u'+u.i+'"><div class="in"><p class="um">'+esc(meta)+'</p><h2>'+esc(u.t)+'</h2>';
   if(u.fr){const f=u.fr;
     h+='<div class="frame"><div><p class="lab">Statement of inquiry</p><p class="soi">'+esc(f[4])+'</p><dl class="qs">'+['Factual','Conceptual','Debatable'].map((q,i)=>'<div><dt>'+q+'</dt><dd>'+esc(f[5][i])+'</dd></div>').join('')+'</dl>'
@@ -545,20 +603,75 @@ function assess(g){
     if(sa)[...cr].forEach(c=>n[c]++);
     rows.push('<tr><th scope="row">'+(last>l.w?l.w+'–'+last:l.w)+'</th><td>'+esc(t)+'</td><td class="u">'+esc(uname(g,m.units[l.u]))+'</td>'+'ABCD'.split('').map(c=>'<td class="c">'+(cr.includes(c)?(sa?'<span class="sa-t" aria-label="criterion '+c+', summative">SA</span>':l.f?'<span class="fa-t" aria-label="criterion '+c+', formative">FA</span>':'<span aria-label="criterion '+c+'">●</span>'):'')+'</td>').join('')+'</tr>');
   });
-  const intro='Formative tasks (FA) give you feedback. Summative tasks (SA) get a mark from 0 to 8 with the '+RUB[g]+' rubrics. Together with your marks from the autumn, they give your grade in the June report. The boxes count the summative tasks this spring.';
-  return '<section class="band navyb" id="assess"><div class="in"><h2>Assessment</h2><p class="soft" style="max-width:52em">'+intro+'</p>'
+  const intro='All marked tasks this spring. SA is summative and FA formative. Summative tasks use the '+RUB[g]+' rubrics. The big numbers count the summative tasks per criterion.';
+  return '<section class="band navyb" id="assess"><div class="in"><h2>Assessment plan</h2><p class="soft" style="max-width:52em">'+intro+'</p>'
    +'<div class="counts">'+'ABCD'.split('').map(c=>'<div><b>'+c+' '+n[c]+'×</b><span>'+({A:'Knowing and understanding',B:'Inquiring and designing',C:'Processing and evaluating',D:'Reflecting on impacts'}[c])+'</span></div>').join('')+'</div>'
    +'<div class="scroll"><table class="asg stack"><thead><tr><th scope="col">Week</th><th scope="col">Task</th><th scope="col">Unit</th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th><th scope="col">D</th></tr></thead><tbody>'+rows.join('')+'</tbody></table></div></div></section>';
 }
 function grade(g){
   curG=g;
-  const gi=G.indexOf(g),days=[...new Set(TT[g])].map(d=>DAYS[d]);
-  main.innerHTML='<section class="band" style="padding-bottom:clamp(20px,3vw,40px)"><div class="in"><h1>'+g+'</h1><div class="gmeta"><span>Grade '+GR[g]+'</span><span>Spring semester 2027</span><span>4 lessons a week: '+(g==='MYP 2'?'two on Monday, Wednesday, Thursday':days.join(', '))+'</span></div>'
-   +'<div class="jump"><button data-go="u1">Units and week plan</button><button data-go="assess">Assessment</button><button data-go="lab">Lab report</button><a class="btn" href="library/#'+gid(g)+'">Library: all explanation pages</a></div>'+strip(g)+'</div></section>'
+  const gi=G.indexOf(g);
+  main.innerHTML='<section class="band" id="overview" style="padding-bottom:clamp(20px,3vw,40px)"><div class="in"><h1>'+g+'</h1><div class="gmeta"><span>Grade '+GR[g]+'</span><span>Spring semester 2027</span></div>'
+   +'<div class="jump"><button data-go="assess">Assessment plan</button><button data-go="lab">What goes in your lab report</button></div>'+strip(g)+vstrip(g)+'<div class="lp" id="lp" aria-live="polite"></div></div></section>'
+   +'<section class="band navyb fp" id="plan"><div class="in"><h2>Full planning <span aria-hidden="true">↓</span></h2><p class="soft">Every unit week by week, with the materials for each lesson.</p></div></section>'
    +M[g].units.map(u=>unitBand(g,u)).join('')+assess(g)
-   +'<section class="band lime" id="lab"><div class="in"><h2>Your lab report in '+g+'</h2><p style="max-width:52em">'+'Every lab report has the same seven parts. This is how deep we expect you to go in '+g+'. Hand in through Toddle.</p>'+stairs(REQI(gi))+'<div class="mat"><a class="btn" href="assets/worksheets/practical-worksheet-'+['myp1','myp2-3','myp4-5'][REQI(gi)]+'.pdf">Lab report worksheet to print (pdf)</a></div></div></section>';
-  const nx=CUR?M[g].ls.find(l=>l.w>=CUR):null;showL(nx?nx.n-1:0);
+   +'<section class="band lime" id="lab"><div class="in"><h2>Your lab report in '+g+'</h2><p style="max-width:52em">'+'Every lab report has the same seven parts. This is how deep we expect you to go in '+g+'. Hand in through Toddle.</p>'+stairs(REQI(gi))+'<div class="mat"><a class="btn" href="assets/worksheets/practical-worksheet-'+['myp1','myp2-3','myp4-5'][REQI(gi)]+'.pdf">Lab report worksheet to print (pdf)</a></div></div></section>'
+   +tocHTML(g);
+  const nx=M[g].ls.find(l=>lstate(l)!=='past')||M[g].ls[0];showL(nx.n-1);
 }
+
+/* "On this page" on wide screens: a tick per part and a shorter one per week of the full planning.
+   Without a pointer the tick at your place on the page sticks out; over the ticks the bulge follows the pointer, like a dock.
+   Names fade in as the pointer comes near; a click jumps there. */
+function tocHTML(g){
+  const m=M[g],it=[['overview','Overview'],['plan','Full planning']];
+  m.units.forEach(u=>{it.push(['u'+u.i,u.kind==='subj'?'Unit '+subjN(g,u):u.kind==='start'?u.t:'Project']);for(let w=u.w0;w<=u.w1;w++)if(!HOL[w])it.push(['u'+u.i+'w'+w,'Week '+w,1])});
+  it.push(['assess','Assessment plan'],['lab','Lab report']);
+  return '<nav class="toc" aria-label="On this page">'+it.map(([id,t,mi])=>'<button class="ti'+(mi?' mi':'')+'" data-go="'+id+'"'+(mi?' tabindex="-1" aria-hidden="true"':'')+'><i></i><span>'+esc(t)+'</span></button>').join('')+'</nav>';
+}
+const TMQ=matchMedia('(min-width:1100px)');
+let TOC=null,PX=-1e4,PY=-1e4;
+function tocInit(){
+  const el=document.querySelector('.toc');
+  TOC=el?{el,bs:[...el.children],raf:0}:null;
+  if(!TOC)return;
+  TOC.ts=TOC.bs.map(b=>document.getElementById(b.dataset.go));TOC.ii=TOC.bs.map(b=>b.firstChild);TOC.mi=TOC.bs.map(b=>b.classList.contains('mi'));
+  tocReq();
+}
+function tocReq(){if(TOC&&!TOC.raf)TOC.raf=requestAnimationFrame(tocDraw)}
+function tocDraw(){
+  const T=TOC;if(!T)return;T.raf=0;
+  if(!TMQ.matches)return;
+  const n=T.bs.length;
+  T.el.style.setProperty('--th',Math.max(8,Math.min(15,(innerHeight-140)/n)).toFixed(2)+'px');
+  /* your place: between the last part that passed a line at 30% of the screen and the next one */
+  const ref=innerHeight*.3,tops=T.ts.map(t=>t?t.getBoundingClientRect().top:1e9);
+  let c=0;for(let i=0;i<n;i++)if(tops[i]<=ref)c=i;
+  if(c<n-1&&tops[c]<=ref&&tops[c+1]>tops[c])c+=Math.min(1,(ref-tops[c])/(tops[c+1]-tops[c]));
+  if(scrollY+innerHeight>=document.documentElement.scrollHeight-2)c=n-1;
+  /* the pointer: over the ticks the bulge follows it; nearby, the names fade in */
+  const r=T.el.getBoundingClientRect(),th=r.height/n;
+  const mc=PX>=r.left-6&&PX<=r.left+62&&PY>=r.top&&PY<=r.bottom?Math.max(0,Math.min(n-1,(PY-r.top)/th-.5)):null;
+  const d=Math.hypot(Math.max(0,PX-r.left-48),Math.max(0,r.top-PY,PY-r.bottom)),o=Math.max(0,Math.min(1,1-(d-10)/120));
+  T.el.style.setProperty('--o',o.toFixed(3));T.el.style.setProperty('--dx',(-6*(1-o)).toFixed(1)+'px');
+  const p=mc==null?c:mc,f=mc==null?-1:Math.round(mc);
+  let on=-1;if(mc==null)for(let i=0;i<=Math.floor(c+1e-3)&&i<n;i++)if(!T.mi[i])on=i;
+  const dark=[...document.querySelectorAll('main .navyb,footer')].map(x=>x.getBoundingClientRect());
+  T.bs.forEach((b,i)=>{
+    const k=Math.exp(-((i-p)**2)/2.42),st=T.ii[i].style,y=r.top+(i+.5)*th;
+    st.width=((T.mi[i]?9:16)+20*k).toFixed(1)+'px';st.height=(2+2*k).toFixed(2)+'px';st.opacity=(.4+.6*k).toFixed(2);
+    b.classList.toggle('on',i===on);b.classList.toggle('f',i===f);
+    b.classList.toggle('dk',dark.some(q=>y>=q.top&&y<=q.bottom));
+  });
+}
+const setTopH=()=>document.documentElement.style.setProperty('--toph',document.querySelector('.top').offsetHeight+'px');
+addEventListener('scroll',tocReq,{passive:true});
+addEventListener('resize',()=>{setTopH();tocReq()});
+const ptr=e=>{PX=e.clientX;PY=e.clientY;tocReq()};
+addEventListener('pointermove',ptr,{passive:true});addEventListener('pointerdown',ptr,{passive:true});
+const away=()=>{PX=PY=-1e4;tocReq()};
+addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')away()});addEventListener('pointercancel',away);
+document.documentElement.addEventListener('mouseleave',away);
 
 /* router */
 const main=document.getElementById('main');
@@ -568,12 +681,15 @@ function route(){
   document.querySelectorAll('.nav a').forEach(a=>a.getAttribute('href')===(g?'#'+mm[1]:'#')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   document.title=g?g+' science':'Science MYP 1–5';
   window.scrollTo({top:0,behavior:'instant'});
+  setTopH();tocInit();
   if(g&&mm[2])openL(+mm[2]-1,true);
 }
 document.addEventListener('click',e=>{
   const go=e.target.closest('[data-go]');
   if(go){e.preventDefault();document.getElementById(go.dataset.go)?.scrollIntoView();return}
   const cb=e.target.closest('.cal .c[data-i]');if(cb){showL(+cb.dataset.i);return}
+  const vb=e.target.closest('.vc .c[data-i]');if(vb){openV(vb);return}
+  const mo=e.target.closest('[data-more]');if(mo){const on=mo.closest('.vc').classList.toggle('all');mo.textContent=(on?'Hide':'Show')+mo.dataset.more;return}
   const ob=e.target.closest('[data-open]');if(ob){openL(+ob.dataset.open,true);return}
   const lb=e.target.closest('.plan .lb');if(lb){if(lb.getAttribute('aria-expanded')){document.querySelectorAll('.plan tr.det').forEach(r=>r.remove());lb.closest('td').classList.remove('pick');lb.removeAttribute('aria-expanded')}else openL(+lb.dataset.l,false);return}
   const pl=e.target.closest('[data-plan]');if(pl){document.querySelectorAll('tr.flash').forEach(r=>r.classList.remove('flash'));const r=document.getElementById(pl.dataset.plan);if(r){r.classList.add('flash');r.scrollIntoView({block:'center'})}return}

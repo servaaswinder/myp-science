@@ -3,7 +3,7 @@ layout: material
 title: "Measuring: uncertainties"
 grade: MYP 4
 gid: myp4
-unit: Getting started
+unit: Introduction week
 why: "No measurement is exact. If you know how far off a result could be, you can tell whether two results really differ, and your conclusion depends on exactly that."
 photo: /assets/img/myp4/uncertainties-top.jpg
 photo_alt: "A gloved hand places a sample on a laboratory balance whose display reads 0.0141 g."

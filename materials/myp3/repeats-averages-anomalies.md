@@ -3,7 +3,7 @@ layout: material
 title: "Measuring: repeats, means and anomalies"
 grade: MYP 3
 gid: myp3
-unit: Getting started
+unit: Introduction week
 why: "Two results differ. Is that a real effect, or just chance? Repeats and a mean help you decide, in your own practicals and when you read claims in the news."
 photo: /assets/img/myp3/repeats-averages-anomalies-top.jpg
 photo_alt: "A long jumper lands in a sand pit, and sand sprays up around his legs."

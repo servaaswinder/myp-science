@@ -3,7 +3,7 @@ layout: material
 title: "Graphs: drawing a line graph"
 grade: MYP 1
 gid: myp1
-unit: Getting started
+unit: Introduction weeks
 why: "A table is a list of numbers. A graph shows the pattern in one look. After every practical you will draw one."
 ---
 

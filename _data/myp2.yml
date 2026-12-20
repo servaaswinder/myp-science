@@ -10,7 +10,7 @@
 grade: "MYP 2"
 units:
   - kind: start
-    title: "Getting started"
+    title: "Introduction week"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
     lessons:
       - {k: nos, t: "Investigating: fair tests and variables", ki: "materials/myp2/fair-tests-variables"}

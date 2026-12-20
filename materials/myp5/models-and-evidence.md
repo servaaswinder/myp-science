@@ -3,7 +3,7 @@ layout: material
 title: "Evidence: testing a model"
 grade: MYP 5
 gid: myp5
-unit: Getting started
+unit: Introduction week
 why: "Weather forecasts, climate projections and vaccine trials all rest on models. Knowing what a model can and cannot do lets you judge the claims built on it, in science and well beyond it."
 photo: /assets/img/myp5/models-and-evidence-top.jpg
 photo_alt: "A ball-and-stick model of a molecule on a black surface, with coloured plastic balls for atoms and white connectors for bonds."

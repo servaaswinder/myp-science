@@ -10,7 +10,7 @@
 grade: "MYP 1"
 units:
   - kind: start
-    title: "Getting started"
+    title: "Introduction weeks"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
     lessons:
       - {k: nos, t: "What is science? Lab safety", n: 2, ki: "materials/myp1/what-is-science-lab-safety"}

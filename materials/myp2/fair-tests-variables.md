@@ -3,7 +3,7 @@ layout: material
 title: "Investigating: fair tests and variables"
 grade: MYP 2
 gid: myp2
-unit: Getting started
+unit: Introduction week
 why: "Adverts say one shampoo works better than another. Only a fair test can show if that is true. This year you will plan fair tests yourself."
 photo: /assets/img/myp2/fair-tests-variables-top.jpg
 photo_alt: "Four young tomato plants in four identical black pots on a windowsill."

@@ -3,7 +3,7 @@ layout: material
 title: "Graphs: the line of best fit"
 grade: MYP 2
 gid: myp2
-unit: Getting started
+unit: Introduction week
 why: "In MYP 1 you drew your first line graphs. This year you use them. Every practical ends with a table, a graph and a sentence about the pattern."
 photo: /assets/img/myp2/tables-and-line-graphs-top.jpg
 photo_alt: "Water runs from a tap into a plastic measuring jug with a scale on the side."

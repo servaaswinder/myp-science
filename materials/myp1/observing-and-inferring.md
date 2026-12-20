@@ -3,7 +3,7 @@ layout: material
 title: "Evidence: observing and inferring"
 grade: MYP 1
 gid: myp1
-unit: Getting started
+unit: Introduction weeks
 why: "Doctors, detectives and scientists all work like this. First they look carefully. Only then do they guess what happened."
 ---
 

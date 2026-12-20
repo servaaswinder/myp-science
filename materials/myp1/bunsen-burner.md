@@ -3,7 +3,7 @@ layout: material
 title: "Using a Bunsen burner"
 grade: MYP 1
 gid: myp1
-unit: Getting started
+unit: Introduction weeks
 why: "Many practicals need heat. A Bunsen burner gives it. You must know how to light it, use it and turn it off safely."
 ---
 

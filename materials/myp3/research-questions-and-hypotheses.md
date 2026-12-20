@@ -3,7 +3,7 @@ layout: material
 title: "Investigating: research question and hypothesis"
 grade: MYP 3
 gid: myp3
-unit: Getting started
+unit: Introduction week
 why: "Every investigation starts with a question. A vague question gives results that answer nothing, so a sharp one saves you work. It is also the first thing criterion B looks at."
 photo: /assets/img/myp3/research-questions-and-hypotheses-top.jpg
 photo_alt: "A smartwatch on a wrist shows a heart rate of 82 beats per minute."

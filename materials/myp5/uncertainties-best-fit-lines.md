@@ -3,7 +3,7 @@ layout: material
 title: "Graphs: error bars and gradient"
 grade: MYP 5
 gid: myp5
-unit: Getting started
+unit: Introduction week
 why: "In the Diploma Programme, and in almost any scientific work after school, a result without an uncertainty is hardly a result at all. Here you show uncertainty on a graph and use it to judge a gradient."
 ---
 
