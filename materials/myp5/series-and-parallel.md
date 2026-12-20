@@ -58,6 +58,8 @@ Do not stop at 0.0417, because that number is 1/R and you still have to divide 1
 
 Work from the inside out and replace the parallel pair by its total first: 1/R = 1/6.0 + 1/3.0 = 0.50, so the pair counts as 2.0 Ω. The circuit is now a series circuit of 2.0 Ω and 2.0 Ω with a total of 4.0 Ω, so the battery current is 12 V ÷ 4.0 Ω = 3.0 A. Across R<sub>1</sub> the pd is 3.0 A × 2.0 Ω = 6.0 V, which leaves 6.0 V for the pair. In R<sub>3</sub> the current is then 6.0 V ÷ 3.0 Ω = 2.0 A, and in R<sub>2</sub> it is 1.0 A.
 
+It pays to predict before you calculate. Suppose R<sub>3</sub> is taken out of this circuit. The parallel part loses a path, so its resistance rises and the total resistance rises with it. The battery current therefore falls, and R<sub>1</sub> gets a smaller pd. More of the 12 V is left for R<sub>2</sub>, so its current rises, although nothing about R<sub>2</sub> itself has changed. The numbers agree: the total becomes 2.0 Ω + 6.0 Ω = 8.0 Ω and the current 1.5 A, which gives 3.0 V across R<sub>1</sub> and 9.0 V across R<sub>2</sub>. One change in a circuit shifts the currents and pds everywhere.
+
 ### Why a house is wired in parallel
 
 The sockets in a kitchen are connected in parallel to the supply of 230 V. Every appliance gets the full 230 V it is designed for, however many others are plugged in. Each one also has its own loop, so you can switch off the coffee machine while the fridge keeps running, whereas in series the appliances would have to share the 230 V, and unplugging one would switch off all the others.

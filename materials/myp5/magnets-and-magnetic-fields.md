@@ -34,11 +34,13 @@ A steel tin is not a magnet, so why does it jump towards one? Near a magnet, a p
 
 A screwdriver with a magnetic tip shows it well: the screw that hangs on the tip is a small magnet for as long as it touches, and it can even hold a second screw. Pull it off and most of its magnetism is gone. Soft iron gains and loses magnetism easily in the same way, whereas hard steel is more difficult to magnetise but then keeps its magnetism, so permanent magnets are made of it.
 
+A model explains both kinds of behaviour. Iron and steel consist of tiny regions called **domains**, and each domain is a small magnet. In a piece that is not magnetised the domains point in all directions, so their effects cancel. Near a magnet they line up, and together they turn the piece into a magnet. In soft iron the domains fall back as soon as the magnet is removed, whereas in steel they stay lined up. Dropping a magnet or heating it strongly mixes the domains up again, which is why it gets weaker.
+
 ### The magnetic field
 
 A magnet acts on a compass needle without touching it, and physicists describe this by saying that the space around the magnet contains a **magnetic field**: a region where a magnet or a magnetic material feels a force. A field is drawn with field lines, and three rules make such a drawing readable.
 
-1. The arrows show the way the north pole of a compass needle points. Outside a magnet that is away from the north pole and towards the south pole.
+1. The arrows show the way the north pole of a compass needle points. Outside a magnet that is away from the north pole and towards the south pole. Inside the magnet the lines run on from the south pole to the north pole, so every field line is a closed loop.
 2. Where the lines are closer together, the field is stronger.
 3. Field lines never cross, because a compass needle cannot point in two directions at one place.
 
@@ -75,6 +77,7 @@ Between two like poles the pattern is very different: the lines from the two mag
 3. A steel pin hangs by its head from the north pole of a magnet.
     1. State which pole is induced in the head of the pin, and which in its point.
     2. Explain why the pin is attracted just as well by the south pole of the magnet.
+    3. Pulled off the magnet, the pin still lifts a second pin, though weakly. After it has fallen on a stone floor several times, it lifts nothing. Explain both observations with domains.
 4. Describe how you use a plotting compass to draw one field line of a magnet.
 5. Two bar magnets lie in one line with their south poles facing each other, a few centimetres apart. Sketch the field lines around the two magnets, with arrows.
 
@@ -92,7 +95,7 @@ Between two like poles the pattern is very different: the lines from the two mag
 
 1. The iron nail and the nickel spatula. Copper, aluminium and plastic are not magnetic materials.
 2. a. They repel each other. b. They attract each other.
-3. a. The head becomes a south pole and the point a north pole. b. Near the south pole of the magnet the induced poles are the other way round: the head becomes a north pole. The nearest side is always the opposite pole, and unlike poles attract.
+3. a. The head becomes a south pole and the point a north pole. b. Near the south pole of the magnet the induced poles are the other way round: the head becomes a north pole. The nearest side is always the opposite pole, and unlike poles attract. c. The pin is made of steel, so part of its domains stay lined up when the magnet is gone, and the pin remains a weak magnet. Every knock on the floor shakes domains out of line, until they point in all directions again and their effects cancel.
 4. Place the compass next to the north pole and put a dot where the needle points. Move the compass so that the back of the needle is at that dot, and mark the new point. Go on until you reach the south pole. Join the dots with a smooth line and draw an arrow on it from north to south.
 5. See the drawing. All arrows point towards the south poles. The lines from one magnet do not cross over to the other but bend away, and no lines cross each other.
 

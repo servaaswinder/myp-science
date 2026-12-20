@@ -45,7 +45,7 @@ The name tempts many people to say “kilowatts per hour”. A kilowatt-hour is 
 
 ### What it costs
 
-You pay for energy, per kWh. A household in Norway pays roughly 1 krone for each kWh once the grid fee and taxes are included, although the price depends on the contract, the region and sometimes the hour of the day. A heat pump with a power of 0.90 kW that runs for 7.0 hours uses E = 0.90 kW × 7.0 h = 6.3 kWh. At 1.00 kr per kWh that costs 6.30 kr.
+You pay for energy, power × time, and not for power: a powerful appliance used for a few minutes can cost less than a weak one left on all day. A household in Norway pays roughly 1 krone for each kWh once the grid fee and taxes are included, although the price depends on the contract, the region and sometimes the hour of the day. A heat pump with a power of 0.90 kW that runs for 7.0 hours uses E = 0.90 kW × 7.0 h = 6.3 kWh. At 1.00 kr per kWh that costs 6.30 kr.
 
 ### Why the grid uses a high pd
 
