@@ -3,7 +3,7 @@ layout: material
 title: "What is science? Lab safety"
 grade: MYP 1
 gid: myp1
-unit: Getting started
+unit: Introduction weeks
 why: "Scientists answer questions with evidence, not with opinions. In the lab you will heat, mix and pour. So you need to know how to stay safe."
 photo: /assets/img/myp1/what-is-science-lab-safety-top.jpg
 photo_alt: "A small flame burns under a glass beaker of water that stands on a wire gauze on a tripod."

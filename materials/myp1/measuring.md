@@ -3,7 +3,7 @@ layout: material
 title: "Measuring: reading a scale"
 grade: MYP 1
 gid: myp1
-unit: Getting started
+unit: Introduction weeks
 why: "A nurse reads a thermometer and a cook reads a measuring jug. Read the scale wrong, and every result after that is wrong too."
 photo: /assets/img/myp1/measuring-top.jpg
 photo_alt: "Close-up of water in a glass measuring cylinder near the 60 mark. The water surface curves up where it touches the glass."

@@ -5,7 +5,7 @@
 grade: "MYP 5"
 units:
   - kind: start
-    title: "Getting started"
+    title: "Introduction week"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
     lessons:
       - {k: nos, t: "Evidence: testing a model", ki: "materials/myp5/models-and-evidence"}
