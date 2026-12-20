@@ -78,6 +78,7 @@ Many people say “I weigh 50 kg”. In science that is not right. The 50 kg is 
     1. Calculate the weight of the rover on Earth.
     2. Calculate the weight of the rover on Mars.
     3. Explain why the mass of the rover is the same on Earth and on Mars.
+8. Estimate which of these has a weight of about 1 N: a mosquito, an apple, a school bag or you. Explain your choice with weight = mass × 10.
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -89,5 +90,6 @@ Many people say “I weigh 50 kg”. In science that is not right. The 50 kg is 
 5. weight = mass × 10 = 12 × 10 = 120 N.
 6. mass = weight ÷ 10 = 4.5 ÷ 10 = 0.45 kg. That is 450 g.
 7. a. 900 × 10 = 9000 N. b. 900 × 3.7 = 3330 N. c. The mass is how much stuff the rover is made of. That does not change on the trip. Only the pull of gravity is smaller on Mars, so the weight is smaller.
+8. The apple. An apple has a mass of about 100 g, which is 0.1 kg. Its weight is 0.1 × 10 = 1 N. A mosquito weighs far less than 1 N. A school bag of 5 kg weighs about 50 N, and a student of 50 kg about 500 N.
 
 </details>

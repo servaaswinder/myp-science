@@ -74,6 +74,9 @@ A speed that you measure yourself is also an average. Measure over a long distan
     2. Calculate the speed of the car.
     3. Suggest why the three times are not the same.
 8. A dog runs at 15 m/s. A scooter rides at 45 km/h. Calculate which one is faster.
+9. A bus driver looks at a phone for 2 s. The bus drives at 90 km/h.
+    1. Calculate how far the bus drives in those 2 s.
+    2. Explain why looking away for “only 2 seconds” is dangerous.
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -86,5 +89,6 @@ A speed that you measure yourself is also an average. Measure over a long distan
 6. Her average speed is the whole distance divided by the whole time: 12 min is 0.2 h, so 3 ÷ 0.2 = 15 km/h. Her speed at one moment is different. At a red light it is 0 km/h. Down a hill it can be 25 km/h.
 7. a. (1.8 + 2.2 + 2.0) ÷ 3 = 2.0 s. b. speed = 2 m ÷ 2.0 s = 1 m/s. c. Tor does not press the stopwatch at exactly the right moment each time. The car may also not roll exactly the same way each time.
 8. Change one speed, so that both have the same unit. The dog: 15 × 3.6 = 54 km/h. That is more than 45 km/h, so the dog is faster. Or the scooter: 45 ÷ 3.6 = 12.5 m/s, less than 15 m/s.
+9. a. First change the speed into m/s: 90 ÷ 3.6 = 25 m/s. distance = speed × time = 25 m/s × 2 s = 50 m. b. For 50 m nobody looks at the road. That is about ten cars long. A child or a cyclist can come out in that time, and the driver does not see it.
 
 </details>

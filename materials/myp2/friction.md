@@ -37,6 +37,8 @@ Pull the sledge along a flat path at a steady speed, with a newton meter in the 
 
 A steady speed means that the [forces are balanced]({{ site.baseurl }}/materials/myp2/resultant-force). The pull forwards is as big as the friction backwards. So the friction is 5 N too.
 
+Watch the newton meter at the very start. Just before the sledge starts to move, the reading is a little higher. To get something sliding takes more force than to keep it sliding. So read the newton meter while the sledge slides at a steady speed.
+
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" font-size="16" fill="currentColor" role="img" aria-label="A box on a flat line, with a dot in the middle. From the dot one arrow points right: pull, 5 newtons. From the same dot an arrow of the same length points left: friction, 5 newtons. A dashed arrow above the box shows that it moves to the right at a steady speed." style="display:block;width:100%;max-width:460px;height:auto;margin:12px 0"><line x1="14" y1="105.0" x2="466" y2="105.0" stroke="currentColor" stroke-width="1.3"/><rect x="198.0" y="57.0" width="84" height="48" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="240.0" y1="81.0" x2="385.0" y2="81.0" stroke="currentColor" stroke-width="2.2"/><polygon points="390.0,81.0 381.7,77.5 381.7,84.5" fill="currentColor"/><text x="340.0" y="71.0" text-anchor="middle">pull 5 N</text><line x1="240.0" y1="81.0" x2="95.0" y2="81.0" stroke="currentColor" stroke-width="2.2"/><polygon points="90.0,81.0 98.3,84.5 98.3,77.5" fill="currentColor"/><text x="140.0" y="71.0" text-anchor="middle">friction 5 N</text><circle cx="240.0" cy="81.0" r="3.6"/><g stroke-dasharray="5 4"><line x1="210.0" y1="24" x2="265.0" y2="24.0" stroke="currentColor" stroke-width="1.4"/><polygon points="270.0,24 261.7,20.5 261.7,27.5" fill="currentColor"/></g><text x="240.0" y="17" text-anchor="middle">steady speed</text></svg><figcaption>At a steady speed the two arrows are equally long. The newton meter shows the pull, and so it shows the friction.</figcaption></figure>
 
 ### Useful or a problem?
@@ -85,6 +87,9 @@ Should cities ban them? A good answer uses evidence, and it also answers the oth
     1. Calculate the [average speed]({{ site.baseurl }}/materials/myp2/speed) of the stone.
     2. Explain why the stone slides so far before it stops.
 7. A school has a smooth floor in the corridor. When the floor is wet, some students slip. The school thinks about a rough floor. A rough floor gives more grip, but it is harder to clean and trolleys roll less easily on it. Suggest one argument for the rough floor and one against it. Then write your own advice. Answer the other side in it.
+8. Mia pulls a wooden block over a table at a steady speed. With its big flat side down, the newton meter reads 2.0 N. Then she turns the block on its narrow side, so less of it touches the table. Her friend predicts less friction, but the newton meter reads 2.0 N again.
+    1. Explain why the friction stays the same. Use what friction depends on.
+    2. Suggest what Mia can change to get more friction with the same block.
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -96,5 +101,6 @@ Should cities ban them? A good answer uses evidence, and it also answers the oth
 5. a. Useful: without friction your hand slips over the lid. b. A problem: the door is hard to move and it scratches the floor. c. Useful: the tyre must grip the road, and on a wet road you would like even more friction. d. A problem: you want to slide. To make the friction smaller: lift the door a little on its hinges so it no longer rubs, or polish the slide and wear smooth trousers.
 6. a. speed = distance ÷ time = 30 m ÷ 20 s = 1.5 m/s. b. Smooth stone on smooth ice gives very little friction. A small force changes the speed only slowly, so the stone keeps moving for a long time.
 7. For: more friction between shoes and floor, so fewer students slip and get hurt. Against: more friction for trolleys and for the cleaner’s mop too, so moving things and cleaning take more work. Advice, for example: “I would choose the rough floor. Cleaning gets harder, but a fall can hurt someone, and that is worse.” Or: “I would keep the smooth floor and put mats at the doors, because the floor is only slippery when it is wet.” Both are good, as long as you use evidence and answer the other side.
+8. a. Friction depends on the two surfaces and on how hard they press together. The block has the same weight on each side, so it presses just as hard on the table. The wood and the table are the same too. How much of the block touches the table hardly matters. b. Put a mass on top of the block, so it presses harder. Or pull it over a rougher surface, such as a carpet.
 
 </details>

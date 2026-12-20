@@ -98,6 +98,9 @@ No real plane fits the model perfectly. Air resistance grows with the speed, so 
 
     1. Explain whether the first 45 m fit the constant-acceleration model. Use the numbers.
     2. Further down the hill the cyclist stops gaining speed. Suggest why the model does not fit there.
+8. Kari ties four nuts to a string, at 10 cm, 20 cm, 30 cm and 40 cm from the bottom end. She holds the string up, with its bottom end just above a metal tray, and lets go. Each nut clinks when it hits the tray. Leave out air resistance.
+    1. Explain why the clinks come faster and faster, although the nuts are equally far apart.
+    2. Kari wants the clinks to come at equal time steps. The lowest nut stays at 10 cm. Determine where she must tie the other three nuts. Explain your answer.
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -109,5 +112,6 @@ No real plane fits the model perfectly. Air resistance grows with the speed, so 
 5. The friend used the final speed for the whole 6 s. The motorbike only had 24 m/s at the end, and before that it was slower. distance = ½ × 6 s × 24 m/s = 72 m. Or use the average speed: 12 m/s × 6 s = 72 m.
 6. She slides 36 m. The time is twice as long, so her final speed is twice as high and her average speed too. Twice the time at twice the average speed gives four times the distance: 4 × 9 m = 36 m.
 7. a. Yes, they fit. The times are close to 2 s, 4 s and 6 s. From 2 s to 4 s the time doubles and the distance becomes four times as big, from 5 m to 20 m. At three times the time the distance is nine times as big, 45 m. That is the pattern of the model. The small differences come from the stopwatch. b. For example: the air resistance grows as he gets faster, until he cannot gain more speed. Then his acceleration is no longer constant. A flatter part of the road is a good answer too.
+8. a. The string falls with a constant acceleration, so it gets faster all the time. The nuts higher up arrive later and faster, so they need less time for each next 10 cm. b. At 40 cm, 90 cm and 160 cm. The nuts must land at 1, 2, 3 and 4 times the time of the lowest nut. Twice the time gives four times the distance, three times the time gives nine times the distance and four times the time gives sixteen times the distance. So 10 cm, 4 × 10 = 40 cm, 9 × 10 = 90 cm and 16 × 10 = 160 cm.
 
 </details>

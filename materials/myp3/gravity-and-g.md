@@ -60,6 +60,8 @@ Distance makes the force weaker in a fixed pattern. A space traveller has a weig
 
 The Moon feels the pull of the Earth too, and it falls towards us all the time. But it also moves sideways so fast that it keeps missing the Earth: it is in **orbit**. A rocket, like the ones launched from Andøya in northern Norway, has to give its satellite that huge sideways speed.
 
+Astronauts in a space station float, and many people think that there is no gravity up there. There is. The station flies about 400 km above the ground, and there gravity still pulls with about 8.7 N on every kilogram, almost 90% of the pull on the ground. The astronauts float because they fall around the Earth together with their station. Nothing holds them up, so nothing presses against their feet, and they feel no weight.
+
 ## Check your understanding
 
 ### Basic
@@ -87,6 +89,10 @@ The Moon feels the pull of the Earth too, and it falls towards us all the time. 
 {:start="7"}
 7. You drop a book and a flat sheet of paper of the same size, side by side. The book lands first. Then you lay the sheet on top of the book and drop them again. Now they land together. Explain both results.
 8. A country has no weather satellite of its own. It buys satellite pictures from other countries for 20 million kroner a year. A satellite of its own would cost 300 million kroner and last about 10 years. It would send pictures of the coast every hour. The numbers are made up. Discuss whether this country should build the satellite. Give one argument for, one argument against and your own conclusion.
+9. A kitchen scale shows kilograms, but it really measures the force with which an object presses on it. It turns that force into kilograms with g = 9.8 N/kg. An astronaut takes the scale to the Moon, where g = 1.6 N/kg, and puts a bag of 1.0 kg of rice on it.
+    1. Calculate the force with which the bag presses on the scale on the Moon.
+    2. Calculate the mass that the scale shows.
+    3. A balance with two pans compares the bag with known masses. Explain why it still shows 1.0 kg on the Moon.
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -99,5 +105,6 @@ The Moon feels the pull of the Earth too, and it falls towards us all the time. 
 6. a. Twice as far gives a quarter: 2700 ÷ 4 = 675 N. Three times as far gives a ninth: 2700 ÷ 9 = 300 N. b. It does fall towards the Earth all the time. But it moves sideways so fast that the ground curves away below it just as quickly. So it falls around the Earth.
 7. Side by side: the air resistance on the sheet is about the same as on the book, because their area is the same. But the weight of the sheet is tiny, so the forces on it are balanced at a very low speed. The book is far from its terminal speed and keeps speeding up. On top of the book: the book pushes the air out of the way, so there is almost no air resistance on the sheet. Without air resistance the sheet falls with the same acceleration as the book.
 8. For, for example: the country gets pictures of its own coast every hour, so storm warnings come earlier, and it does not depend on other countries. Against: 300 million for 10 years is 30 million a year, more than the 20 million it pays now, and a launch can fail. A good conclusion picks a side, uses the numbers and answers the other side. For example: “I would build it. It costs 10 million a year more, but earlier storm warnings can save lives at sea.”
+9. a. weight = mass × g = 1.0 kg × 1.6 N/kg = 1.6 N. b. The scale divides by 9.8 N/kg: 1.6 ÷ 9.8 = 0.16 kg. That is wrong: the mass of the rice is still 1.0 kg. c. On the Moon gravity pulls less hard on the rice, but just as much less on the known masses in the other pan. The pans are level when the masses are equal, wherever you are.
 
 </details>
