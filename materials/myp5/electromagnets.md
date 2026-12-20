@@ -41,7 +41,7 @@ The right hand finds the poles as well: curl your fingers the way the current go
 
 ### Making it stronger
 
-A coil with a current is an **electromagnet**. Three changes make it stronger: a larger current, more turns on the coil, and an iron core inside it. The core helps because the field of the coil [induces magnetism]({{ site.baseurl }}/materials/myp5/magnets-and-magnetic-fields#induced-magnetism) in the iron, and the field of the iron adds to that of the coil. Soft iron loses this magnetism as soon as the current stops, and that gives an electromagnet its great advantage over a permanent magnet: you can switch it off.
+A coil with a current is an **electromagnet**. Three changes make it stronger: a larger current, more turns on the coil, and an iron core inside it. The core helps because the field of the coil [induces magnetism]({{ site.baseurl }}/materials/myp5/magnets-and-magnetic-fields#induced-magnetism) in the iron, and the field of the iron adds to that of the coil. Soft iron loses this magnetism as soon as the current stops, and that gives an electromagnet its great advantage over a permanent magnet: you can switch it off. A core of hard steel would stay magnetised, and the electromagnet would not let go.
 
 In many schools an electromagnet on the wall holds each fire door open. When the alarm cuts the current, the magnet lets go and the door swings shut. A **relay** is a switch that is worked by an electromagnet. A small current in its coil pulls an iron arm that closes the contacts of a second circuit, and that circuit can carry a much larger current. This is how the electronics in a washing machine switch its heating element on and off.
 

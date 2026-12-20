@@ -67,7 +67,7 @@ Take a factory that needs 6.6 MW. The energy comes from the grid through a line 
 
 The steps are the same in both columns. First P = VI for the whole supply gives the current. Then V = IR gives the pd across the line itself, which is only a small part of the pd of the supply. Finally P = VI, with that small pd, gives the power that the line turns into heat.
 
-At 132 kV the pd is 4 times higher, so the current is 4 times smaller. The pd across the line is then 4 times smaller too, and the loss is 16 times smaller. That is why the main grid in Norway works at 300 kV to 420 kV. Close to the towns the pd is lowered in steps, down to 230 V in a home, because a high pd is far too dangerous to bring indoors.
+At 132 kV the pd is 4 times higher, so the current is 4 times smaller. The pd across the line is then 4 times smaller too, and the loss is 16 times smaller. That is why the main grid in Norway works at 300 kV to 420 kV. Close to the towns the pd is lowered in steps, down to 230 V in a home, because a high pd is far too dangerous to bring indoors. Even so, the grid is not free of losses: between the power station and the socket several percent of the energy is lost as heat, and most of that in the local lines, where the pd is lower.
 
 A frequent mistake is to put the 33 kV of the supply into V = IR for the line. That pd is shared by the line and the factory behind it, as in any [series circuit]({{ site.baseurl }}/materials/myp5/circuits-and-meters#series-one-loop), so only the 600 V belongs to the line.
 

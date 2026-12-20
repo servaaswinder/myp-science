@@ -29,6 +29,8 @@ A compass needle is a small magnet, and anywhere on Earth it turns to line up wi
 
 The poles in the drawing may surprise you. The north pole of a compass needle is pulled towards the Arctic, and unlike poles attract. The magnetic pole in the Arctic must therefore be a south pole. People still call it the “north magnetic pole”, because it is the pole in the north.
 
+The field lines do not run level with the ground either. In Norway they point steeply downwards, so a compass needle that is free to tilt dips towards the ground.
+
 The bar magnet is only a model. The inside of the Earth is far too hot for a permanent magnet. The field comes from liquid iron that flows around in the outer core, and it changes slowly: the north magnetic pole moves tens of kilometres every year.
 
 ### Declination
