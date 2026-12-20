@@ -74,6 +74,7 @@ How fast does the walker go in the last part? Read two points on that line. At 6
 
 {:start="6"}
 6. A tram starts from 0 m/s and reaches 15 m/s in 10 s. Then it drives at 15 m/s for 60 s. Calculate its acceleration in the first part. Calculate the distance it drives in the second part.
+7. Ida cycles 12 km to her grandmother at 24 km/h. She cycles the same 12 km back at 12 km/h, into the wind. Her friend says: “Her average speed is (24 + 12) ÷ 2 = 18 km/h.” Calculate the real average speed. Explain why it is less than 18 km/h.
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -84,5 +85,6 @@ How fast does the walker go in the last part? Read two points on that line. At 6
 4. Total distance = 3 km + 3 km = 6 km. Total time = 40 + 20 + 60 = 120 min = 2 h. Average speed = 6 km ÷ 2 h = 3 km/h. The time in the shop counts too.
 5. The line is flat from 30 min to 60 min, so the walker rests for 30 minutes. Total distance = 6 km. Total time = 120 min = 2 h. Average speed = 6 km ÷ 2 h = 3 km/h.
 6. First part: the change in speed is 15 m/s in 10 s. Acceleration = 15 m/s ÷ 10 s = 1.5 m/s². Second part: distance = speed × time = 15 m/s × 60 s = 900 m.
+7. There: 12 km ÷ 24 km/h = 0.5 h. Back: 12 km ÷ 12 km/h = 1 h. Total distance = 24 km, total time = 1.5 h. Average speed = 24 km ÷ 1.5 h = 16 km/h. It is less than 18 km/h because Ida rides twice as long at the slow speed. The two speeds do not count equally.
 
 </details>

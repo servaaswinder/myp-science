@@ -59,7 +59,7 @@ In the 1950s and 1960s, ships mapped the ocean floor. They found a long chain of
 
 ### What moves the plates?
 
-Heat from deep inside the Earth keeps the mantle moving, very slowly. Hot rock rises and cooler rock sinks. Where an old, cold plate sinks into the mantle, it pulls the rest of the plate along.
+Heat from deep inside the Earth keeps the mantle moving, very slowly. Hot rock rises and cooler rock sinks. Why? Rock takes up a little more space when it is hot, so it is lighter for its size. It rises, like warm water in a pan on the stove. Where an old, cold plate sinks into the mantle, it pulls the rest of the plate along.
 
 ### Where plates meet
 

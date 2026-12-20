@@ -73,6 +73,10 @@ Look at the lines of A and C. The line of C is steeper, so the speed changes mor
 {:start="6"}
 6. Car A goes from 0 to 20 m/s in 5 s. Car B goes from 10 m/s to 25 m/s in 5 s. A friend says: “Car B has the bigger acceleration, because it is faster at the end.” Explain why your friend is wrong.
 7. A motorbike starts from 0 m/s with an acceleration of 2 m/s². Calculate how long it takes to reach 30 m/s.
+8. A scooter speeds up from 0 to 10 km/h in 4 s. A car on the motorway speeds up from 80 to 90 km/h in 4 s. Explain which one has the bigger acceleration.
+9. Two cars come out of a tunnel side by side. Car A drives at a steady 20 m/s. Car B drives at 15 m/s, but it speeds up with an acceleration of 2 m/s².
+    1. Identify the car that pulls ahead just after the tunnel. Explain your answer.
+    2. Calculate the speed of car B 5 s after the tunnel. State which car is faster then.
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -84,5 +88,7 @@ Look at the lines of A and C. The line of C is steeper, so the speed changes mor
 5. Distance = speed × time = 6 m/s × 20 s = 120 m. Her acceleration is 0 m/s², because her speed does not change.
 6. Acceleration is about the change in speed, not about the speed at the end. Car A gains 20 m/s in 5 s: 20 ÷ 5 = 4 m/s². Car B gains 25 − 10 = 15 m/s in 5 s: 15 ÷ 5 = 3 m/s². So car A has the bigger acceleration.
 7. The motorbike gains 2 m/s every second. It has to gain 30 m/s. Time = 30 m/s ÷ 2 m/s² = 15 s.
+8. They have the same acceleration. Both gain 10 km/h in 4 s. The car is much faster, but acceleration is about the change in speed, not about the speed itself.
+9. a. Car A. Right after the tunnel car A is faster, 20 m/s against 15 m/s. Car B has the bigger acceleration, but a big acceleration does not mean a high speed. b. 15 m/s + 5 × 2 m/s = 25 m/s. Now car B is faster than car A.
 
 </details>

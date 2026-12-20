@@ -103,6 +103,13 @@ The six types are a way of sorting, not a law. Carbon burning in oxygen is a com
 
 {:start="8"}
 8. A dry log of 2.0 kg burns in a fireplace. Only 50 g of ash is left. Jonas says: “Almost all the matter of the log has been destroyed.” Explain what really happened to the atoms of the log.
+9. A student tests three metals: zinc, copper and an unknown metal X.
+    - Zinc in copper(II) sulfate solution: a red-brown layer of copper forms on the zinc.
+    - Copper in a solution of a salt of X: nothing happens.
+    - Zinc in a solution of a salt of X: a layer of X forms on the zinc.
+
+    1. Rank the three metals from most reactive to least reactive. Explain each step.
+    2. Predict what happens when you put X in copper(II) sulfate solution.
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -115,5 +122,6 @@ The six types are a way of sorting, not a law. Carbon burning in oxygen is a com
 6. Copper is more reactive than silver. So copper can push silver out of its compound, but silver cannot push copper out. A displacement only works when the element on its own is the more reactive one.
 7. The gas gets too little oxygen, so the combustion is incomplete. The black layer is soot, carbon that did not burn. Carbon monoxide forms as well. It is poisonous and has no colour or smell, so nobody notices it in time.
 8. Nothing was destroyed. Wood contains carbon and hydrogen atoms. In the fire they reacted with oxygen from the air and formed carbon dioxide and water vapour, two gases that went up the chimney. The ash is the small part of the log that does not burn.
+9. a. Zinc, then X, then copper. Zinc pushes copper out, so zinc is more reactive than copper. Zinc also pushes X out, so zinc is more reactive than X. Copper does not push X out, so X is more reactive than copper. b. X is more reactive than copper, so it displaces the copper: a red-brown layer of copper forms on X.
 
 </details>

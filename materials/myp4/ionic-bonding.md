@@ -68,6 +68,8 @@ In a solid ionic compound the ions are stacked in a regular pattern that is call
 
 The lattice has no separate molecules, so the formula KCl only says that there is one potassium ion for every chloride ion.
 
+Why do ions form at all? Many people say that atoms “want” a full outer shell, but an atom does not want anything. Pulling the electron off a lithium atom even costs energy, although it is the easiest electron to remove, and the fluorine atom gives back less than that when it takes the electron. The energy comes back, with a lot extra, when the positive and negative ions attract each other in the lattice. So the attraction makes the compound stable. The full shells tell you which charge each ion gets.
+
 Ionic bonds are strong and act in every direction, so it takes a lot of energy to pull the ions apart, and potassium chloride only melts at 770 °C. The solid does not conduct electricity, although it is full of charged particles, because the ions cannot leave their places. When the compound is molten or dissolved in water, the ions are free to move and they carry the current.
 
 ## Check your understanding
@@ -95,6 +97,7 @@ Ionic bonds are strong and act in every direction, so it takes a lot of energy t
 
 {:start="8"}
 8. Potassium bromide melts at 734 °C and calcium sulfide at about 2500 °C. Both have the same kind of lattice. Suggest why the melting point of calcium sulfide is so much higher.
+9. Evaluate this statement: “Sodium gives its outer electron to chlorine because it wants a full outer shell.”
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -107,5 +110,6 @@ Ionic bonds are strong and act in every direction, so it takes a lot of energy t
 6. a. Copper(II) bromide: two Br<sup>−</sup> give 2−, so the copper ion is 2+. Iron(III) sulfide: three S<sup>2−</sup> give 6−, so two iron ions give 6+, which is 3+ each. b. PbO: Pb<sup>2+</sup> and O<sup>2−</sup>. FeF<sub>2</sub>: Fe<sup>2+</sup> and two F<sup>−</sup>.
 7. In the solid the lamp stays off: the ions are held in the lattice and cannot move. In the solution the lamp lights: the ions are free to move through the water and carry the current.
 8. In potassium bromide the ions have a single charge, K<sup>+</sup> and Br<sup>−</sup>. In calcium sulfide both ions have a double charge, Ca<sup>2+</sup> and S<sup>2−</sup>. Ions with a larger charge attract each other more strongly, so more energy is needed to pull them apart.
+9. Part of it is right. After the reaction both ions have a full outer shell, and that rule tells you their charges: Na<sup>+</sup> and Cl<sup>−</sup>. The reason is wrong. An atom does not want anything, and taking the electron away from sodium costs energy. Sodium chloride forms because the Na<sup>+</sup> and Cl<sup>−</sup> ions attract each other strongly in the lattice, and that gives back far more energy than the electron transfer cost.
 
 </details>

@@ -12,7 +12,7 @@ why: "A curling stone glides on and on, but a scooter stops when you stop kickin
 <div class="key" markdown="1">
 A force is needed to change a motion, not to keep it going.
 
-**Friction** and **air resistance** act against the motion. You still need friction to start, to stop and to turn.
+**Friction** acts against sliding between two surfaces, and **air resistance** acts against the motion through the air. You need friction to start, to stop and to turn.
 
 Air resistance grows with the speed and with the area facing the air. When it equals the weight, a falling object keeps a steady speed: its **terminal speed**.
 </div>
@@ -31,7 +31,7 @@ On a scooter you have to keep kicking, and that seems to prove Aristotle right. 
 
 ### Friction: in the way, and needed
 
-**Friction** acts between two surfaces that rub, against the motion. Still, you cannot ride a bike without it. The tyres have to grip the road when you start and when you brake, and in a bend the road has to push them sideways. On a patch of ice all three fail: the wheel spins, the brakes do nothing, and the bike goes straight on while you steer.
+**Friction** acts between two surfaces, against sliding. Mostly that means against the motion: a sledge slides forwards, and friction holds it back. But friction can also help you forwards. When you start to walk, your shoe pushes backwards on the ground. Friction stops the shoe from sliding back, and so the ground pushes you forwards. You cannot ride a bike without friction either. The tyres have to grip the road when you start and when you brake, and in a bend the road has to push them sideways. On a patch of ice all three fail: the wheel spins, the brakes do nothing, and the bike goes straight on while you steer.
 
 ### Air resistance
 
@@ -94,18 +94,20 @@ One question is still open. Air resistance grows with the speed, but how fast? D
     1. Identify the part of the fall that fits the constant-acceleration model. Justify your answer with numbers from the table.
     2. Identify the part that fits the steady-speed model. State the terminal speed of the ball.
     3. Use the [steady-speed model]({{ site.baseurl }}/materials/myp3/steady-speed-model) to calculate how far the ball falls between 8 s and 10 s.
-8. You throw a ball straight up. Lars looks at the ball just after it has left your hand and says: “There must still be a force upwards on it, because it moves upwards.” Explain why Lars is wrong.
+8. You throw a ball straight up.
+    1. Lars looks at the ball just after it has left your hand and says: “There must still be a force upwards on it, because it moves upwards.” Explain why Lars is wrong.
+    2. State the speed of the ball at its highest point. State the resultant force on the ball at that moment, and explain why the ball does not stay up there.
 
 <details markdown="1">
 <summary>Answers</summary>
 
 1. The speed stays the same. A force is only needed to change a motion.
-2. To the right. Friction acts against the motion, and the sledge moves to the left.
+2. To the right. Friction acts against the sliding, and the sledge slides to the left.
 3. The speed of the object, and the area that faces the air.
 4. The layer of air keeps the puck off the table, so there is almost no friction. With almost no force against its motion, almost nothing changes its speed.
 5. At the start she pushes her foot backwards against the track. The spikes dig in, so there is a lot of friction and her foot does not slide. The track can then push her forwards with a large force. Without that friction her foot would slip backwards, as it does on ice.
 6. a. 2.0 N − 0.5 N = 1.5 N, downwards. b. The stone speeds up, because the resultant force points in the direction of its motion. It speeds up less quickly than at the start, when the resultant force was 2.0 N. c. The resultant force is 2.0 N − 2.0 N = 0 N. Nothing changes the motion, so the stone keeps falling at a steady speed. This is its terminal speed.
 7. a. The first 0.6 s. The speed grows by almost the same amount in every 0.2 s: 2.0, then 1.9, then 1.8 m/s. Air resistance is still very small there. b. From 8 s on. The speed stays 22.0 m/s, so that is the terminal speed. c. distance = speed × time = 22.0 m/s × 2 s = 44 m.
-8. After the ball has left your hand, nothing pushes it up any more. The only forces are its weight and a little air resistance, and both point down. That is why the ball slows down on its way up. It moves upwards because it still has speed. A force is needed to change a motion, not to keep it going.
+8. a. After the ball has left your hand, nothing pushes it up any more. The only forces are its weight and a little air resistance, and both point down. That is why the ball slows down on its way up. It moves upwards because it still has speed. A force is needed to change a motion, not to keep it going. b. At the highest point the speed is 0 m/s, for a moment. The resultant force is not 0 N: the weight still pulls the ball down, and there is no air resistance when it does not move. So its speed keeps changing, and the ball falls back. Many people think that everything is 0 at the top, but only the speed is.
 
 </details>
