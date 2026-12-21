@@ -1,4 +1,5 @@
 # MYP 2: units and lessons in teaching order.
+# A unit (also the introduction unit) can have learner_profile = a list of {name: attribute, text: what you do}. A summative lesson can have soi_link = how the task links to the statement of inquiry.
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
 # f = formative / summative (only for assessed work), ki = link to the lesson's explanation page (Key ideas and practice),
@@ -12,6 +13,19 @@ units:
   - kind: start
     title: "Introduction week"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
+    key_concept: "Relationships"
+    related_concepts: "Evidence, patterns"
+    global_context: "Identities and relationships"
+    exploration: "How a fair test lets you check the claims in adverts for things you use every day."
+    soi: "A fair test changes one thing at a time. Only then does the pattern in the results show a real relationship."
+    questions:
+      factual: "What are the independent, dependent and control variables?"
+      conceptual: "Why do you change only one variable at a time?"
+      debatable: "Should adverts only be allowed to make claims that a fair test has shown?"
+    atl: "Self-management: plan the steps of a fair test before you measure."
+    learner_profile:
+      - {name: "Thinkers", text: "You plan a fair test and decide what to keep the same."}
+      - {name: "Principled", text: "You keep a test fair and report what you really found."}
     lessons:
       - {k: nos, t: "Investigating: fair tests and variables", ki: "materials/myp2/fair-tests-variables"}
       - {k: nos, t: "Graphs: the line of best fit", ki: "materials/myp2/tables-and-line-graphs"}
@@ -29,6 +43,9 @@ units:
       conceptual: "Why does something only speed up or slow down when the forces on it are not balanced?"
       debatable: "Should winter tyres with metal studs be banned in Norwegian cities?"
     atl: "Communication: read and draw graphs that show how something moves."
+    learner_profile:
+      - {name: "Communicators", text: "You describe a motion in words, in numbers and in graphs, and read graphs drawn by others."}
+      - {name: "Reflective", text: "You use the status sheet and the test review to see what you can do and what to practise next."}
     sheet: "assets/worksheets/myp2/motion-and-forces-2-status-sheet.pdf"
     lessons:
       - {k: sec, t: "1.1 Speed", n: 2, ki: "materials/myp2/speed"}
@@ -44,7 +61,7 @@ units:
       - {k: sec, t: "1.8 Forces and motion", n: 2, ki: "materials/myp2/forces-and-motion"}
       - {k: buf, t: "Buffer: catch-up or extra practice", n: 2}
       - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."]}
-      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp2/practice-test-motion-and-forces-2-end-of-unit.pdf"}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp2/practice-test-motion-and-forces-2-end-of-unit.pdf", soi_link: "You explain grip and sliding with forces (friction, resultant force, unbalanced forces) and use that to judge whether studded tyres should be banned."}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Biology"

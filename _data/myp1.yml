@@ -1,4 +1,5 @@
 # MYP 1: units and lessons in teaching order.
+# A unit (also the introduction unit) can have learner_profile = a list of {name: attribute, text: what you do}. A summative lesson can have soi_link = how the task links to the statement of inquiry.
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
 # f = formative / summative (only for assessed work), ki = link to the lesson's explanation page (Key ideas and practice),
@@ -12,6 +13,19 @@ units:
   - kind: start
     title: "Introduction weeks"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
+    key_concept: "Relationships"
+    related_concepts: "Evidence, patterns"
+    global_context: "Scientific and technical innovation"
+    exploration: "How scientists find answers with careful, safe measurements."
+    soi: "Scientists answer questions with evidence that they collect carefully and safely. A graph shows the pattern in that evidence."
+    questions:
+      factual: "What is the difference between an observation and an inference?"
+      conceptual: "How does a graph show a pattern in your results?"
+      debatable: "Should students be allowed to do dangerous experiments at school?"
+    atl: "Social: work safely together and share the tasks in a practical."
+    learner_profile:
+      - {name: "Principled", text: "You follow the lab rules and write down what you really measured."}
+      - {name: "Communicators", text: "You show your results in a table and a line graph."}
     lessons:
       - {k: nos, t: "What is science? Lab safety", n: 2, ki: "materials/myp1/what-is-science-lab-safety"}
       - {k: nos, t: "Evidence: observing and inferring", ki: "materials/myp1/observing-and-inferring"}
@@ -34,6 +48,9 @@ units:
       conceptual: "How can a rock tell us how it was formed?"
       debatable: "Should the people of Hellesylt move away because of Åkneset?"
     atl: "Thinking: look closely at a rock and use what you see as evidence."
+    learner_profile:
+      - {name: "Inquirers", text: "You ask how a rock was formed and test rocks to find out."}
+      - {name: "Thinkers", text: "You use what you see in a rock or a landscape as evidence for a claim."}
     lessons:
       - {k: sec, t: "1.1 Recap: the Earth’s layers, igneous and sedimentary rocks", ki: "materials/myp1/earth-layers-igneous-sedimentary", skills: ["materials/myp1/testing-rocks"]}
       - {k: sec, t: "1.2 Metamorphic rocks", n: 2, ki: "materials/myp1/metamorphic-rocks", skills: ["materials/myp1/testing-rocks"]}
@@ -44,7 +61,7 @@ units:
       - {k: sec, t: "1.5 Volcanoes and earthquakes", n: 2, ki: "materials/myp1/volcanoes-and-earthquakes"}
       - {k: sec, t: "1.6 Glaciers and fjords in Norway", n: 2, ki: "materials/myp1/glaciers-and-fjords", skills: ["materials/myp1/claim-and-evidence"]}
       - {k: buf, t: "Buffer: catch-up or extra practice", n: 2}
-      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp1/practice-test-earth-and-rocks-1-end-of-unit.pdf"}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp1/practice-test-earth-and-rocks-1-end-of-unit.pdf", soi_link: "You use rocks and landscapes as evidence of change. You decide how a rock was formed, link volcanoes and earthquakes to moving plates, explain how ice made a fjord and judge the risk of a rockslide."}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Physics"
