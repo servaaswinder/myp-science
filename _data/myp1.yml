@@ -67,7 +67,7 @@ units:
   - kind: subj
     subject: "Physics"
     title: "Mechanics: speed and forces"
-    status: prov
+    status: approved
     key_concept: "Relationships"
     related_concepts: "Movement, evidence"
     global_context: "Identities and relationships"
