@@ -57,35 +57,42 @@ units:
   - kind: subj
     subject: "Chemistry"
     title: "Matter: bonding, solutions and acids"
-    status: prov
+    status: approved
     key_concept: "Relationships"
-    related_concepts: "Form, function"
+    related_concepts: "Form, interaction"
     global_context: "Globalization and sustainability"
     exploration: "What happens to cleaning products after they go down the drain, and how we can use less of them."
-    soi: "The bonds between atoms explain why substances behave so differently in water."
+    soi: "The way atoms are bonded decides how a substance behaves in water, and so what happens to the cleaning products we wash down the drain."
     questions:
       factual: "What does the pH of a solution tell you?"
       conceptual: "Why does salt dissolve in water while oil does not?"
       debatable: "Should our school switch to greener cleaning products, even if they cost more?"
-    atl: "Social: share the tasks in your group and check the measurements of the others during the practical."
+    atl: "Social: share the tasks with your partner and check each other’s measurements during the practical."
+    learner_profile:
+      - {name: "Knowledgeable", text: "You use what you know about bonds to explain what you see happen in water."}
+      - {name: "Caring", text: "You think about what the cleaning products we use do to the water after they go down the drain."}
+    data: "assets/worksheets/data-sheet-chemistry.pdf"
+    sheet: "assets/worksheets/myp3/bonding-solutions-acids-status-sheet.pdf"
     lessons:
-      - {k: sec, t: "2.1 Periodic table, valence electrons and ions", n: 2}
-      - {k: sec, t: "2.2 Ionic bonding", n: 2}
-      - {k: sec, t: "2.3 Covalent bonding and Lewis structures", n: 2}
-      - {k: sec, t: "2.4 Alloys and forming compounds", n: 2}
+      - {k: sec, t: "2.1 Valence electrons and ions", n: 2, ki: "materials/myp3/valence-electrons-and-ions"}
+      - {k: sec, t: "2.2 Ionic bonding", n: 2, ki: "materials/myp3/ionic-bonding"}
+      - {k: sec, t: "2.3 Covalent bonding and Lewis structures", n: 2, ki: "materials/myp3/covalent-bonding"}
+      - {k: sec, t: "2.4 Alloys", ki: "materials/myp3/alloys"}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."], doc: "assets/worksheets/myp3/practice-test-bonding-solutions-acids-mid-unit.pdf"}
+      - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."], doc: "assets/worksheets/myp3/practice-test-bonding-solutions-acids-mid-unit.pdf"}
+      - {k: sec, t: "2.5 Solutions, solubility and saturation", n: 2, ki: "materials/myp3/solutions-and-solubility", parts: ["", "First 20 minutes: you get your mid-unit test back."]}
+      - {k: prac, t: "Semi-open practical: How does temperature affect the solubility of a salt?", n: 4, f: "summative", skills: ["materials/myp3/research-questions-and-hypotheses", "materials/myp3/repeats-averages-anomalies"], parts: ["Practice: plan an investigation for a different question, with variables and a hypothesis", "Assessed: write your own plan (criterion B). Your teacher reads it before you measure.", "Assessed: do the practical in pairs and collect your data", "Assessed: process your data and write your report in class (criterion C)"], doc: "assets/worksheets/myp3/solubility-practical.pdf"}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: test, t: "Mid-unit test", f: "formative"}
+      - {k: sec, t: "2.6 Water, hydrogen bonds and surface tension", n: 2, ki: "materials/myp3/water-and-hydrogen-bonds"}
+      - {k: sec, t: "2.7 Acids, bases, pH and indicators", n: 2, ki: "materials/myp3/acids-bases-ph"}
+      - {k: sec, t: "2.8 Strong or concentrated? Household acids and bases", n: 2, ki: "materials/myp3/strong-or-concentrated"}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."], doc: "assets/worksheets/myp3/practice-test-bonding-solutions-acids-end-of-unit.pdf"}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp3/practice-test-bonding-solutions-acids-end-of-unit.pdf", soi_link: "You use how atoms are bonded to explain how substances behave in water: why a salt dissolves and oil does not, what the pH of a solution tells you and why a strong acid is not the same as a concentrated one."}
+      - {k: d, t: "Criterion D task: Down the drain: should our school switch to greener cleaning products?", f: "summative", parts: ["You get the task, look at the rubric and start your research. Go on at home."], doc: "assets/worksheets/myp3/d-task-down-the-drain.pdf", soi_link: "You use what you know about acids, bases and how substances behave in water to judge what cleaning products do after they go down the drain, and weigh that against cost."}
       - {k: rev, t: "Test review and feedback"}
-      - {k: sec, t: "2.5 Solutions, solubility and saturation", n: 2}
+      - {k: d, t: "Criterion D task: Down the drain: should our school switch to greener cleaning products?", f: "summative", parts: ["You write your answer alone in class, with your sources."], doc: "assets/worksheets/myp3/d-task-down-the-drain.pdf"}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: prac, t: "Semi-open practical: How does temperature affect the solubility of a salt?", n: 4, f: "summative", skills: ["materials/myp3/research-questions-and-hypotheses", "materials/myp3/repeats-averages-anomalies"], parts: ["Practice: plan an investigation for a different question, with variables and a hypothesis", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
-      - {k: sec, t: "2.6 Water, hydrogen bonds and surface tension", n: 2}
-      - {k: sec, t: "2.7 Acids, bases, pH and indicators", n: 2}
-      - {k: sec, t: "2.8 Strong or concentrated? Household acids and bases", n: 2}
-      - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: test, t: "End-of-unit test", f: "summative"}
-      - {k: rev, t: "Test review and feedback"}
-      - {k: d, t: "Criterion D task: Down the drain: should our school switch to greener cleaning products?", n: 2, f: "summative"}
   - kind: subj
     subject: "Biology"
     title: "Human Body: digestion, breathing and circulation"

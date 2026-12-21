@@ -78,21 +78,33 @@ units:
       conceptual: "How does the immune system find and kill a pathogen?"
       debatable: "Should antibiotics be harder to get?"
     atl: "Research: compare health information from different websites and decide which one you can trust."
+    sheet: "assets/worksheets/myp2/microbes-and-disease-status-sheet.pdf"
+    learner_profile:
+      - {name: "Inquirers", text: "You plan your own test of hand washing and find out what really removes microbes."}
+      - {name: "Caring", text: "You see how washing your hands, vaccines and careful use of antibiotics protect other people too."}
     lessons:
-      - {k: sec, t: "2.1 Pathogens: fungi, bacteria and viruses", n: 2}
-      - {k: sec, t: "2.2 Comparing and drawing microbes", n: 2}
-      - {k: sec, t: "2.3 How fast do microbes spread and multiply?", n: 2}
-      - {k: sec, t: "2.4 Helpful micro-organisms", n: 2}
-      - {k: test, t: "Mid-unit test", f: "formative"}
+      - {k: sec, t: "2.1 Microbes: bacteria, viruses and fungi", n: 2, ki: "materials/myp2/microbes"}
+      - {k: sec, t: "2.2 Looking at microbes", ki: "materials/myp2/looking-at-microbes", skills: ["materials/myp2/using-a-microscope"]}
+      - {k: sec, t: "2.3 How microbes multiply and spread", n: 2, ki: "materials/myp2/multiply-and-spread"}
+      - {k: sec, t: "2.4 Helpful microbes", ki: "materials/myp2/helpful-microbes"}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."]}
+      - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."], doc: "assets/worksheets/myp2/practice-test-microbes-and-disease-mid-unit.pdf"}
+      - {k: sec, t: "2.5 Your body's barriers", ki: "materials/myp2/body-barriers"}
+      - {k: buf, t: "Buffer: catch-up after the Easter break", parts: ["First 20 minutes: you get your mid-unit test back."]}
+      - {k: prac, t: "Semi-open practical: Which hand-washing method removes the most microbes?", f: "summative", skills: ["materials/myp2/fair-tests-variables"], docs: [[{t: "Practice planning", f: "assets/worksheets/myp2/hand-washing-practical-0-practice-planning.pdf"}]], parts: ["Practice: plan a fair test for a different question"], soi_link: "You test which way of washing hands removes the most microbes. Fewer microbes on your hands means fewer infections, and every infection you avoid is one that needs no antibiotics."}
+      - {k: prac, t: "Semi-open practical: Which hand-washing method removes the most microbes?", f: "summative", skills: ["materials/myp2/fair-tests-variables"], docs: [[{t: "Practical sheet", f: "assets/worksheets/myp2/hand-washing-practical.pdf"}]], parts: ["Assessed: write your own plan (criterion B)"]}
+      - {k: sec, t: "2.6 White blood cells and antibodies", n: 2, ki: "materials/myp2/white-blood-cells"}
+      - {k: prac, t: "Semi-open practical: Which hand-washing method removes the most microbes?", f: "summative", docs: [[{t: "Practical sheet", f: "assets/worksheets/myp2/hand-washing-practical.pdf"}]], parts: ["Wash your hands as in your plan and press your fingers on the agar plates"]}
+      - {k: prac, t: "Semi-open practical: Which hand-washing method removes the most microbes?", f: "summative", skills: ["materials/myp2/bar-charts"], docs: [[{t: "Practical sheet", f: "assets/worksheets/myp2/hand-washing-practical.pdf"}]], parts: ["Count the colonies, make your results table and bar chart"]}
+      - {k: prac, t: "Semi-open practical: Which hand-washing method removes the most microbes?", f: "summative", skills: ["materials/myp2/bar-charts"], docs: [[{t: "Practical sheet", f: "assets/worksheets/myp2/hand-washing-practical.pdf"}]], parts: ["Assessed: write your report in class (criterion C)"]}
+      - {k: sec, t: "2.7 Vaccines", ki: "materials/myp2/vaccines"}
+      - {k: sec, t: "2.8 Antibiotics and resistance", n: 2, ki: "materials/myp2/antibiotics"}
+      - {k: d, t: "Criterion D task: Antibiotic resistance: should antibiotics be harder to get?", f: "summative", doc: "assets/worksheets/myp2/d-task-antibiotics.pdf", parts: ["What the task is, the rubric, and finding and checking sources. You go on at home."], soi_link: "You describe how antibiotics and resistance work, and weigh who gains and who loses if antibiotics become harder to get."}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."]}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp2/practice-test-microbes-and-disease-end-of-unit.pdf", soi_link: "You explain how your body works as a system to keep microbes out and fight them, and use data to judge how we can keep antibiotics working."}
+      - {k: d, t: "Criterion D task: Antibiotic resistance: should antibiotics be harder to get?", f: "summative", doc: "assets/worksheets/myp2/d-task-antibiotics.pdf", parts: ["You write your answer in class."]}
       - {k: rev, t: "Test review and feedback"}
-      - {k: sec, t: "2.5 Skin, mucus, tears and saliva as barriers", n: 2}
-      - {k: sec, t: "2.6 The immune system and white blood cells", n: 2}
-      - {k: sec, t: "2.7 Diseases caused by fungi, bacteria and viruses", n: 2}
-      - {k: sec, t: "2.8 Preventing and curing diseases; microbes in history", n: 2}
-      - {k: prac, t: "Semi-open practical: Which hand-washing method removes the most microbes?", n: 4, f: "summative", skills: ["materials/myp2/fair-tests-variables", "materials/myp2/bar-charts"], parts: ["Practice: plan a fair test for a different question", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
-      - {k: test, t: "End-of-unit test", f: "summative"}
-      - {k: rev, t: "Test review and feedback"}
-      - {k: d, t: "Criterion D task: Antibiotic resistance: should antibiotics be harder to get?", n: 2, f: "summative"}
   - kind: subj
     subject: "Physics"
     title: "Energy: energy stores and transfers"
