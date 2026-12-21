@@ -38,9 +38,9 @@ lines:
   - name: Waves
     units:
       - {grade: "MYP 4", term: autumn, topic: "sound, light and signals"}
-  - name: Earth and Space
+  - name: Earth in Space
     units:
-      - {grade: "MYP 1", term: autumn, topic: "the Earth in space"}
+      - {grade: "MYP 1", term: autumn, topic: "Sun, Moon and seasons"}
       - {grade: "MYP 1", term: spring, topic: "rocks and landscapes"}
       - {grade: "MYP 5", term: autumn, topic: "stars and the universe"}
   - name: Ecosystems

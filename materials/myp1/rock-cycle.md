@@ -3,7 +3,7 @@ layout: material
 title: The rock cycle
 grade: MYP 1
 gid: myp1
-unit: "Earth and Space: rocks and landscapes"
+unit: "Earth in Space: rocks and landscapes"
 why: "The rock under your feet has not always been there. Rocks never stay the same for ever. This page shows where a rock can go next."
 ---
 

@@ -3,7 +3,7 @@ layout: material
 title: Plates and the moving crust
 grade: MYP 1
 gid: myp1
-unit: "Earth and Space: rocks and landscapes"
+unit: "Earth in Space: rocks and landscapes"
 why: "Norway is moving away from Greenland right now. The speed is tiny, but over millions of years it moves whole oceans."
 ---
 

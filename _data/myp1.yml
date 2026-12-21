@@ -36,7 +36,7 @@ units:
       - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 2, f: "formative", skills: ["materials/myp1/bunsen-burner", "materials/myp1/measuring", "materials/myp1/line-graphs"], parts: ["Measure: heat the water, add cold water three times and write the temperature in your notebook", "Explain: draw your graph and compare it with your prediction"], docs: [[{t: "Instructions", f: "assets/worksheets/myp1/boiling-practical-1-instructions.pdf"}], [{t: "Instructions", f: "assets/worksheets/myp1/boiling-practical-2-instructions.pdf"}, {t: "Graph sheet", f: "assets/worksheets/myp1/boiling-practical-2-graph.pdf"}]]}
   - kind: subj
     subject: "Earth science"
-    title: "Earth and Space: rocks and landscapes"
+    title: "Earth in Space: rocks and landscapes"
     status: approved
     sheet: "assets/worksheets/myp1/earth-and-rocks-1-status-sheet.pdf"
     key_concept: "Change"

@@ -3,7 +3,7 @@ layout: material
 title: "The Earth’s layers, igneous and sedimentary rocks"
 grade: MYP 1
 gid: myp1
-unit: "Earth and Space: rocks and landscapes"
+unit: "Earth in Space: rocks and landscapes"
 why: "A mountain, a beach and the stone in your garden all have a story. To read it, you first need to know what is inside the Earth and how rocks are made."
 photo: /assets/img/myp1/earth-layers-igneous-sedimentary-top.jpg
 photo_alt: "Two close-up photos of rock side by side. The left rock has big crystals in pink, white, grey and black. The right rock is dark grey and looks fine and smooth."
