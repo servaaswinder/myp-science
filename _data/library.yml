@@ -44,6 +44,7 @@ pages:
   materials/myp1/testing-rocks: In the lab
   materials/myp2/using-a-microscope: In the lab
   # Investigating
+  materials/myp1/planning-a-fair-test: Investigating
   materials/myp2/fair-tests-variables: Investigating
   materials/myp3/research-questions-and-hypotheses: Investigating
   materials/myp4/reliability-and-validity: Investigating
@@ -51,6 +52,7 @@ pages:
   materials/myp5/evaluating-a-method: Investigating
   # Measuring
   materials/myp1/measuring: Measuring
+  materials/myp1/measuring-distance-and-time: Measuring
   materials/myp3/repeats-averages-anomalies: Measuring
   materials/myp4/uncertainties: Measuring
   # Graphs
@@ -69,6 +71,13 @@ pages:
   materials/myp1/plates: Earth science
   materials/myp1/volcanoes-and-earthquakes: Earth science
   materials/myp1/glaciers-and-fjords: Earth science
+  materials/myp1/speed: Physics
+  materials/myp1/distance-time-graphs: Physics
+  materials/myp1/speeding-up-and-slowing-down: Physics
+  materials/myp1/forces: Physics
+  materials/myp1/measuring-forces-and-weight: Physics
+  materials/myp1/balanced-and-unbalanced-forces: Physics
+  materials/myp1/forces-in-sport: Physics
   materials/myp2/speed: Physics
   materials/myp2/motion-graphs: Physics
   materials/myp2/acceleration: Physics
