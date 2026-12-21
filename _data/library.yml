@@ -42,6 +42,7 @@ pages:
   materials/myp1/what-is-science-lab-safety: In the lab
   materials/myp1/bunsen-burner: In the lab
   materials/myp1/testing-rocks: In the lab
+  materials/myp2/using-a-microscope: In the lab
   # Investigating
   materials/myp2/fair-tests-variables: Investigating
   materials/myp3/research-questions-and-hypotheses: Investigating
@@ -76,6 +77,14 @@ pages:
   materials/myp2/resultant-force: Physics
   materials/myp2/friction: Physics
   materials/myp2/forces-and-motion: Physics
+  materials/myp2/microbes: Biology
+  materials/myp2/looking-at-microbes: Biology
+  materials/myp2/multiply-and-spread: Biology
+  materials/myp2/helpful-microbes: Biology
+  materials/myp2/body-barriers: Biology
+  materials/myp2/white-blood-cells: Biology
+  materials/myp2/vaccines: Biology
+  materials/myp2/antibiotics: Biology
   materials/myp3/steady-speed-model: Physics
   materials/myp3/constant-acceleration-model: Physics
   materials/myp3/force-friction-air-resistance: Physics
