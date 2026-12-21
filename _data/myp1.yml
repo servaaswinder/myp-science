@@ -72,26 +72,30 @@ units:
     related_concepts: "Movement, evidence"
     global_context: "Identities and relationships"
     exploration: "How we measure speed and force in sport, and what makes a competition fair."
-    soi: "In sport, you only know who is fastest or strongest if you measure carefully and fairly."
+    soi: "Forces change how we move. In sport, only careful measurements show who is really fastest."
     questions:
       factual: "What two things do you measure to find a speed?"
       conceptual: "Why does an object speed up, slow down or change direction?"
       debatable: "Is a race fair if one runner has the wind behind them?"
     atl: "Self-management: plan the steps of your practical before you start measuring."
+    learner_profile:
+      - {name: "Principled", text: "You measure fairly and write down what you really measured."}
+      - {name: "Thinkers", text: "You use forces to explain why something speeds up or slows down."}
     lessons:
       - {k: sec, t: "2.1 Measuring distance and time", n: 2}
-      - {k: sec, t: "2.2 Calculating speed", n: 2}
+      - {k: sec, t: "2.2 Speed", n: 2, parts: ["", "You measure your own walking or running speed."]}
       - {k: prac, t: "Semi-open practical: How does ramp height affect the average speed of a toy car?", n: 4, f: "summative", skills: ["materials/myp1/measuring", "materials/myp1/line-graphs"], parts: ["Practice: plan a fair test for a different question", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
       - {k: sec, t: "2.3 Distance-time graphs", n: 2}
       - {k: sec, t: "2.4 Speeding up and slowing down", n: 2}
-      - {k: sec, t: "2.5 Reading speed-time graphs", n: 2}
-      - {k: test, t: "Mid-unit test", f: "formative"}
-      - {k: rev, t: "Test review and feedback"}
-      - {k: sec, t: "2.6 What is a force?", n: 2}
-      - {k: sec, t: "2.7 Measuring forces, weight and gravity", n: 2}
-      - {k: sec, t: "2.8 Balanced and unbalanced forces", n: 2}
-      - {k: sec, t: "2.9 Forces and motion in real life", n: 2}
-      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."]}
+      - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."]}
+      - {k: sec, t: "2.5 What is a force?", n: 2, parts: ["First 20 minutes: you get your mid-unit test back.", ""]}
+      - {k: sec, t: "2.6 Measuring forces and weight", n: 2}
+      - {k: sec, t: "2.7 Balanced and unbalanced forces", n: 2}
+      - {k: sec, t: "2.8 Forces in sport", n: 2}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."]}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."]}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Biology"
