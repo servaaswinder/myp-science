@@ -26,7 +26,7 @@ A **pipette** delivers one exact volume of the unknown solution into a conical f
 <figcaption>The burette scale grows downwards. You read the bottom of the curved surface: here 6.65 cm³, with an uncertainty of 0.05 cm³.</figcaption>
 </figure>
 
-The first run is a **rough run**, in which you add the solution quickly just to find roughly where the colour changes. Then you do **accurate runs**, fast until about 1 cm³ before the rough titre and drop by drop after that, until two titres are **concordant**, which means within 0.10 cm³ of each other. You use the mean of the concordant titres, because agreement between runs shows that the random errors are small.
+The first run is a **rough run**, in which you add the solution quickly just to find roughly where the colour changes. Then you do **accurate runs**, fast until about 2 cm³ before the rough titre and drop by drop after that, until two titres are **concordant**, which means within 0.10 cm³ of each other. You use the mean of the concordant titres, because agreement between runs shows that the random errors are small.
 
 ### Calculating the concentration
 
@@ -64,7 +64,7 @@ A common mistake is to divide by the titre in step 3, but the unknown solution i
 <summary>Answers</summary>
 
 1. The end point is the moment when the reaction is just complete, which the indicator shows by its colour change. The titre is the volume of the solution from the burette that was added to reach the end point.
-2. The rough run is done quickly, to find roughly where the colour changes. In the accurate runs the student can then add the solution fast up to about 1 cm³ before that volume and drop by drop after it, so the end point is not overshot.
+2. The rough run is done quickly, to find roughly where the colour changes. In the accurate runs the student can then add the solution fast up to about 2 cm³ before that volume and drop by drop after it, so the end point is not overshot.
 3. n(NaOH) = 0.0500 mol/dm³ × 0.02140 dm³ = 1.070 × 10<sup>−3</sup> mol. The ratio is 1 : 1, so n(HNO<sub>3</sub>) = 1.070 × 10<sup>−3</sup> mol in 25.0 cm³. c = 1.070 × 10<sup>−3</sup> mol ÷ 0.0250 dm³ = 0.0428 mol/dm³ in the diluted acid. The dilution made the acid 10 times weaker (the amount in mol stays the same, the volume grows ten times), so the etching bath holds 0.428 mol/dm³.
 4. n(NaOH) = 0.100 mol/dm³ × 0.01480 dm³ = 1.480 × 10<sup>−3</sup> mol. The ratio is 1 H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> : 2 NaOH, so n(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = 1.480 × 10<sup>−3</sup> mol ÷ 2 = 7.40 × 10<sup>−4</sup> mol. c = 7.40 × 10<sup>−4</sup> mol ÷ 0.0100 dm³ = 0.0740 mol/dm³.
 5. She uses 14.95, 15.00 and 15.05 cm³: they lie within 0.10 cm³ of each other, so they are concordant. The titre of 15.40 cm³ is 0.35 cm³ above the others, so it probably holds an overshoot or a reading mistake. Mean = (14.95 + 15.00 + 15.05) ÷ 3 = 15.00 cm³.

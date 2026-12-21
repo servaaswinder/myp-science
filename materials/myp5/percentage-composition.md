@@ -53,7 +53,7 @@ Chemists who study a new compound often know only what it is made of, because an
 
 When a question gives masses instead of percentages, you skip step 1 and start with the masses. Do not round 1.32 to 1, because that would give the wrong formula. A ratio of 1.5 means that you multiply by 2, 1.33 or 1.67 means that you multiply by 3, and 1.25 means that you multiply by 4.
 
-The empirical formula is not always the real formula of a molecule. Ethene has the empirical formula CH<sub>2</sub> and the molecular formula C<sub>2</sub>H<sub>4</sub>, and a different compound with the same percentages could have C<sub>3</sub>H<sub>6</sub>. Percentages give the ratio of the atoms, and M<sub>r</sub> gives the size of the molecule. For a compound that is not made of molecules, such as most salts, the empirical formula is the formula you write.
+The empirical formula is not always the real formula of a molecule. Hydrogen peroxide has the empirical formula HO and the molecular formula H<sub>2</sub>O<sub>2</sub>. Two different compounds can even share one empirical formula: the gases NO<sub>2</sub> and N<sub>2</sub>O<sub>4</sub> both have two oxygen atoms for every nitrogen atom, so their percentages are the same. Percentages give the ratio of the atoms, and M<sub>r</sub> gives the size of the molecule. For a compound that is not made of molecules, such as most salts, the empirical formula is the formula you write.
 
 ## Check your understanding
 
@@ -88,6 +88,6 @@ Use your data sheet.
 5. CO<sub>2</sub> has the higher percentage. In both compounds the oxygen has the same mass, 32.0 g per mole, but a carbon atom (12.0) has less mass than a sulfur atom (32.1), so the oxygen forms a larger share of CO<sub>2</sub>. CO<sub>2</sub>: 32.0 ÷ 44.0 = 72.7 %. SO<sub>2</sub>: 32.0 ÷ 64.1 = 49.9 %.
 6. Per 100 g: C 40.0 ÷ 12.0 = 3.33 mol, H 6.7 ÷ 1.0 = 6.7 mol, O 53.3 ÷ 16.0 = 3.33 mol. Dividing by 3.33 gives 1 : 2 : 1, so the empirical formula is CH<sub>2</sub>O with M<sub>r</sub> = 30.0. Then 90.0 ÷ 30.0 = 3, so the molecular formula is C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>.
 7. M of CuFeS<sub>2</sub> = 63.5 + 55.8 + 2 × 32.1 = 183.5 g/mol, so copper is 63.5 ÷ 183.5 = 34.6 % of the mineral. One tonne of ore holds 0.050 × 1000 kg = 50 kg of chalcopyrite, which holds 0.346 × 50 = 17 kg of copper. It is an upper limit because in practice some copper is lost when it is separated from the rock.
-8. The conclusion is not justified. Percentages give only the ratio of the atoms, so the compounds can have the same empirical formula but different molecular formulas, for example C<sub>2</sub>H<sub>4</sub> and C<sub>3</sub>H<sub>6</sub>. The M<sub>r</sub> of each compound settles it.
+8. The conclusion is not justified. Percentages give only the ratio of the atoms, so the compounds can have the same empirical formula but different molecular formulas, for example NO<sub>2</sub> and N<sub>2</sub>O<sub>4</sub>. The M<sub>r</sub> of each compound settles it.
 
 </details>

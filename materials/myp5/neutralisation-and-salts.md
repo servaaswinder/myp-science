@@ -17,7 +17,7 @@ The name of the salt is the metal of the base (or carbonate or metal) followed b
 Every neutralisation by a strong acid and a strong base comes down to H<sup>+</sup>(aq) + OH<sup>−</sup>(aq) → H<sub>2</sub>O(l).
 </div>
 
-On the page about [types of chemical reactions]({{ site.baseurl }}/materials/myp4/types-of-reactions) you already met neutralisation, and the [acids and bases]({{ site.baseurl }}/materials/myp5/acids-and-bases) before this one describes acids as proton donors. This page puts both together, and uses the [polyatomic ions]({{ site.baseurl }}/materials/myp4/polyatomic-ions) of MYP 4 to name the salts.
+On the page about [types of chemical reactions]({{ site.baseurl }}/materials/myp4/types-of-reactions) you already met neutralisation, and the page on [acids and bases]({{ site.baseurl }}/materials/myp5/acids-and-bases) before this one describes acids as proton donors. This page puts both together, and uses the [polyatomic ions]({{ site.baseurl }}/materials/myp4/polyatomic-ions) of MYP 4 to name the salts.
 
 ### Three reactions of an acid
 
@@ -97,7 +97,7 @@ Calcium carbonate neutralises acid in the same way as the carbonate above: CaCO<
 
 {:start="7"}
 7. The soil of a field contains acid that is equal to 2400 mol of H<sup>+</sup>. A farmer spreads agricultural lime that contains 80% calcium carbonate by mass. Calculate the mass of lime needed to neutralise the acid, in kg.
-8. Lake X and lake Y have the same pH. Lake X holds four times as much water as lake Y. Predict how the mass of lime needed for the two lakes compares, and explain. Then predict what happens to the mass for lake Y if its pH is one lower.
+8. River X and river Y have the same pH. River X carries three times as much water each second as river Y. Predict how the mass of lime that the two rivers need each hour compares, and explain. Then predict what happens to the mass for river Y if its pH is one lower.
 
 <details markdown="1">
 <summary>Answers</summary>
@@ -109,6 +109,6 @@ Calcium carbonate neutralises acid in the same way as the carbonate above: CaCO<
 5. H<sup>+</sup>(aq) + OH<sup>−</sup>(aq) → H<sub>2</sub>O(l). The spectator ions are Li<sup>+</sup> and Br<sup>−</sup>.
 6. Both are a strong acid with a strong base. The metal ion and the negative ion of the acid are spectators and cancel, so only H<sup>+</sup> and OH<sup>−</sup> are left.
 7. n(CaCO<sub>3</sub>) = 2400 ÷ 2 = 1200 mol. m = 1200 mol × 100.1 g/mol = 120 120 g = 120 kg of pure calcium carbonate. The lime is 80% calcium carbonate, so the mass of lime is 120 kg ÷ 0.80 = 150 kg.
-8. Same pH means the same H<sup>+</sup> concentration, so the amount of H<sup>+</sup> is proportional to the volume. Lake X needs four times as much lime as lake Y. A pH one lower means ten times more H<sup>+</sup> in each dm³, so lake Y would then need ten times as much lime.
+8. Same pH means the same H<sup>+</sup> concentration, so the amount of H<sup>+</sup> that passes each hour is proportional to the volume of water. River X needs three times as much lime as river Y. A pH one lower means ten times more H<sup>+</sup> in each dm³, so river Y would then need ten times as much lime.
 
 </details>
