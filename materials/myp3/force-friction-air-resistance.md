@@ -3,7 +3,7 @@ layout: material
 title: Force, friction and air resistance
 grade: MYP 3
 gid: myp3
-unit: Classical Mechanics 1
+unit: "Mechanics: models of motion"
 why: "A curling stone glides on and on, but a scooter stops when you stop kicking. One idea about forces explains both. It also explains why hail does not fall faster and faster."
 ---
 

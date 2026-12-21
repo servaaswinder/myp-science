@@ -3,7 +3,7 @@ layout: material
 title: Electromagnets
 grade: MYP 5
 gid: myp5
-unit: Electricity and Magnetism
+unit: "Electricity and Magnetism: resistance, power and magnets"
 why: "A magnet that you can switch off holds fire doors open and lets a small current switch a large one. Run the idea backwards and you have the generator that supplies the grid."
 ---
 

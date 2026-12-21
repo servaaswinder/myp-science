@@ -3,7 +3,7 @@ layout: material
 title: Metamorphic rocks
 grade: MYP 1
 gid: myp1
-unit: Earth and Rocks 1
+unit: "Earth in Space: rocks and landscapes"
 why: "Deep inside a mountain, rock gets squashed and baked. It changes, and the change stays in the stone. You can learn to read it."
 photo: /assets/img/myp1/metamorphic-rocks-top.jpg
 photo_alt: "A piece of gneiss with wavy stripes of light and dark crystals running across it."

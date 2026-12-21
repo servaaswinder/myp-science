@@ -3,7 +3,7 @@ layout: material
 title: "Ohm’s law: V = IR"
 grade: MYP 5
 gid: myp5
-unit: Electricity and Magnetism
+unit: "Electricity and Magnetism: resistance, power and magnets"
 why: "V = IR is the most used formula in electricity. With it you can work out which resistor protects an LED, whether a cable is up to its job, and why a lamp does not behave like a resistor."
 ---
 

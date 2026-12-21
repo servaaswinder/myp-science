@@ -3,7 +3,7 @@ layout: material
 title: "Types of chemical reactions"
 grade: MYP 4
 gid: myp4
-unit: Reactions and Bonding 2
+unit: "Reactions: equations and bonding"
 why: "Millions of reactions are known, but most of them follow one of a few patterns. If you recognise the pattern, you can predict the products before you mix anything."
 ---
 

@@ -3,7 +3,7 @@ layout: material
 title: Distance-time and speed-time graphs
 grade: MYP 2
 gid: myp2
-unit: Motion and Forces 2
+unit: "Mechanics: acceleration and friction"
 why: "One graph can tell the story of a whole trip: where you hurried and where you waited. You need these graphs for the rest of this unit."
 ---
 

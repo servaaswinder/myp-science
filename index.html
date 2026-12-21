@@ -517,7 +517,7 @@ function openL(i,sc){
 }
 function lpanel(i){
   const l=M[curG].ls[i],u=M[curG].units[l.u];
-  return '<p class="lpm">Week '+l.w+' · '+DAYL[l.d]+' '+ds(dd(l.w,l.d))+' · '+esc(uname(curG,u))+(u.kind==='subj'?': '+esc(u.t):'')+'</p><p class="lpt">'+full(l)+'</p><button class="btn" data-open="'+i+'">Open in the full planning</button>';
+  return '<p class="lpm">Week '+l.w+' · '+DAYL[l.d]+' '+ds(dd(l.w,l.d))+' · '+esc(uname(curG,u))+(u.kind==='subj'?' · '+esc(u.t):'')+'</p><p class="lpt">'+full(l)+'</p><button class="btn" data-open="'+i+'">Open in the full planning</button>';
 }
 function showL(i){
   const l=M[curG].ls[i],lp=document.getElementById('lp');if(!lp||!l)return;

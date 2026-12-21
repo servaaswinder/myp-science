@@ -3,7 +3,7 @@ layout: material
 title: Solving problems about motion
 grade: MYP 2
 gid: myp2
-unit: Motion and Forces 2
+unit: "Mechanics: acceleration and friction"
 why: "Most mistakes in motion problems are small ones: a unit is missing, or minutes are used as hours. Five steps help you catch them before your teacher does."
 ---
 

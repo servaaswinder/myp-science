@@ -3,6 +3,7 @@
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
 # f = formative / summative (only for assessed work).
+# A subject unit has title = "<line>: <topic>"; the site adds its step in the line (_data/lines.yml).
 grade: "MYP 4"
 units:
   - kind: start
@@ -27,7 +28,7 @@ units:
       - {k: nos, t: "Investigating: the lab report", ki: "materials/myp4/structure-of-a-lab-report"}
   - kind: subj
     subject: "Chemistry"
-    title: "Reactions and Bonding 2"
+    title: "Reactions: equations and bonding"
     status: approved
     key_concept: "Change"
     related_concepts: "Transformation, balance"
@@ -63,7 +64,7 @@ units:
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Physics"
-    title: "Classical Mechanics 2"
+    title: "Mechanics: Newton's laws and road safety"
     status: prov
     key_concept: "Relationships"
     related_concepts: "Movement, consequences"
@@ -92,7 +93,7 @@ units:
       - {k: d, t: "Criterion D task: Car safety technology: should it be mandatory if it makes cars more expensive?", n: 2, f: "summative"}
   - kind: subj
     subject: "Biology"
-    title: "Cells 1"
+    title: "Cells and Genes: cell structure and transport"
     status: prov
     key_concept: "Systems"
     related_concepts: "Models, evidence"

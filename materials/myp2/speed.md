@@ -3,7 +3,7 @@ layout: material
 title: Speed
 grade: MYP 2
 gid: myp2
-unit: Motion and Forces 2
+unit: "Mechanics: acceleration and friction"
 why: "A bus, a skier and a snail all move. Speed tells you how fast, in one number. With it you can work out when you will arrive."
 ---
 

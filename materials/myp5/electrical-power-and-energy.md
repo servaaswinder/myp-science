@@ -3,7 +3,7 @@ layout: material
 title: Electrical power and energy
 grade: MYP 5
 gid: myp5
-unit: Electricity and Magnetism
+unit: "Electricity and Magnetism: resistance, power and magnets"
 why: "Every appliance has a number of watts on its label, and every electricity bill counts kilowatt-hours. Two short formulas connect them, and they also show why Norway sends its electrical energy across the country at 420 000 V."
 ---
 

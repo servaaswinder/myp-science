@@ -3,7 +3,7 @@ layout: material
 title: "Formulas, equations and moles"
 grade: MYP 4
 gid: myp4
-unit: Reactions and Bonding 2
+unit: "Reactions: equations and bonding"
 why: "Chemists count atoms by weighing them. With a formula, a balance and the mole you can work out how many particles there are in a spoonful of any substance."
 ---
 

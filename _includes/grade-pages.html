@@ -17,7 +17,7 @@ the grade that no lesson links to come last, under "More pages", so none gets lo
 {%- for gp_unit in site.data[include.gid].units -%}
   {%- if gp_unit.kind == "subj" -%}
     {%- assign gp_n = gp_n | plus: 1 -%}
-    {%- capture gp_label -%}Unit {{ gp_n }}: {{ gp_unit.title }}{%- endcapture -%}
+    {%- capture gp_label -%}Unit {{ gp_n }} · {{ gp_unit.title }}{%- endcapture -%}
   {%- else -%}
     {%- assign gp_label = gp_unit.title | default: "Pages" -%}
   {%- endif -%}

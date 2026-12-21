@@ -3,7 +3,7 @@ layout: material
 title: Naming molecular compounds
 grade: MYP 4
 gid: myp4
-unit: Reactions and Bonding 2
+unit: "Reactions: equations and bonding"
 why: "Carbon monoxide can kill you in your sleep, while carbon dioxide is in every breath you breathe out. One syllable separates the two names, so chemists name compounds by strict rules."
 ---
 

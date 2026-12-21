@@ -3,7 +3,7 @@ layout: material
 title: Gravitational force and g
 grade: MYP 3
 gid: myp3
-unit: Classical Mechanics 1
+unit: "Mechanics: models of motion"
 why: "Your mass is the same on Earth and on the Moon, but your weight is not. The number g tells you how hard a planet pulls, and how fast things fall there."
 photo: /assets/img/myp3/gravity-and-g-top.jpg
 photo_alt: "An astronaut in a white space suit salutes next to a flag on the grey surface of the Moon. Behind him stand the lunar lander and a rover."

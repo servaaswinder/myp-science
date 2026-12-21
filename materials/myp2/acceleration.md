@@ -3,7 +3,7 @@ layout: material
 title: Acceleration
 grade: MYP 2
 gid: myp2
-unit: Motion and Forces 2
+unit: "Mechanics: acceleration and friction"
 why: "Two things can reach the same speed, but one gets there much sooner. Acceleration tells you how quickly a speed changes. You need it to compare cars, bikes and brakes."
 ---
 

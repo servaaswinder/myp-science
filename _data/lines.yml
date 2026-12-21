@@ -1,0 +1,59 @@
+# The ten learning lines of science MYP 1-5 over the whole school year (autumn and spring),
+# after the big ideas of science (Harlen, 2010); chemistry is split in Matter and Reactions,
+# like Structure and Reactivity in DP Chemistry.
+# The ORDER of the units in a line is the order of the steps, and the site counts them
+# (_plugins/unit-lines.rb), like the skill lines in library.yml. So the title of a subject unit
+# in _data/mypN.yml, and `unit:` in the front matter of its pages, is written without a number:
+# "Matter: the mole" shows as "Matter 4: the mole". The topic must match a topic below exactly.
+# Autumn units are listed too, although the site plans only the spring, so the steps are right.
+lines:
+  - name: Matter
+    units:
+      - {grade: "MYP 1", term: autumn, topic: "particles and materials"}
+      - {grade: "MYP 2", term: autumn, topic: "atoms and the periodic table"}
+      - {grade: "MYP 3", term: spring, topic: "bonding, solutions and acids"}
+      - {grade: "MYP 4", term: autumn, topic: "the mole"}
+      - {grade: "MYP 5", term: autumn, topic: "the nucleus and radioactivity"}
+  - name: Reactions
+    units:
+      - {grade: "MYP 2", term: autumn, topic: "chemical reactions"}
+      - {grade: "MYP 3", term: autumn, topic: "metals and reactivity"}
+      - {grade: "MYP 4", term: spring, topic: "equations and bonding"}
+      - {grade: "MYP 5", term: autumn, topic: "electrochemistry and industry"}
+      - {grade: "MYP 5", term: spring, topic: "stoichiometry and acids"}
+  - name: Mechanics
+    units:
+      - {grade: "MYP 1", term: spring, topic: "speed and forces"}
+      - {grade: "MYP 2", term: spring, topic: "acceleration and friction"}
+      - {grade: "MYP 3", term: spring, topic: "models of motion"}
+      - {grade: "MYP 4", term: spring, topic: "Newton's laws and road safety"}
+  - name: Energy
+    units:
+      - {grade: "MYP 2", term: spring, topic: "energy stores and transfers"}
+      - {grade: "MYP 3", term: autumn, topic: "heat, energy resources and climate"}
+  - name: Electricity and Magnetism
+    units:
+      - {grade: "MYP 3", term: autumn, topic: "circuits"}
+      - {grade: "MYP 5", term: spring, topic: "resistance, power and magnets"}
+  - name: Waves
+    units:
+      - {grade: "MYP 4", term: autumn, topic: "sound, light and signals"}
+  - name: Earth in Space
+    units:
+      - {grade: "MYP 1", term: autumn, topic: "Sun, Moon and seasons"}
+      - {grade: "MYP 1", term: spring, topic: "rocks and landscapes"}
+      - {grade: "MYP 5", term: autumn, topic: "stars and the universe"}
+  - name: Ecosystems
+    units:
+      - {grade: "MYP 1", term: spring, topic: "living things and food webs"}
+      - {grade: "MYP 2", term: autumn, topic: "adaptation and evolution"}
+      - {grade: "MYP 5", term: autumn, topic: "photosynthesis, respiration and the carbon cycle"}
+  - name: Human Body
+    units:
+      - {grade: "MYP 2", term: spring, topic: "microbes and disease"}
+      - {grade: "MYP 3", term: spring, topic: "digestion, breathing and circulation"}
+      - {grade: "MYP 4", term: autumn, topic: "nerves, hormones and drugs"}
+  - name: Cells and Genes
+    units:
+      - {grade: "MYP 4", term: spring, topic: "cell structure and transport"}
+      - {grade: "MYP 5", term: spring, topic: "DNA and heredity"}

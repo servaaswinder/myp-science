@@ -3,7 +3,7 @@ layout: material
 title: Magnets and magnetic fields
 grade: MYP 5
 gid: myp5
-unit: Electricity and Magnetism
+unit: "Electricity and Magnetism: resistance, power and magnets"
 why: "A magnet pulls on a steel can without touching it. Physicists describe that pull with a field, and a few drawn lines show where it points and where it is strong."
 photo: /assets/img/myp5/magnets-and-magnetic-fields-top.jpg
 photo_alt: "Iron filings on a sheet of paper above a bar magnet. The filings form curved lines that run from one end of the magnet to the other and crowd together at both ends."

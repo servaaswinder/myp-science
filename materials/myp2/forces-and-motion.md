@@ -3,7 +3,7 @@ layout: material
 title: Forces and motion
 grade: MYP 2
 gid: myp2
-unit: Motion and Forces 2
+unit: "Mechanics: acceleration and friction"
 why: "A skydiver falls at 200 km/h and does not get any faster. Forces explain why. They also explain why a full shopping trolley is so slow to get going."
 photo: /assets/img/myp2/forces-and-motion-top.jpg
 photo_alt: "A skydiver in a yellow jacket and blue trousers falls with arms and legs spread wide, high above fields."

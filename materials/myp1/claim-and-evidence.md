@@ -3,7 +3,7 @@ layout: material
 title: "Evidence: writing a claim"
 grade: MYP 1
 gid: myp1
-unit: Earth and Rocks 1
+unit: "Earth in Space: rocks and landscapes"
 why: "Anyone can say what they think. A scientist also shows why. Then other people can check it, and they can trust it."
 ---
 

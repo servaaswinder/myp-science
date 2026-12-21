@@ -3,7 +3,7 @@ layout: material
 title: The steady-speed model
 grade: MYP 3
 gid: myp3
-unit: Classical Mechanics 1
+unit: "Mechanics: models of motion"
 why: "A map app tells you when you will arrive before you have left. It uses a simple rule about speed. Scientists call such a rule a model, and every model has limits."
 ---
 
