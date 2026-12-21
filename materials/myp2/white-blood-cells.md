@@ -25,7 +25,7 @@ A girl cuts her hand badly with a garden spade, and soil gets into the cut. The 
 
 A few days later there may be pus. Pus is made of dead white blood cells, dead microbes and fluid.
 
-Many people think the redness comes from the microbes. It does not. It comes from your own blood, and it shows that the fight has started.
+The redness does not come from the microbes. It comes from your own blood, and it shows that the fight has started.
 
 ### Phagocytes swallow microbes
 
@@ -89,7 +89,7 @@ The second response is faster and bigger. That is memory at work.
 4. An antibody fits one kind of microbe, like a key fits one lock. The measles antibodies do not fit the flu virus, so they cannot stick to it.
 5. 100 units, on day 35.
 6. 140 ÷ 20 = 7. The second peak is 7 times higher.
-7. Kai has memory cells for the measles virus from his first infection. They make antibodies at once, so the virus is killed before he is ill. The flu virus is a different microbe. The memory cells and antibodies for measles do not fit it, so Kai has no memory of it and gets ill.
+7. Kai has memory cells for the measles virus from his first infection. They make antibodies at once, so the virus is destroyed before he is ill. The flu virus is a different microbe. The memory cells and antibodies for measles do not fit it, so Kai has no memory of it and gets ill.
 8. The skin barrier was broken, so microbes got in. Phagocytes came first and swallowed microbes. The pus is made of dead phagocytes and microbes. After about a week the lymphocytes had made enough antibodies. The antibodies stuck to the microbes and made them clump. Phagocytes swallowed the clumps, and the swimmer got better.
 
 </details>

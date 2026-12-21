@@ -37,9 +37,9 @@ Bacteria are not all the same. A patient has an infection with 10 million bacter
 
 The survivors divide every 20 minutes. That is 3 doublings in an hour, so 6 in 2 hours:
 
-4 × 2<sup>6</sup> = 4 × 64 = 256 bacteria.
+4, 8, 16, 32, 64, 128, 256 bacteria.
 
-After 4 hours there are 4 × 4096 = 16 384. All of them are copies of the survivors, and they all have the protection. The same antibiotic no longer works on them. They are **resistant**.
+After 4 hours, 12 doublings, there are 16 384. All of them are copies of the survivors, and they all have the protection. The same antibiotic no longer works on them. They are **resistant**.
 
 The antibiotic did not make the bacteria resistant. The difference was already there. The antibiotic only removed the bacteria that did not have it.
 
@@ -81,7 +81,7 @@ Norway uses fewer antibiotics than most European countries, and few of its bacte
 2. Bacteria.
 3. Around a mould that had grown on the plate, the bacteria had not grown.
 4. A cold is caused by a virus. An antibiotic does not work against viruses. The body clears a cold itself with white blood cells and antibodies.
-5. a. 2 hours is 6 doublings. 6 × 2<sup>6</sup> = 6 × 64 = 384 bacteria. b. The survivors have a protection against the antibiotic. All the new bacteria are copies of them, so they have it too.
+5. a. 2 hours is 6 doublings: 6, 12, 24, 48, 96, 192, 384. There are 384 bacteria. b. The survivors have a protection against the antibiotic. All the new bacteria are copies of them, so they have it too.
 6. Any two of: use antibiotics only when a doctor says so; take them exactly as the doctor says; never use leftover antibiotics; never share them; wash your hands; get your vaccines.
 7. Mistake: bacteria do not decide anything. By chance, a few bacteria already have a difference that protects them. The antibiotic kills the others, so the ones with the protection survive and multiply.
 8. Town A. Its bacteria meet antibiotics much more often. Each time, the bacteria without protection are removed and the resistant ones survive and multiply. So the share of resistant bacteria grows faster in town A.

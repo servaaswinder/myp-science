@@ -50,14 +50,14 @@ Many people think a virus is a very small bacterium. It is not. A bacterium is a
 |---|---|---|
 | Bacteria (one cell) | 0.5 to 5 µm | cholera |
 | Yeast (one cell) | 5 to 10 µm | thrush |
-| Mould (many cells in threads) | cells too small to see | ringworm |
+| Mould (many cells in threads) | threads 2 to 10 µm wide | ringworm |
 | Viruses (not a cell) | 0.02 to 0.3 µm | flu, chickenpox |
 
 ### Pathogens and harmless microbes
 
 The cholera bacterium, the flu virus and the yeast that causes thrush are all **pathogens**. They cause disease. Ringworm is not a worm at all. It is a fungus that grows in the skin.
 
-Many people think that all microbes are germs that make you ill. That is not true. Only a small share of microbes are pathogens. Most do no harm. Bacteria in the soil, on your skin and in your gut live there every day, and you feel fine. Some even help you. A baker uses yeast to make dough rise.
+Are all microbes germs that make you ill? No. Only a small share of microbes are pathogens. Most do no harm. Bacteria in the soil, on your skin and in your gut live there every day, and you feel fine. Some even help you. A baker uses yeast to make dough rise.
 
 Cholera spreads where the drinking water is not clean. A pathogen is only one part of the story. Clean water is the other.
 

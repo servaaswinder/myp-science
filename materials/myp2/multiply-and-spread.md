@@ -28,13 +28,13 @@ A jug of milk stands on a warm kitchen counter. Ten bacteria fall in. The graph 
 
 Why does the line get steeper? Each bacterium divides, and there are more and more of them. So every 20 minutes more new bacteria appear than in the 20 minutes before. Read more about [line graphs]({{ site.baseurl }}/materials/myp2/tables-and-line-graphs) if you want to check how to read one.
 
-**Worked example.** A glass of milk starts with 3 bacteria. They double every 20 minutes. How many are there after 3 hours?
+**Worked example.** A glass of milk starts with 15 bacteria. They double every 20 minutes. How many are there after 3 hours?
 
 1. Change the time to minutes: 3 h = 180 min.
 2. Count the doublings: 180 ÷ 20 = 9.
-3. Double 9 times: 3, 6, 12, 24, 48, 96, 192, 384, 768, 1536.
+3. Double 9 times: 15, 30, 60, 120, 240, 480, 960, 1920, 3840, 7680.
 
-After 3 hours there are 1536 bacteria. After 1 hour (3 doublings) there are 24.
+After 3 hours there are 7680 bacteria. After 1 hour (3 doublings) there are only 120.
 
 ### Why the line stops
 

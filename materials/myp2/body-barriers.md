@@ -21,7 +21,7 @@ A gardener pushes a thorn into the base of a thumb. The thumb gets red and sore 
 
 Normally the top layer of skin is a wall of dead, flat cells packed tightly together. Microbes cannot push through it. A cut, a graze or a thorn breaks the wall.
 
-Many people think microbes only get in through cuts. That is not true. Your mouth, nose and eyes are openings too, and they have their own barriers.
+Do microbes only get in through cuts? No. Your mouth, nose and eyes are openings too, and they have their own barriers.
 
 ### Mucus traps microbes
 

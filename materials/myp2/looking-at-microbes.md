@@ -29,7 +29,7 @@ width in the picture = 6 µm × 400 = 2400 µm = 2.4 mm
 
 You can also go the other way. Suppose a cell looks 3 mm wide at 400×. First change to µm: 3 mm = 3000 µm. Then divide by the magnification: 3000 ÷ 400 = 7.5 µm.
 
-Many people think that more magnification is always better. It is not. A higher magnification shows a smaller piece of the slide, and the picture gets darker. So you find the cells at the lowest magnification, and then you go up. [How to do this step by step]({{ site.baseurl }}/materials/myp2/using-a-microscope).
+Is more magnification always better? No. A higher magnification shows a smaller piece of the slide, and the picture gets darker. So you find the cells at the lowest magnification, and then you go up. [How to do this step by step]({{ site.baseurl }}/materials/myp2/using-a-microscope).
 
 A light microscope has a limit. It cannot show anything smaller than about 0.2 µm, however much it magnifies. Viruses are smaller than that. Scientists look at them with an electron microscope.
 
@@ -55,7 +55,7 @@ Bacteria have three main shapes: **spheres**, **rods** and **spirals**. Some sta
 
 {:start="4"}
 4. A cell is 12 µm wide. Calculate how wide it looks at 300×. Give your answer in mm.
-5. Explain why you start with the lowest objective.
+5. A student draws yeast cells with shading and writes nothing next to them. Describe two things that would make the drawing better.
 
 ### Challenging
 
@@ -70,7 +70,7 @@ Bacteria have three main shapes: **spheres**, **rods** and **spirals**. Some sta
 2. Spheres, rods and spirals.
 3. The eyepiece is the lens you look through. The objective is the lens close to the slide.
 4. 12 µm × 300 = 3600 µm. 3600 ÷ 1000 = 3.6 mm.
-5. At the lowest objective you see the widest piece of the slide, so a cell is easy to find. A higher objective shows only a small piece, and the lens comes close to the slide. You go up one step at a time.
+5. Draw each outline as one clear line, with no shading. Add a label and write the total magnification under the drawing. Any two of these are enough.
 6. 2.5 mm = 2500 µm. 2500 ÷ 1000 = 2.5 µm.
 7. A yeast cell is 5 to 10 µm wide. At 400× it looks 2 to 4 mm wide, so you can see it. A virus is 0.02 to 0.3 µm wide. At 400× it would look 0.008 to 0.12 mm wide, which is too small. Also, a light microscope cannot show anything smaller than about 0.2 µm.
 

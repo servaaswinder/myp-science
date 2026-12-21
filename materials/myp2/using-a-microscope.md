@@ -55,14 +55,14 @@ A ring with a thick dark edge is an air bubble. Take a smaller drop and lower th
 ### Basic
 
 1. Name the part that holds the slide. Name the part that makes the picture sharp.
-2. How do you carry a microscope?
+2. Describe how you carry a microscope.
 3. Put these steps in order. A: look in the eyepiece and move the lens away. B: choose the lowest objective. C: lower the lens until it is just above the slide. D: put the slide on the stage.
 
 ### Advanced
 
 {:start="4"}
 4. Explain why you start with the lowest objective.
-5. Mia sees a large ring with a thick dark edge and nothing else. Name what it is. Say how she can avoid it.
+5. Mia sees a large ring with a thick dark edge and nothing else. Name what it is. Suggest how she can avoid it.
 6. Explain why you move the lens away from the slide while you look.
 
 ### Challenging
