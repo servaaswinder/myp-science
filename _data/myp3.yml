@@ -79,7 +79,7 @@ units:
       - {k: sec, t: "2.4 Alloys"}
       - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."]}
       - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."]}
-      - {k: sec, t: "2.5 Solutions, solubility and saturation", n: 2, parts: ["First 20 minutes: you get your mid-unit test back.", ""]}
+      - {k: sec, t: "2.5 Solutions, solubility and saturation", n: 2, parts: ["", "First 20 minutes: you get your mid-unit test back."]}
       - {k: prac, t: "Semi-open practical: How does temperature affect the solubility of a salt?", n: 4, f: "summative", skills: ["materials/myp3/research-questions-and-hypotheses", "materials/myp3/repeats-averages-anomalies"], parts: ["Practice: plan an investigation for a different question, with variables and a hypothesis", "Assessed: write your own plan (criterion B). Your teacher reads it before you measure.", "Assessed: do the practical in pairs and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: sec, t: "2.6 Water, hydrogen bonds and surface tension", n: 2}
