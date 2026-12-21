@@ -33,9 +33,16 @@ Oxygen has atomic number 8, so it has 8 electrons. Two fill the first shell and 
 
 The electrons in the outer shell take part in reactions, and they are the **valence electrons**. Oxygen has 6 and magnesium has 2, but you do not have to draw the shells to find them, because the group tells you.
 
-| Group | 1 | 2 | 13 | 14 | 15 | 16 | 17 | 18 |
-|---|---|---|---|---|---|---|---|---|
-| Valence electrons | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| <span style="white-space:nowrap">Group</span> | Valence electrons |
+|---|---|
+| 1 | 1 |
+| 2 | 2 |
+| 13 | 3 |
+| 14 | 4 |
+| 15 | 5 |
+| 16 | 6 |
+| 17 | 7 |
+| 18 | 8 |
 
 A common mistake is to think that the group number is the number of valence electrons for every group, but that only works for groups 1 and 2. From group 13 you subtract 10. Oxygen is in group 16 and 16 − 10 = 6, which matches the arrangement 2, 6.
 
@@ -57,9 +64,14 @@ Many people think that an atom which loses electrons becomes negative. But elect
 
 The charge follows from the group, and atoms lose or gain the smallest possible number of electrons.
 
-| Group | 1 | 2 | 13 | 15 | 16 | 17 |
-|---|---|---|---|---|---|---|
-| Ion | 1+ | 2+ | 3+ | 3− | 2− | 1− |
+| <span style="white-space:nowrap">Group</span> | Ion |
+|---|---|
+| 1 | 1+ |
+| 2 | 2+ |
+| 13 | 3+ |
+| 15 | 3− |
+| 16 | 2− |
+| 17 | 1− |
 
 Metals are on the left of the table and form positive ions, while non-metals are on the right and form negative ions. This works for the groups in the table above, but not for the metals in the middle of the periodic table.
 
@@ -90,7 +102,7 @@ Metals are on the left of the table and form positive ions, while non-metals are
 2. Period 3 means 3 shells, and group 16 means 16 − 10 = 6 valence electrons. The arrangement is 2, 8, 6, which is 16 electrons: sulfur.
 3. Neon has the arrangement 2, 8, so its outer shell is full. A full outer shell is stable, so a neon atom has no reason to lose or gain electrons.
 4. Aluminium is 2, 8, 3 and is a metal. It loses its 3 outer electrons and keeps 2, 8. The ion has 13 protons and 10 electrons, so its charge is 3+. The symbol is Al<sup>3+</sup>.
-5. Gallium is in group 13 and is a metal: Ga<sup>3+</sup>. Tellurium is in group 16, a non-metal: Te<sup>2−</sup>. Bromine is in group 17: Br<sup>−</sup>.
+5. Gallium is in group 13 and is a metal: Ga<sup>3+</sup>. Tellurium is in group 16, so it gains 2 electrons: Te<sup>2−</sup>. Bromine is in group 17: Br<sup>−</sup>.
 6. Phosphorus has 5 valence electrons. It can reach a full outer shell by gaining 3 electrons (to 8) or by losing 5 (to 2, 8). Gaining 3 moves fewer electrons, and phosphorus is a non-metal, so it forms the negative ion P<sup>3−</sup>.
 7. Potassium has 19 electrons and loses 1, which leaves 18. Calcium has 20 and loses 2, which leaves 18. Chlorine has 17 and gains 1: 18. Sulfur has 16 and gains 2: 18. Every one of them ends with the arrangement 2, 8, 8 of argon, a full outer shell.
 

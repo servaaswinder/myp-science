@@ -25,7 +25,7 @@ In daily life a strong coffee has a lot of coffee in each cup. A chemist calls t
 
 Strong has another meaning in chemistry, and it is about what an acid particle does in water. Nitric acid is a strong acid: each particle splits into an H<sup>+</sup> ion and another ion. Citric acid, the acid in lemons, is a weak acid. Only a few of its particles split, and most stay whole.
 
-You can combine the two words in any way. Vinegar is a weak acid that is fairly concentrated. The acid in a car battery is strong and concentrated, which is why it is so dangerous. Lemon juice is weak and dilute.
+You can combine the two words in any way. The acid in a car battery is strong and concentrated, which is why it is so dangerous. One drop of it in a bucket of water is still a strong acid, but now it is dilute. The vinegar in a kitchen is a weak acid and quite dilute. Vinegar essence, which you thin with water before you use it, is the same weak acid, but concentrated.
 
 ### What you notice
 
@@ -33,7 +33,7 @@ Take a solution of nitric acid and a solution of citric acid with the same conce
 
 ### Diluting an acid
 
-Every time you dilute an acid ten times, the number of H<sup>+</sup> ions in each litre becomes ten times smaller and the pH goes up by 1. A strong acid has a pH of 4. Diluted 10 times it has a pH of 5, and diluted 100 times a pH of 6.
+Every time you dilute a strong acid ten times, the number of H<sup>+</sup> ions in each litre becomes ten times smaller and the pH goes up by 1. A solution of a strong acid has a pH of 4. Diluted 10 times it has a pH of 5, and diluted 100 times a pH of 6.
 
 You cannot dilute an acid until it is a base. Even a very dilute acid still has some H<sup>+</sup> ions, so the pH only gets closer and closer to 7.
 

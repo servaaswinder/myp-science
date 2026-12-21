@@ -31,10 +31,12 @@ A **Lewis structure** is a shorter way to draw this, in which every shared pair 
 
 An atom makes as many bonds as it still needs electrons to reach 8. For hydrogen the full shell is 2.
 
-| Group | 14 | 15 | 16 | 17 |
-|---|---|---|---|---|
-| Valence electrons | 4 | 5 | 6 | 7 |
-| Bonds | 4 | 3 | 2 | 1 |
+| Valence electrons | <span style="white-space:nowrap">Bonds</span> |
+|---|---|
+| <span style="white-space:nowrap">4 (group 14)</span> | 4 |
+| <span style="white-space:nowrap">5 (group 15)</span> | 3 |
+| <span style="white-space:nowrap">6 (group 16)</span> | 2 |
+| <span style="white-space:nowrap">7 (group 17)</span> | 1 |
 
 Hydrogen makes 1 bond, because its full shell is 2. For the other atoms the number of bonds is 8 minus the number of valence electrons.
 
