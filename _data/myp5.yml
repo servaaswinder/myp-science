@@ -77,20 +77,26 @@ units:
       conceptual: "Why is a balanced equation not enough to tell you how many grams you need?"
       debatable: "For decades Norway limed lakes that were acidified by pollution from other countries. Who should pay for that?"
     atl: "Research (information literacy): collect, record and verify data."
+    learner_profile:
+      - {name: "Thinkers", text: "You check what a label says with your own titration and decide how far you can trust your result."}
+      - {name: "Knowledgeable", text: "You use moles and concentrations to understand how acid rain harmed Norwegian lakes and how lime repairs them."}
+    sheet: "assets/worksheets/myp5/stoichiometry-and-acids-status-sheet.pdf"
+    data: "assets/worksheets/data-sheet-chemistry.pdf"
     lessons:
-      - {k: sec, t: "2.1 Recap: the mole (what do you remember?)"}
-      - {k: sec, t: "2.2 Recap: relative atomic and molecular mass"}
-      - {k: sec, t: "2.3 Percentage composition", n: 2}
-      - {k: sec, t: "2.4 Stoichiometric calculations", n: 2}
-      - {k: test, t: "Mid-unit test", f: "formative"}
-      - {k: rev, t: "Test review and feedback"}
-      - {k: sec, t: "2.5 Concentration of solutions", n: 2}
-      - {k: sec, t: "2.6 Properties of acids and bases", n: 2}
-      - {k: sec, t: "2.7 Neutralisation and forming salts", n: 2}
-      - {k: sec, t: "2.8 Concentration calculations and titration", n: 2}
-      - {k: prac, t: "Guided practical: Titration: do different vinegars contain what the label says?", n: 4, f: "formative", skills: ["materials/myp5/evaluating-a-method"]}
+      - {k: sec, t: "2.1 Recap: moles and reacting masses", ki: "materials/myp4/reacting-masses"}
+      - {k: sec, t: "2.2 Percentage composition and empirical formulas", n: 2, ki: "materials/myp5/percentage-composition"}
+      - {k: sec, t: "2.3 The limiting reactant", n: 2, ki: "materials/myp5/limiting-reactant"}
+      - {k: sec, t: "2.4 Percentage yield", ki: "materials/myp5/percentage-yield"}
+      - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."], doc: "assets/worksheets/myp5/practice-test-stoichiometry-and-acids-mid-unit.pdf"}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: test, t: "End-of-unit test", f: "summative"}
+      - {k: sec, t: "2.5 Concentration and dilution", n: 2, ki: "materials/myp5/concentration-and-dilution", parts: ["First 20 minutes: you get your mid-unit test back.", ""]}
+      - {k: sec, t: "2.6 Acids and bases: proton donors and acceptors", n: 2, ki: "materials/myp5/acids-and-bases"}
+      - {k: sec, t: "2.7 Neutralisation and salts", n: 2, ki: "materials/myp5/neutralisation-and-salts"}
+      - {k: sec, t: "2.8 Titration", n: 2, ki: "materials/myp5/titration", parts: ["", "You practise the titration technique with a solution of known concentration."]}
+      - {k: prac, t: "Semi-open practical: Titration: do vinegars contain what the label says?", n: 3, f: "formative", skills: ["materials/myp5/uncertainties-best-fit-lines", "materials/myp5/evaluating-a-method", "materials/myp4/structure-of-a-lab-report"], parts: ["Measure: titrate your first vinegar until your results agree", "Measure: titrate your second vinegar, then start processing", "Process, conclude and evaluate: you write your conclusion and evaluation alone in class (criterion C, feedback only)"], doc: "assets/worksheets/myp5/vinegar-titration-practical.pdf"}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."], doc: "assets/worksheets/myp5/practice-test-stoichiometry-and-acids-end-of-unit.pdf"}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp5/practice-test-stoichiometry-and-acids-end-of-unit.pdf", soi_link: "You use the fixed ratios in which substances react, counted in moles, to calculate how much of one substance reacts with another, and how much base neutralises an acid, in a flask or in a lake."}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Biology"
