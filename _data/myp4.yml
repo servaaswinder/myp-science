@@ -65,7 +65,7 @@ units:
   - kind: subj
     subject: "Physics"
     title: "Mechanics: Newton's laws and road safety"
-    status: prov
+    status: approved
     key_concept: "Relationships"
     related_concepts: "Movement, consequences"
     global_context: "Fairness and development"
@@ -76,21 +76,27 @@ units:
       conceptual: "Why does doubling the speed more than double the braking distance?"
       debatable: "Should car safety technology be mandatory if it makes cars more expensive?"
     atl: "Thinking (transfer skills): apply the laws of motion to unfamiliar situations on the road."
+    learner_profile:
+      - {name: "Thinkers", text: "You apply the laws of motion to road situations you have not met before."}
+      - {name: "Principled", text: "You weigh what is fair when better safety costs money, and you think about your own choices on the road."}
+    sheet: "assets/worksheets/myp4/road-safety-status-sheet.pdf"
+    data: "assets/worksheets/data-sheet-physics.pdf"
     lessons:
-      - {k: sec, t: "2.1 Scalars and vectors", n: 2}
-      - {k: sec, t: "2.2 Graphs of motion", n: 2}
-      - {k: sec, t: "2.3 Equations of motion", n: 2}
-      - {k: sec, t: "2.4 Stopping distance and road safety", n: 2}
-      - {k: test, t: "Mid-unit test", f: "formative"}
+      - {k: sec, t: "2.1 Scalars and vectors", n: 2, ki: "materials/myp4/scalars-and-vectors"}
+      - {k: sec, t: "2.2 Graphs of motion", n: 2, ki: "materials/myp4/graphs-of-motion"}
+      - {k: sec, t: "2.3 Equations of motion", n: 2, ki: "materials/myp4/equations-of-motion"}
+      - {k: sec, t: "2.4 Reaction time and stopping distance", n: 2, ki: "materials/myp4/stopping-distance"}
+      - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."], doc: "assets/worksheets/myp4/practice-test-road-safety-mid-unit.pdf"}
+      - {k: buf, t: "Buffer: catch-up or extra practice"}
+      - {k: sec, t: "2.5 Newton's first and third laws", n: 2, ki: "materials/myp4/newtons-first-and-third-laws", parts: ["First 20 minutes: you get your mid-unit test back.", ""]}
+      - {k: sec, t: "2.6 Newton's second law", n: 2, ki: "materials/myp4/newtons-second-law"}
+      - {k: prac, t: "Semi-open practical: How does the accelerating force affect the acceleration of a trolley?", n: 3, f: "summative", skills: ["materials/myp4/structure-of-a-lab-report", "materials/myp4/uncertainties", "materials/myp4/reliability-and-validity"], parts: ["Assessed: write your own plan alone in class (criterion B)", "Measure in pairs and process your data", "Assessed: graph, conclusion and evaluation, written alone in class (criterion C)"], doc: "assets/worksheets/myp4/trolley-practical.pdf", soi_link: "You find out how the resultant force on a trolley changes its acceleration. The same relationship tells engineers how hard brakes and tyres must push to stop a car in time."}
+      - {k: sec, t: "2.7 Momentum", n: 2, ki: "materials/myp4/momentum"}
+      - {k: sec, t: "2.8 Energy, braking and crashes", n: 2, ki: "materials/myp4/energy-braking-and-crashes"}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."], doc: "assets/worksheets/myp4/practice-test-road-safety-end-of-unit.pdf"}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp4/practice-test-road-safety-end-of-unit.pdf", soi_link: "You use vectors, graphs and the equations of motion to predict how a car speeds up, brakes and collides, and you explain with Newton's laws, momentum and energy why safety features protect the people inside."}
+      - {k: d, t: "Criterion D task: Car safety technology: should it be mandatory if it makes cars more expensive?", n: 2, f: "summative", parts: ["You get the task, look at the rubric and start your research. Go on at home.", "You write your answer alone in class, with your sources."], doc: "assets/worksheets/myp4/d-task-car-safety.pdf", soi_link: "You use stopping distance, momentum or energy to explain how a safety technology protects people, and you weigh whether it is fair to make it mandatory when it makes cars more expensive."}
       - {k: rev, t: "Test review and feedback"}
-      - {k: sec, t: "2.5 Newton's first and third laws", n: 2}
-      - {k: sec, t: "2.6 Newton's second law", n: 2}
-      - {k: prac, t: "Semi-open practical: How does the accelerating force affect the acceleration of a trolley?", n: 4, f: "summative", skills: ["materials/myp4/structure-of-a-lab-report", "materials/myp4/uncertainties", "materials/myp4/reliability-and-validity"], parts: ["Practice: plan an investigation and choose a good range of values", "Assessed: write your own plan (criterion B)", "Assessed: do the practical and collect your data", "Assessed: process your data and write your report in class (criterion C)"]}
-      - {k: sec, t: "2.7 Momentum", n: 2}
-      - {k: sec, t: "2.8 Mechanical energy and its conservation", n: 2}
-      - {k: test, t: "End-of-unit test", f: "summative"}
-      - {k: rev, t: "Test review and feedback"}
-      - {k: d, t: "Criterion D task: Car safety technology: should it be mandatory if it makes cars more expensive?", n: 2, f: "summative"}
   - kind: subj
     subject: "Biology"
     title: "Cells and Genes: cell structure and transport"
