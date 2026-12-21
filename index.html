@@ -87,6 +87,8 @@ td.off{color:var(--soft)}
 .plan td.pick,.plan td.pick:hover{box-shadow:inset 0 0 0 3px var(--pinkfill)}
 .plan tr.det td{background:var(--lime);padding:14px 16px 16px}.plan tr.det .mat{margin-top:10px}.plan tr.det .dt{font-size:18px;line-height:1.35;margin:2px 0 0}
 .kc .ex{display:block;margin-top:3px;font-size:15px;color:var(--soft)}
+.kc .lpa{display:block}.kc .lpa+.lpa{margin-top:10px}
+.sa .rel{display:block;margin-top:4px;color:var(--soft)}.sa .rel b{font-weight:600}
 .lab.sah{margin-top:24px}.sa{list-style:none;padding:0;margin:0}.sa li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}.sa b{font-weight:700}
 .hol{padding:28px;border:1px solid var(--line);font-size:18px}
 @media(max-width:600px){.wkcol{display:none}}
@@ -295,9 +297,10 @@ for(const g of G){
   const f=SRC['myp'+g.slice(4)],lessons=[],units=[];FR[g]=[];
   f.units.forEach(u=>{
     const ls=[];
-    u.lessons.forEach(it=>{const n=it.n||1;for(let i=1;i<=n;i++){lessons.push([0,it.k==='nos'&&it.ki&&isSkill(it.ki)&&PT[it.ki]?PT[it.ki]:it.t,it.k,it.f||'',n>1&&['prac','oip','d'].includes(it.k)?i+'/'+n:'',it.ki||'',(it.parts||[])[i-1]||'',it.doc||'',(it.docs||[])[i-1]||[],it.skills||[]]);ls.push(lessons.length)}});
-    if(u.kind==='subj')FR[g].push([u.title,u.key_concept,u.related_concepts,u.global_context,u.soi,[u.questions.factual,u.questions.conceptual,u.questions.debatable],u.exploration,u.atl,u.status]);
-    else if(u.kind==='start')START[g]=[u.title,u.text];else END[g]=[u.title,u.text];
+    u.lessons.forEach(it=>{const n=it.n||1;for(let i=1;i<=n;i++){lessons.push([0,it.k==='nos'&&it.ki&&isSkill(it.ki)&&PT[it.ki]?PT[it.ki]:it.t,it.k,it.f||'',n>1&&['prac','oip','d'].includes(it.k)?i+'/'+n:'',it.ki||'',(it.parts||[])[i-1]||'',it.doc||'',(it.docs||[])[i-1]||[],it.skills||[],it.soi_link||'']);ls.push(lessons.length)}});
+    const fr=u.key_concept?[u.title,u.key_concept,u.related_concepts,u.global_context,u.soi,[u.questions.factual,u.questions.conceptual,u.questions.debatable],u.exploration,u.atl,u.status,u.learner_profile||[]]:null;
+    if(u.kind==='subj')FR[g].push(fr);
+    else if(u.kind==='start')START[g]=[u.title,u.text,fr];else END[g]=[u.title,u.text];
     const nt=u.lessons.filter(x=>x.k==='test').reduce((a,x)=>a+(x.n||1),0);
     units.push({kind:u.kind,subject:u.subject,chapters:u.kind==='subj'?Array.from({length:nt},(_,i)=>i+1):undefined,ls,sheet:u.sheet||'',data:u.data||''});
   });
@@ -320,13 +323,13 @@ const M={};
 for(const g of G){
   const gd=DATA.grades[g],uo={};
   gd.units.forEach((u,i)=>u.ls.forEach(n=>uo[n]=i));
-  const ls=gd.lessons.map((l,i)=>({n:i+1,w:l[0],s:l[1],k:l[2],f:l[3],p:l[4],ki:l[5],pt:l[6],doc:l[7],docs:l[8],sk:l[9],u:uo[i+1]}));
+  const ls=gd.lessons.map((l,i)=>({n:i+1,w:l[0],s:l[1],k:l[2],f:l[3],p:l[4],ki:l[5],pt:l[6],doc:l[7],docs:l[8],sk:l[9],so:l[10],u:uo[i+1]}));
   const byW={};ls.forEach(l=>(byW[l.w]=byW[l.w]||[]).push(l));
   for(const w in byW){const pos=TT[g].map((d,i)=>i).filter(i=>!closed(+w,TT[g][i]));byW[w].forEach((l,j)=>{l.c=pos[j];l.d=TT[g][pos[j]]})}
   const units=gd.units.map((u,i)=>{
     const L=ls.filter(l=>l.u===i),ws=L.map(l=>l.w);
     let t,sub,fr=null,txt='';
-    if(u.kind==='start'){[t,txt]=START[g];sub='nos'}
+    if(u.kind==='start'){[t,txt,fr]=START[g];sub='nos'}
     else if(u.kind==='end'){[t,txt]=END[g];sub='open'}
     else{const f=FR[g][gd.units.slice(0,i).filter(x=>x.kind==='subj').length];t=f[0];fr=f;sub=SUB[u.subject]}
     const w0=Math.min(...ws),w1=Math.max(...ws);
@@ -575,18 +578,19 @@ function sumT(g,u){
   if(!it.length)return '';
   const cr=l=>l.k==='test'?'A':l.k==='prac'?(l.s.startsWith('Guided')?'C':'B C'):'D';
   const nm=l=>l.s;
-  return '<p class="lab sah">'+'Summative assessment'+'</p><ul class="sa">'+it.map(l=>'<li><b>'+cr(l)+'</b><span>'+esc(nm(l))+' <span class="soft">· week '+l.w+'</span></span></li>').join('')+'</ul>';
+  return '<p class="lab sah">'+'Summative assessment'+'</p><ul class="sa">'+it.map(l=>'<li><b>'+cr(l)+'</b><span>'+esc(nm(l))+' <span class="soft">· week '+l.w+'</span>'+(l.so?'<span class="rel"><b>Link to the statement of inquiry:</b> '+esc(l.so)+'</span>':'')+'</span></li>').join('')+'</ul>';
 }
 function unitBand(g,u){
   const m=M[g];
   let meta=(u.kind==='subj'?uname(g,u)+' · '+u.subject:u.kind==='start'?'All grades start here':'End of the semester')+' · '+(u.w0===u.w1?'week '+u.w0:'weeks '+u.w0+'–'+u.w1);
   if(u.kind==='subj'){const k=subjN(g,u);const sn=[...new Set(u.L.filter(l=>l.k==='sec').map(l=>l.s.split(' ')[0]))];meta+=' · sections '+sn[0]+'–'+sn[sn.length-1]}
   let h='<section class="band unit '+(u.kind==='subj'?u.sub:'')+'" id="u'+u.i+'"><div class="in"><p class="um">'+esc(meta)+'</p><h2>'+esc(u.t)+'</h2>';
+  if(u.kind!=='subj')h+='<p class="lead" style="margin:12px 0 24px">'+esc(u.txt)+'</p>';
   if(u.fr){const f=u.fr;
     h+='<div class="frame"><div><p class="lab">Statement of inquiry</p><p class="soi">'+esc(f[4])+'</p><dl class="qs">'+['Factual','Conceptual','Debatable'].map((q,i)=>'<div><dt>'+q+'</dt><dd>'+esc(f[5][i])+'</dd></div>').join('')+'</dl>'
       +sumT(g,u)+'</div>'
-      +'<dl class="kc"><div><dt>Key concept</dt><dd>'+esc(f[1])+'</dd></div><div><dt>Related concepts</dt><dd>'+esc(f[2])+'</dd></div><div><dt>Global context</dt><dd>'+esc(f[3])+(f[6]?'<span class="ex">'+esc(f[6])+'</span>':'')+'</dd></div>'+(f[7]?'<div><dt>ATL skill</dt><dd>'+esc(f[7])+'</dd></div>':'')+'</dl></div>';
-  } else h+='<p class="lead" style="margin:12px 0 24px">'+esc(u.txt)+'</p>';
+      +'<dl class="kc"><div><dt>Key concept</dt><dd>'+esc(f[1])+'</dd></div><div><dt>Related concepts</dt><dd>'+esc(f[2])+'</dd></div><div><dt>Global context</dt><dd>'+esc(f[3])+(f[6]?'<span class="ex">'+esc(f[6])+'</span>':'')+'</dd></div>'+(f[7]?'<div><dt>ATL skill</dt><dd>'+esc(f[7])+'</dd></div>':'')+(f[9].length?'<div><dt>Learner profile</dt><dd>'+f[9].map(p=>'<span class="lpa">'+esc(p.name)+'<span class="ex">'+esc(p.text)+'</span></span>').join('')+'</dd></div>':'')+'</dl></div>';
+  }
   h+=planTable(g,u)+mats(g,u);
   return h+'</div></section>';
 }

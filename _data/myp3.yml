@@ -1,4 +1,5 @@
 # MYP 3: units and lessons in teaching order.
+# A unit (also the introduction unit) can have learner_profile = a list of {name: attribute, text: what you do}. A summative lesson can have soi_link = how the task links to the statement of inquiry.
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
 # f = formative / summative (only for assessed work).
@@ -7,6 +8,19 @@ units:
   - kind: start
     title: "Introduction week"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
+    key_concept: "Relationships"
+    related_concepts: "Evidence, patterns"
+    global_context: "Scientific and technical innovation"
+    exploration: "How a sharp question and repeated measurements make a new finding worth trusting."
+    soi: "A sharp question and repeated measurements let us trust the relationship we find."
+    questions:
+      factual: "What makes a research question testable?"
+      conceptual: "How do repeats and a mean make a result more reliable?"
+      debatable: "Is it honest to leave an anomaly out of your mean?"
+    atl: "Communication: write a sharp research question and a hypothesis with a reason."
+    learner_profile:
+      - {name: "Inquirers", text: "You turn a vague question into one you can test."}
+      - {name: "Principled", text: "You explain openly which results you leave out and why."}
     lessons:
       - {k: nos, t: "Investigating: research question and hypothesis", n: 2, ki: "materials/myp3/research-questions-and-hypotheses"}
       - {k: nos, t: "Measuring: repeats, means and anomalies", n: 2, ki: "materials/myp3/repeats-averages-anomalies"}
@@ -24,6 +38,9 @@ units:
       conceptual: "Why does a stack of paper cake cases fall faster than one case, while a hammer and a feather fall equally fast on the Moon?"
       debatable: "Should Norway spend money on launching rockets from Andøya?"
     atl: "Thinking: test a model with your own measurements and say where it fits and where it does not."
+    learner_profile:
+      - {name: "Thinkers", text: "You test a model with your own measurements and say where it fits and where it fails."}
+      - {name: "Open-minded", text: "You see how Galileo’s models replaced Aristotle’s ideas, and you weigh both sides of the Andøya question."}
     sheet: "assets/worksheets/myp3/classical-mechanics-1-status-sheet.pdf"
     lessons:
       - {k: sec, t: "1.1 The steady-speed model", n: 2, ki: "materials/myp3/steady-speed-model"}
@@ -33,7 +50,7 @@ units:
       - {k: sec, t: "1.4 Gravitational force and g", n: 2, ki: "materials/myp3/gravity-and-g"}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."], doc: "assets/worksheets/myp3/practice-test-classical-mechanics-1-end-of-unit.pdf"}
-      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."]}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], soi_link: "You use the steady-speed model and the constant-acceleration model to predict motions, and you decide where a model fits: a falling object with and without air, on Earth and on the Moon."}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj

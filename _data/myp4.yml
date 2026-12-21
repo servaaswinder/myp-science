@@ -1,4 +1,5 @@
 # MYP 4: units and lessons in teaching order.
+# A unit (also the introduction unit) can have learner_profile = a list of {name: attribute, text: what you do}. A summative lesson can have soi_link = how the task links to the statement of inquiry.
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
 # f = formative / summative (only for assessed work).
@@ -7,6 +8,19 @@ units:
   - kind: start
     title: "Introduction week"
     text: "We start with how scientists work. You practise the skills you need in every practical this semester."
+    key_concept: "Relationships"
+    related_concepts: "Evidence, consequences"
+    global_context: "Scientific and technical innovation"
+    exploration: "How medicines and new products are tested before people trust them."
+    soi: "We can only trust a conclusion when the method is valid and the results are reliable. The uncertainty shows how far we can trust them."
+    questions:
+      factual: "What is the difference between reliable and valid?"
+      conceptual: "How does the uncertainty of a measurement change what you can conclude?"
+      debatable: "Is one study enough to act on, or should we wait until others have repeated it?"
+    atl: "Research (information literacy): collect, record and verify data, with the uncertainty of each measurement."
+    learner_profile:
+      - {name: "Thinkers", text: "You judge a method on reliability and validity."}
+      - {name: "Reflective", text: "You look back at your own method and name what to improve."}
     lessons:
       - {k: nos, t: "Investigating: reliable and valid", ki: "materials/myp4/reliability-and-validity"}
       - {k: nos, t: "Measuring: uncertainties", ki: "materials/myp4/uncertainties"}
@@ -25,6 +39,9 @@ units:
       conceptual: "Why is mass conserved in a chemical reaction?"
       debatable: "Should Norway pay to store CO2 under the North Sea?"
     atl: "Communication (communication skills): use chemical symbols, formulas and IUPAC names accurately."
+    learner_profile:
+      - {name: "Communicators", text: "You use chemical symbols, formulas, equations and IUPAC names accurately."}
+      - {name: "Knowledgeable", text: "You use your chemistry to understand a local issue of global significance: where the CO2 from our reactions ends up."}
     sheet: "assets/worksheets/myp4/reactions-and-bonding-2-status-sheet.pdf"
     data: "assets/worksheets/data-sheet-chemistry.pdf"
     lessons:
@@ -41,7 +58,7 @@ units:
       - {k: sec, t: "1.8 Naming molecular compounds", ki: "materials/myp4/naming-molecular-compounds"}
       - {k: buf, t: "Buffer: catch-up before the winter break"}
       - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."], doc: "assets/worksheets/myp4/practice-test-reactions-and-bonding-2-end-of-unit.pdf"}
-      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp4/practice-test-reactions-and-bonding-2-end-of-unit.pdf"}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp4/practice-test-reactions-and-bonding-2-end-of-unit.pdf", soi_link: "You balance equations and calculate reacting masses to track every substance in a reaction, including the CO2 that ends up in the air or the ocean, and you explain why mass is conserved."}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
