@@ -4,7 +4,7 @@ title: Acids, bases, pH and indicators
 grade: MYP 3
 gid: myp3
 unit: "Matter: bonding, solutions and acids"
-why: "Orange juice makes your tongue tingle and hand soap feels slippery. Both effects come from the pH of the liquid, and the pH decides what a liquid does to your teeth, your skin and a lake."
+why: "Orange juice makes your tongue tingle and a bar of soap feels slippery. Both effects come from the pH of the liquid, and the pH decides what a liquid does to your teeth, your skin and a lake."
 ---
 
 ## Key ideas
