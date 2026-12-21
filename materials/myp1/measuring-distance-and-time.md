@@ -36,7 +36,7 @@ To change a unit, you multiply or divide. Going to a bigger unit gives a smaller
 
 Example. A trail is 3500 m long. A km is bigger than a m, so divide: 3500 ÷ 1000 = 3.5 km.
 
-Example. A walk takes 45 min. An hour is bigger than a minute, so divide: 45 ÷ 60 = 0.75 h. It is not 0.45 h, because an hour has 60 minutes and not 100.
+Example. A walk takes 30 min. An hour is bigger than a minute, so divide: 30 ÷ 60 = 0.5 h. It is not 0.30 h, because an hour has 60 minutes and not 100.
 
 ### Timing with a stopwatch
 
@@ -71,13 +71,13 @@ Example. A student times a 40 m dash three times: 6.8 s, 7.1 s and 6.9 s. The su
 
 {:start="3"}
 3. Calculate each length in the unit in brackets.
-    1. 180 cm (m)
+    1. 460 cm (m)
     2. 6200 m (km)
     3. 2.4 km (m)
 4. Explain why a trundle wheel is a better tool than a metre stick for the length of a school yard.
 5. Calculate each time in the unit in brackets.
     1. 210 s (min)
-    2. 45 min (h)
+    2. 24 min (h)
     3. 2.5 min (s)
 6. A coach times a cyclist over one lap of a school field. The three times are 31.2 s, 30.8 s and 31.6 s. Calculate the mean time. Give it with one decimal.
 
@@ -92,9 +92,9 @@ Example. A student times a 40 m dash three times: 6.8 s, 7.1 s and 6.9 s. The su
 
 1. a) A ruler. b) A tape measure. c) A trundle wheel. d) A metre stick or a tape measure.
 2. 100 cm make 1 m. 1000 m make 1 km.
-3. a) Divide by 100: 180 ÷ 100 = 1.8 m. b) Divide by 1000: 6200 ÷ 1000 = 6.2 km. c) Multiply by 1000: 2.4 × 1000 = 2400 m.
+3. a) Divide by 100: 460 ÷ 100 = 4.6 m. b) Divide by 1000: 6200 ÷ 1000 = 6.2 km. c) Multiply by 1000: 2.4 × 1000 = 2400 m.
 4. A metre stick is only 1 m long. For a yard of, say, 60 m you must move it 60 times. At every move you can make a small mistake, and the mistakes add up. A trundle wheel rolls along the whole distance in one go.
-5. a) Divide by 60: 210 ÷ 60 = 3.5 min. b) 45 ÷ 60 = 0.75 h. c) Multiply by 60: 2.5 × 60 = 150 s.
+5. a) Divide by 60: 210 ÷ 60 = 3.5 min. b) 24 ÷ 60 = 0.4 h. c) Multiply by 60: 2.5 × 60 = 150 s.
 6. The sum is 31.2 + 30.8 + 31.6 = 93.6 s. The mean is 93.6 ÷ 3 = 31.2 s.
 7. The second coach. One length takes a swimmer about 20 s, and 200 m takes about 2 min. A mistake of 0.2 s is a bigger part of 20 s than of 120 s. So the time of the second coach is closer to the real time.
 8. The rule says that nobody can react to the gun in less than 0.1 s. A runner who moves 0.08 s after the gun was not reacting. The runner guessed when the gun would go off.

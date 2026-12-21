@@ -58,7 +58,7 @@ A line pulls a fish with 15 N to the right. With 1 cm for 10 N, the arrow is 15 
 4. Identify the force in each case. State if it is a contact force or a non-contact force.
     1. A ski lift cable pulls a skier up the hill.
     2. A leaf falls from a birch tree.
-    3. A magnet turns a compass needle.
+    3. A magnet pulls a paper clip across a desk.
     4. The floor pushes up on a dancer.
 5. A boy pushes a shopping trolley forwards with 25 N. Draw the trolley as a box with a dot and the force arrow. Use 1 cm for 5 N. State the length of the arrow.
 6. A book lies on a shelf. Gravity pulls it down with 6 N. The shelf pushes it up with 6 N. Draw both arrows from one dot. Use 1 cm for 2 N.

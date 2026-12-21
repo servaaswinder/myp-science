@@ -18,9 +18,9 @@ A **variable** is something you can change or measure. It has a number and a uni
 
 ### The five parts
 
-**1. A question you can test.** Measurements must be able to answer it. "Which sugar dissolves best?" does not work, because nobody can measure "best". Write it like this: "How does … affect …?"
+**1. A question you can test.** Measurements must be able to answer it. "Which paper towel is the best?" does not work, because nobody can measure "best". Write it like this: "How does … affect …?"
 
-**2. A prediction with a reason.** Say what you think will happen, and why. "I think sugar dissolves faster in warm water, because …" The reason must come from science, not from a feeling.
+**2. A prediction with a reason.** Say what you think will happen, and why. "I think ice melts faster in warm water, because …" The reason must come from science, not from a feeling.
 
 **3. The variables.** There are three kinds.
 
@@ -38,17 +38,17 @@ Write down how you keep each control variable the same. "Same cup" is a start. "
 
 ### A worked plan
 
-A class wants to know if the temperature of water changes how fast sugar dissolves.
+A class wants to know if the temperature of water changes how fast ice melts.
 
-1. Question: How does the temperature of the water affect the time a sugar cube takes to dissolve?
-2. Prediction: I think the cube dissolves faster in warmer water, because the particles in warm water move faster and hit the sugar more often.
-3. I change: the temperature (10, 20, 30, 40 °C). I measure: the time in s. I keep the same: the size of the cube, the amount of water, the cup and the stirring.
-4. Method: Pour 100 mL of water into the cup. Use a thermometer to check the temperature. Drop in one cube and start the stopwatch. Stir slowly, once every second. Stop the watch when you see no sugar. Do this three times for each temperature.
+1. Question: How does the temperature of the water affect the time an ice cube takes to melt?
+2. Prediction: I think the ice cube melts faster in warmer water, because warmer water gives more heat to the ice each second.
+3. I change: the temperature (10, 20, 30, 40 °C). I measure: the time in s. I keep the same: the size of the ice cube, the amount of water and the cup. I do not stir.
+4. Method: Pour 200 mL of water into the cup. Use a thermometer to check the temperature. Drop in one ice cube and start the stopwatch. Stop the watch when you see no ice. Do this three times for each temperature.
 5. Table: four columns, for the temperature (°C), time 1 (s), time 2 (s) and time 3 (s).
 
 ### A common mistake
 
-Many plans change two things at once. A student drops a whole cube into warm water and a crushed cube into cold water. Now the result could come from the temperature or from the size of the sugar. You cannot tell. Change one thing only.
+Many plans change two things at once. A student drops a big ice cube into warm water and a small ice cube into cold water. Now the result could come from the temperature or from the size of the ice cube. You cannot tell. Change one thing only.
 
 ## Check your understanding
 
@@ -68,7 +68,7 @@ Many plans change two things at once. A student drops a whole cube into warm wat
 ### Challenging
 
 {:start="7"}
-7. A plan says: "I will time the sugar cube one time for each temperature." Suggest what is wrong, and how to improve it.
+7. A plan says: "I will time the ice cube one time for each temperature." Suggest what is wrong, and how to improve it.
 
 <details markdown="1">
 <summary>Answers</summary>

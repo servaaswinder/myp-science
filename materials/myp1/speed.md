@@ -23,7 +23,7 @@ You need a distance and a time, so measure them first, as in [Measuring: distanc
 
 ### Speed is distance in one second
 
-A swimmer swims 100 m in 50 s. In 50 s she goes 100 m, so in 1 s she goes half of that.
+A swimmer swims 100 m in 50 s. In 50 s she goes 100 m. So in 1 s she goes 100 ÷ 50 = 2 m.
 
 speed = distance ÷ time = 100 m ÷ 50 s = 2 m/s
 
@@ -60,19 +60,19 @@ A speed that you work out from a whole trip is always an average.
 
 1. State the formula for speed. State the unit of speed when the distance is in metres and the time is in seconds.
 2. A horse trots 120 m in 24 s. Calculate its speed.
-3. A boat sails 36 km in 2 h. Calculate its speed.
+3. A boat sails 42 km in 3 h. Calculate its speed.
 
 ### Advanced
 
 {:start="4"}
 4. A runner goes 90 m in 18 s. A scooter goes 140 m in 35 s. Calculate which one is faster.
 5. A student says: "The runner who goes the furthest is the fastest." Explain why the student can be wrong.
-6. A school bus drives 24 km in 0.5 h. Its speedometer shows 0 km/h at a stop sign. Calculate the average speed of the bus. Explain why the speedometer shows a different number.
+6. A delivery van drives 24 km in 0.5 h. Its speedometer shows 0 km/h at a stop sign. Calculate the average speed of the van. Explain why the speedometer shows a different number.
 
 ### Challenging
 
 {:start="7"}
-7. Look back at [Measuring: distance and time]({{ site.baseurl }}/materials/myp1/measuring-distance-and-time). A student walks 20 m three times. The times are 15.2 s, 14.8 s and 15.4 s. Calculate the mean time. Then calculate the speed of the student in m/s. Give both with one decimal.
+7. Look back at [Measuring: distance and time]({{ site.baseurl }}/materials/myp1/measuring-distance-and-time). A toy boat sails 20 m across a pond. A girl times it three times. The times are 15.2 s, 14.8 s and 15.4 s. Calculate the mean time. Then calculate the speed of the boat in m/s. Give both with one decimal.
 8. A skater goes at 8 m/s for 10 s. Calculate how far the skater goes. Explain how you worked it out.
 
 <details markdown="1">
@@ -80,10 +80,10 @@ A speed that you work out from a whole trip is always an average.
 
 1. speed = distance ÷ time. The unit is metres per second (m/s).
 2. speed = 120 m ÷ 24 s = 5 m/s.
-3. speed = 36 km ÷ 2 h = 18 km/h.
+3. speed = 42 km ÷ 3 h = 14 km/h.
 4. The runner: 90 ÷ 18 = 5 m/s. The scooter: 140 ÷ 35 = 4 m/s. The runner is faster.
 5. The runner who goes the furthest may also take the longest time. Speed needs the distance and the time. For example, 400 m in 100 s is 4 m/s, and 100 m in 20 s is 5 m/s. The second runner is faster, but went less far.
-6. The average speed is 24 km ÷ 0.5 h = 48 km/h. The speedometer shows the speed at one moment. At the stop sign the bus stands still, so it shows 0 km/h. At other moments it shows more or less than 48 km/h.
+6. The average speed is 24 km ÷ 0.5 h = 48 km/h. The speedometer shows the speed at one moment. At the stop sign the van stands still, so it shows 0 km/h. At other moments it shows more or less than 48 km/h.
 7. The sum is 15.2 + 14.8 + 15.4 = 45.4 s. The mean is 45.4 ÷ 3 = 15.1 s. The speed is 20 m ÷ 15.1 s = 1.3 m/s.
 8. In 1 s the skater goes 8 m. In 10 s the skater goes 10 times as far: 8 × 10 = 80 m.
 

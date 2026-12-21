@@ -29,7 +29,7 @@ Many people think that a race is only about strong legs. That is not true. At ra
 
 ### Wind and the resultant force
 
-Take the cyclist on a day without wind. Her legs push the bike forwards with 40 N. The air resistance pushes back with 40 N. The resultant force is 40 − 40 = 0 N. The forces are [balanced]({{ site.baseurl }}/materials/myp1/balanced-and-unbalanced-forces), so she keeps her speed.
+An inline skater skates along a flat road on a day without wind. Her legs push her forwards with 40 N. The air resistance pushes back with 40 N. The resultant force is 40 − 40 = 0 N. The forces are [balanced]({{ site.baseurl }}/materials/myp1/balanced-and-unbalanced-forces), so she keeps her speed.
 
 Now the wind blows from behind. This is a **tailwind**. The air moves along with her, so she meets less air each second. Her air resistance falls to 25 N. She pushes just as hard as before.
 
@@ -37,7 +37,7 @@ Now the wind blows from behind. This is a **tailwind**. The air moves along with
 2. The bigger force points forwards. The resultant force is 15 N forwards.
 3. The forces are unbalanced, so she speeds up.
 
-<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" font-size="16" fill="currentColor" role="img" aria-label="A box with a dot in the middle. From the dot an arrow of 40 N points right and an arrow of 25 N points left. On top of the 40 N arrow a short arrow in a second colour starts at the same dot and points right: the resultant force, 15 N." style="letter-spacing:0;word-spacing:0;display:block;width:100%;max-width:520px;height:auto;margin:16px 0"><rect x="150" y="22" width="46" height="40" fill="none" stroke="currentColor" stroke-width="2"/><line x1="173" y1="42" x2="325" y2="42" stroke="currentColor" stroke-width="2.2"/><polygon points="333,42 322,36.5 322,47.5"/><text x="300" y="34" text-anchor="middle">40 N</text><line x1="173" y1="42" x2="81" y2="42" stroke="currentColor" stroke-width="2.2"/><polygon points="73,42 84,36.5 84,47.5"/><text x="105" y="34" text-anchor="middle">25 N</text><line x1="173" y1="42" x2="225" y2="42" stroke="currentColor" stroke-width="3" style="stroke:var(--res);fill:var(--res)"/><polygon points="233,42 220,35.5 220,48.5" style="stroke:var(--res);fill:var(--res)"/><text x="190" y="70" text-anchor="start" style="fill:var(--res)">resultant force 15 N</text><circle cx="173" cy="42" r="3.6"/></svg><figcaption>A tailwind: the air resistance is only 25 N. The resultant force points the way of the bigger force, and its arrow lies on top of the 40 N arrow.</figcaption></figure>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" font-size="16" fill="currentColor" role="img" aria-label="A box with a dot in the middle. From the dot an arrow of 40 N points right and an arrow of 25 N points left. On top of the 40 N arrow a short arrow in a second colour starts at the same dot and points right: the resultant force, 15 N." style="letter-spacing:0;word-spacing:0;display:block;width:100%;max-width:520px;height:auto;margin:16px 0"><rect x="150" y="22" width="46" height="40" fill="none" stroke="currentColor" stroke-width="2"/><line x1="173" y1="42" x2="325" y2="42" stroke="currentColor" stroke-width="2.2"/><polygon points="333,42 322,36.5 322,47.5"/><text x="300" y="34" text-anchor="middle">40 N</text><line x1="173" y1="42" x2="81" y2="42" stroke="currentColor" stroke-width="2.2"/><polygon points="73,42 84,36.5 84,47.5"/><text x="105" y="34" text-anchor="middle">25 N</text><line x1="173" y1="42" x2="225" y2="42" stroke="currentColor" stroke-width="3" style="stroke:var(--res);fill:var(--res)"/><polygon points="233,42 220,35.5 220,48.5" style="stroke:var(--res);fill:var(--res)"/><text x="202" y="74" text-anchor="start" style="fill:var(--res)">resultant force 15 N</text><circle cx="173" cy="42" r="3.6"/></svg><figcaption>A tailwind: the air resistance is only 25 N. The resultant force points the way of the bigger force, and its arrow lies on top of the 40 N arrow.</figcaption></figure>
 
 A **headwind** blows in her face. It does the opposite: more air resistance, and a smaller resultant force.
 
@@ -52,7 +52,7 @@ In a 400 m race the runners stay in their own lane. The outer lane is longer rou
 3. Reason: the same distance for everyone makes it the same race.
 4. The other side: runners at the front cannot see the others, so it is hard to know who is ahead. But that does not change the distance.
 
-Notice that a fact can be checked, like the length of a lane. “It looks unfair” is only a value.
+A fact can be checked, like the length of a lane. “It looks unfair” is only a value.
 
 ## Check your understanding
 
