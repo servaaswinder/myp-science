@@ -3,7 +3,7 @@ layout: material
 title: "Graphs: bar charts"
 grade: MYP 2
 gid: myp2
-unit: Motion and Forces 2
+unit: "Mechanics: acceleration and friction"
 why: "Some experiments compare kinds of things: brands, materials, methods. A line graph does not work for those. A bar chart does."
 ---
 

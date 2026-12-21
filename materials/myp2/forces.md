@@ -3,7 +3,7 @@ layout: material
 title: Forces
 grade: MYP 2
 gid: myp2
-unit: Motion and Forces 2
+unit: "Mechanics: acceleration and friction"
 why: "You cannot see a force. You can only see what it does. If you know the forces on a thing, you can say what it will do next."
 ---
 

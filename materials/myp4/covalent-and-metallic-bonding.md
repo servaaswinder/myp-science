@@ -3,7 +3,7 @@ layout: material
 title: Covalent, giant covalent and metallic bonding
 grade: MYP 4
 gid: myp4
-unit: Reactions and Bonding 2
+unit: "Reactions: equations and bonding"
 why: "Candle wax melts above a small flame, a diamond is hard enough to cut glass and a copper wire carries a current. All three are held together by electrons, but in three different ways."
 ---
 

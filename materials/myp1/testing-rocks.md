@@ -3,7 +3,7 @@ layout: material
 title: Testing rocks
 grade: MYP 1
 gid: myp1
-unit: Earth and Rocks 1
+unit: "Earth and Space: rocks and landscapes"
 why: "A rock cannot tell you its name. Four simple tests give you clues. The clues tell you how the rock was formed."
 ---
 

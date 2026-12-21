@@ -3,7 +3,7 @@ layout: material
 title: The constant-acceleration model
 grade: MYP 3
 gid: myp3
-unit: Classical Mechanics 1
+unit: "Mechanics: models of motion"
 why: "A plane on a runway and a sledge on a hill get faster in the same simple way. One model predicts how fast they go and how far they get."
 ---
 

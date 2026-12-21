@@ -3,7 +3,7 @@ layout: material
 title: Ionic bonding, formulas and names
 grade: MYP 4
 gid: myp4
-unit: Reactions and Bonding 2
+unit: "Reactions: equations and bonding"
 why: "Table salt, limestone and rust are all built from ions. Once you know how ions form, you can work out the formula and the name of hundreds of compounds without learning them by heart."
 ---
 

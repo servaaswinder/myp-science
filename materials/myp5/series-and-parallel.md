@@ -3,7 +3,7 @@ layout: material
 title: "Resistors in series and parallel"
 grade: MYP 5
 gid: myp5
-unit: Electricity and Magnetism
+unit: "Electricity and Magnetism: resistance, power and magnets"
 why: "Every socket in a house, every lamp in a car and every cell in a battery pack is connected in series or in parallel. The choice decides how much current flows, and what happens when one part fails."
 ---
 

@@ -3,7 +3,7 @@ layout: material
 title: "Reacting masses"
 grade: MYP 4
 gid: myp4
-unit: Reactions and Bonding 2
+unit: "Reactions: equations and bonding"
 why: "A balanced equation is a recipe written in moles. With it you can predict how many grams of product a reaction will give before you start, in a crucible in the lab or in the exhaust of a car."
 ---
 

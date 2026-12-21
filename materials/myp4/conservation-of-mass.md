@@ -3,7 +3,7 @@ layout: material
 title: "Conservation of mass and balancing equations"
 grade: MYP 4
 gid: myp4
-unit: Reactions and Bonding 2
+unit: "Reactions: equations and bonding"
 why: "Atoms do not vanish in a reaction and they do not appear from nowhere. That one rule lets you check any chemical equation, and it explains where the mass of a burning fuel goes."
 ---
 

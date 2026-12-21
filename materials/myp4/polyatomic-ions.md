@@ -3,7 +3,7 @@ layout: material
 title: Polyatomic ions
 grade: MYP 4
 gid: myp4
-unit: Reactions and Bonding 2
+unit: "Reactions: equations and bonding"
 why: "Limestone, baking soda and most fertilisers contain ions that are made of several atoms. With one small table you can write the formula and the name of all of them."
 ---
 

@@ -3,7 +3,7 @@ layout: material
 title: Glaciers and fjords
 grade: MYP 1
 gid: myp1
-unit: Earth and Rocks 1
+unit: "Earth and Space: rocks and landscapes"
 why: "Many Norwegian fjords look as if the sea dug them. They were shaped by ice, and the same steep walls can drop rock into the water. Knowing how a fjord forms helps you judge how safe a fjord village is."
 photo: /assets/img/myp1/glaciers-and-fjords-top.jpg
 photo_alt: "Aerial view of a fjord in Lofoten, Norway. Steep mountains rise straight out of dark blue water, and a small village sits on a point of land."

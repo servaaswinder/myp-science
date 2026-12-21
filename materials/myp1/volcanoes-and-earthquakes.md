@@ -3,7 +3,7 @@ layout: material
 title: Volcanoes and earthquakes
 grade: MYP 1
 gid: myp1
-unit: Earth and Rocks 1
+unit: "Earth and Space: rocks and landscapes"
 why: "Earthquakes and volcanoes look wild, but they are not random. They follow a pattern that you can see on a map."
 photo: /assets/img/myp1/volcanoes-and-earthquakes-top.jpg
 photo_alt: "An aerial view of an eruption in Iceland. Orange lava glows in a crater, steam rises, and a field of black lava lies around it."

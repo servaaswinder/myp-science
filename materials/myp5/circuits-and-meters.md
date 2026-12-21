@@ -3,7 +3,7 @@ layout: material
 title: "Circuits, symbols and meters"
 grade: MYP 5
 gid: myp5
-unit: Electricity and Magnetism
+unit: "Electricity and Magnetism: resistance, power and magnets"
 why: "A circuit diagram is the shared language of everyone who designs or repairs anything electrical. And a meter only tells you something when it is connected the right way."
 ---
 

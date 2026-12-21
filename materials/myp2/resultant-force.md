@@ -3,7 +3,7 @@ layout: material
 title: The resultant force
 grade: MYP 2
 gid: myp2
-unit: Motion and Forces 2
+unit: "Mechanics: acceleration and friction"
 why: "Most things have more than one force on them. To know what a thing will do, you need all its forces together."
 ---
 

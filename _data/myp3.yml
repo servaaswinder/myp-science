@@ -3,6 +3,7 @@
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
 # f = formative / summative (only for assessed work).
+# A subject unit has title = "<line>: <topic>"; the site adds its step in the line (_data/lines.yml).
 grade: "MYP 3"
 units:
   - kind: start
@@ -26,7 +27,7 @@ units:
       - {k: nos, t: "Measuring: repeats, means and anomalies", n: 2, ki: "materials/myp3/repeats-averages-anomalies"}
   - kind: subj
     subject: "Physics"
-    title: "Classical Mechanics 1"
+    title: "Mechanics: models of motion"
     status: approved
     key_concept: "Relationships"
     related_concepts: "Movement, models"
@@ -55,7 +56,7 @@ units:
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Chemistry"
-    title: "Bonding, Acids and Bases 1"
+    title: "Matter: bonding, solutions and acids"
     status: prov
     key_concept: "Relationships"
     related_concepts: "Form, function"
@@ -87,7 +88,7 @@ units:
       - {k: d, t: "Criterion D task: Down the drain: should our school switch to greener cleaning products?", n: 2, f: "summative"}
   - kind: subj
     subject: "Biology"
-    title: "Body Systems 1"
+    title: "Human Body: digestion, breathing and circulation"
     status: prov
     key_concept: "Systems"
     related_concepts: "Form, function"

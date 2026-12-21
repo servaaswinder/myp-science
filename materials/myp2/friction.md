@@ -3,7 +3,7 @@ layout: material
 title: Friction
 grade: MYP 2
 gid: myp2
-unit: Motion and Forces 2
+unit: "Mechanics: acceleration and friction"
 why: "Without friction you could not walk, ride a bike or hold a pen. With too much friction, nothing slides. People pick their surfaces to get the friction they want."
 ---
 

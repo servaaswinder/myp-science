@@ -3,7 +3,7 @@ layout: material
 title: "Current, potential difference and resistance"
 grade: MYP 5
 gid: myp5
-unit: Electricity and Magnetism
+unit: "Electricity and Magnetism: resistance, power and magnets"
 why: "Every circuit, from a bike light to the national grid, is described with the same three quantities. Once you can tell them apart, the rest of this unit is a matter of putting numbers on them."
 ---
 

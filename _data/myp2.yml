@@ -7,6 +7,7 @@
 # docs = per lesson of a practical (or of a nos lesson) a list of pdfs {t: title, f: file}, e.g. instructions per group and a sheet per student,
 # parts = a note per lesson (the step of a practical, or what else happens that lesson).
 # skills = skill pages the lesson teaches or uses (a list of paths like ki). They show as buttons at the lesson and under Skills in the Library.
+# A subject unit has title = "<line>: <topic>"; the site adds its step in the line (_data/lines.yml).
 # A unit can have sheet = link to its status sheet (pdf). The unit's pdfs also show under the week plan.
 grade: "MYP 2"
 units:
@@ -31,7 +32,7 @@ units:
       - {k: nos, t: "Graphs: the line of best fit", ki: "materials/myp2/tables-and-line-graphs"}
   - kind: subj
     subject: "Physics"
-    title: "Motion and Forces 2"
+    title: "Mechanics: acceleration and friction"
     status: approved
     key_concept: "Relationships"
     related_concepts: "Movement, interaction"
@@ -65,7 +66,7 @@ units:
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Biology"
-    title: "Microbes and Disease"
+    title: "Human Body: microbes and disease"
     status: approved
     key_concept: "Systems"
     related_concepts: "Interaction, consequences"
@@ -94,7 +95,7 @@ units:
       - {k: d, t: "Criterion D task: Antibiotic resistance: should antibiotics be harder to get?", n: 2, f: "summative"}
   - kind: subj
     subject: "Physics"
-    title: "Energy 1"
+    title: "Energy: energy stores and transfers"
     status: approved
     key_concept: "Change"
     related_concepts: "Energy, transformation"

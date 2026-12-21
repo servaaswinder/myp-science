@@ -3,6 +3,7 @@
 # The site fills the lessons into the timetable from _data/calendar.yml, so weeks and days follow automatically.
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
 # f = formative / summative (only for assessed work).
+# A subject unit has title = "<line>: <topic>"; the site adds its step in the line (_data/lines.yml).
 grade: "MYP 5"
 units:
   - kind: start
@@ -27,7 +28,7 @@ units:
       - {k: nos, t: "Investigating: evaluating your method", ki: "materials/myp5/evaluating-a-method"}
   - kind: subj
     subject: "Physics"
-    title: "Electricity and Magnetism"
+    title: "Electricity and Magnetism: resistance, power and magnets"
     status: approved
     key_concept: "Systems"
     related_concepts: "Models, energy"
@@ -64,7 +65,7 @@ units:
       - {k: buf, t: "Buffer: catch-up or extra practice"}
   - kind: subj
     subject: "Chemistry"
-    title: "Stoichiometry and Acids"
+    title: "Reactions: stoichiometry and acids"
     status: approved
     key_concept: "Relationships"
     related_concepts: "Balance, transformation"
@@ -93,7 +94,7 @@ units:
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Biology"
-    title: "DNA and Heredity"
+    title: "Cells and Genes: DNA and heredity"
     status: approved
     key_concept: "Change"
     related_concepts: "Patterns, consequences"

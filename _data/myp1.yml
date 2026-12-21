@@ -7,6 +7,7 @@
 # docs = per lesson of a practical (or of a nos lesson) a list of pdfs {t: title, f: file}, e.g. instructions per group and a sheet per student,
 # parts = a note per lesson (the step of a practical, or what else happens that lesson).
 # skills = skill pages the lesson teaches or uses (a list of paths like ki). They show as buttons at the lesson and under Skills in the Library.
+# A subject unit has title = "<line>: <topic>"; the site adds its step in the line (_data/lines.yml).
 # A unit can have sheet = link to its status sheet (pdf). The unit's pdfs also show under the week plan.
 grade: "MYP 1"
 units:
@@ -35,7 +36,7 @@ units:
       - {k: prac, t: "First practical: What happens to the temperature of water when you keep heating it?", n: 2, f: "formative", skills: ["materials/myp1/bunsen-burner", "materials/myp1/measuring", "materials/myp1/line-graphs"], parts: ["Measure: heat the water, add cold water three times and write the temperature in your notebook", "Explain: draw your graph and compare it with your prediction"], docs: [[{t: "Instructions", f: "assets/worksheets/myp1/boiling-practical-1-instructions.pdf"}], [{t: "Instructions", f: "assets/worksheets/myp1/boiling-practical-2-instructions.pdf"}, {t: "Graph sheet", f: "assets/worksheets/myp1/boiling-practical-2-graph.pdf"}]]}
   - kind: subj
     subject: "Earth science"
-    title: "Earth and Rocks 1"
+    title: "Earth and Space: rocks and landscapes"
     status: approved
     sheet: "assets/worksheets/myp1/earth-and-rocks-1-status-sheet.pdf"
     key_concept: "Change"
@@ -65,7 +66,7 @@ units:
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Physics"
-    title: "Motion and Forces 1"
+    title: "Mechanics: speed and forces"
     status: prov
     key_concept: "Relationships"
     related_concepts: "Movement, evidence"
@@ -94,7 +95,7 @@ units:
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Biology"
-    title: "Living Things and Ecosystems 1"
+    title: "Ecosystems: living things and food webs"
     status: prov
     key_concept: "Systems"
     related_concepts: "Interaction, environment"

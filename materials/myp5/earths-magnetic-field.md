@@ -3,7 +3,7 @@ layout: material
 title: The Earth’s magnetic field
 grade: MYP 5
 gid: myp5
-unit: Electricity and Magnetism
+unit: "Electricity and Magnetism: resistance, power and magnets"
 why: "A compass works anywhere on Earth because the whole planet is a magnet. Its field also guides particles from the Sun towards the poles, where they paint the northern lights."
 photo: /assets/img/myp5/earths-magnetic-field-top.jpg
 photo_alt: "Green bands of northern lights in a dark sky full of stars, above a snowy landscape."
