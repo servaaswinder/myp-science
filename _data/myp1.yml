@@ -68,6 +68,7 @@ units:
     subject: "Physics"
     title: "Mechanics: speed and forces"
     status: approved
+    sheet: "assets/worksheets/myp1/mechanics-1-status-sheet.pdf"
     key_concept: "Relationships"
     related_concepts: "Movement, evidence"
     global_context: "Identities and relationships"
@@ -87,15 +88,15 @@ units:
       - {k: prac, t: "Semi-open practical: How does ramp height affect the average speed of a toy car?", n: 4, f: "summative", skills: ["materials/myp1/planning-a-fair-test", "materials/myp1/measuring-distance-and-time", "materials/myp1/line-graphs"], parts: ["Practice: plan a fair test for a different question. You get your practical sheet.", "Assessed: write your own plan on the front of the lab report worksheet (criterion B). Bring your practical sheet.", "Assessed: do the practical in your group and collect your data. Bring your practical sheet and your plan.", "Assessed: process your data and write your report alone on the back of the lab report worksheet (criterion C)."], doc: "assets/worksheets/myp1/ramp-practical.pdf"}
       - {k: sec, t: "2.3 Distance-time graphs", n: 2, ki: "materials/myp1/distance-time-graphs", skills: ["materials/myp1/line-graphs"]}
       - {k: sec, t: "2.4 Speeding up and slowing down", n: 2, ki: "materials/myp1/speeding-up-and-slowing-down"}
-      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."]}
-      - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."]}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."], doc: "assets/worksheets/myp1/practice-test-mechanics-1-mid-unit.pdf"}
+      - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."], doc: "assets/worksheets/myp1/practice-test-mechanics-1-mid-unit.pdf"}
       - {k: sec, t: "2.5 What is a force?", n: 2, ki: "materials/myp1/forces", parts: ["First 20 minutes: you get your mid-unit test back.", ""]}
       - {k: sec, t: "2.6 Measuring forces and weight", n: 2, ki: "materials/myp1/measuring-forces-and-weight", skills: ["materials/myp1/measuring", "materials/myp1/line-graphs"]}
       - {k: sec, t: "2.7 Balanced and unbalanced forces", n: 2, ki: "materials/myp1/balanced-and-unbalanced-forces"}
       - {k: sec, t: "2.8 Forces in sport", n: 2, ki: "materials/myp1/forces-in-sport", skills: ["materials/myp1/claim-and-evidence"]}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
-      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."]}
-      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."]}
+      - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."], doc: "assets/worksheets/myp1/practice-test-mechanics-1-end-of-unit.pdf"}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp1/practice-test-mechanics-1-end-of-unit.pdf", soi_link: "You use forces to explain how athletes speed up, slow down and turn, and you use careful measurements to judge whether a race was fair."}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
     subject: "Biology"
