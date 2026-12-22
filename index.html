@@ -493,7 +493,7 @@ function lmat(g,l){
   const ds=m.units[l.u]&&m.units[l.u].data?lk(m.units[l.u].data,'Data sheet (pdf)'):'';
   const prev=m.ls[l.n-2],afterTest=prev&&prev.k==='test';
   const sk=(l.sk||[]).map(p=>lk(p,'Skill: '+(PT[p]||p))).join('');
-  if(l.k==='sec'){const n=l.s.split(' ')[0];return (l.ki?lk(l.ki,'Key ideas and practice: '+l.s):a('Key ideas '+n)+a('Check your understanding '+n))+sk+(afterTest?sh:'')}
+  if(l.k==='sec'){const n=l.s.split(' ')[0];return (l.ki?lk(l.ki,'Key ideas and practice: '+l.s):a('Key ideas '+n)+a('Check your understanding '+n))+sk+l.docs.map(d=>lk(d.f,d.t+' (pdf)')).join('')+(afterTest?sh:'')}
   if(l.k==='test')return (l.doc?lk(l.doc,'Practice '+l.s.toLowerCase()+' (pdf)'):a('Practice '+l.s.toLowerCase()))+ds+sh;
   if(l.k==='rev')return sh+'<span class="soft">You get a copy of your test and the answers. Mark it yourself first, then compare with your teacher\'s marking.</span>';
   if(l.k==='prac')return (l.docs.length?l.docs.map(d=>lk(d.f,d.t+' (pdf)')).join(''):l.doc?lk(l.doc,'Practical sheet (pdf)'):a('Practical sheet'))+sk+'<button class="btn" data-go="lab">What goes in your lab report</button>'+a('Hand in through Toddle ↗');
@@ -558,7 +558,7 @@ function mats(g,u){
   if(u.data)doc(u.data,'Data sheet');
   u.L.forEach(l=>{
     if(l.k==='test')doc(l.doc,'Practice '+l.s.toLowerCase(),l.w);
-    if(l.k==='nos')l.docs.forEach(d=>doc(d.f,d.t,l.w));
+    if(l.k==='nos'||l.k==='sec')l.docs.forEach(d=>doc(d.f,d.t,l.w));
     if(l.k==='d'&&l.doc&&u.L.find(x=>x.k==='d'&&x.s===l.s)===l)doc(l.doc,'Criterion D task sheet',l.w);
     if(l.k==='prac'){const ps=u.L.filter(x=>x.k==='prac'&&x.s===l.s);
       if(ps.some(x=>x.docs.length))l.docs.forEach(d=>doc(d.f,'Practical'+(ps.length>1?' lesson '+(ps.indexOf(l)+1):'')+': '+d.t.toLowerCase(),l.w));
