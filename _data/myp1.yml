@@ -4,7 +4,7 @@
 # Lesson line: k = kind (nos, sec, test, rev, prac, d, oip, buf), t = title, n = number of lessons (default 1),
 # f = formative / summative (only for assessed work), ki = link to the lesson's explanation page (Key ideas and practice),
 # doc = link to a printable pdf for the lesson (practical sheet or practice test),
-# docs = per lesson of a practical (or of a nos lesson) a list of pdfs {t: title, f: file}, e.g. instructions per group and a sheet per student,
+# docs = per lesson of a practical (or of a nos or sec lesson) a list of pdfs {t: title, f: file}, e.g. instructions per group and a sheet per student,
 # parts = a note per lesson (the step of a practical, or what else happens that lesson).
 # skills = skill pages the lesson teaches or uses (a list of paths like ki). They show as buttons at the lesson and under Skills in the Library.
 # A subject unit has title = "<line>: <topic>"; the site adds its step in the line (_data/lines.yml).
@@ -55,7 +55,7 @@ units:
     lessons:
       - {k: sec, t: "1.1 Recap: the Earth’s layers, igneous and sedimentary rocks", ki: "materials/myp1/earth-layers-igneous-sedimentary", skills: ["materials/myp1/testing-rocks"]}
       - {k: sec, t: "1.2 Metamorphic rocks", n: 2, ki: "materials/myp1/metamorphic-rocks", skills: ["materials/myp1/testing-rocks"]}
-      - {k: sec, t: "1.3 The rock cycle", n: 2, ki: "materials/myp1/rock-cycle", skills: ["materials/myp1/claim-and-evidence"]}
+      - {k: sec, t: "1.3 The rock cycle", n: 2, ki: "materials/myp1/rock-cycle", skills: ["materials/myp1/claim-and-evidence"], docs: [[], [{t: "Question words in a test", f: "assets/worksheets/myp1/question-words.pdf"}]]}
       - {k: prac, t: "Guided practical: Which rock samples are igneous, sedimentary or metamorphic?", n: 2, f: "formative", skills: ["materials/myp1/testing-rocks", "materials/myp1/claim-and-evidence"], parts: ["Measure: learn the four tests and record what you see", "Conclude: decide the type of each rock in your group, test again if you are not sure, then write your claims alone (criterion C)"], docs: [[{t: "Instructions", f: "assets/worksheets/myp1/rock-practical-1-instructions.pdf"}, {t: "Observation table", f: "assets/worksheets/myp1/rock-practical-1-observation-table.pdf"}], [{t: "Instructions", f: "assets/worksheets/myp1/rock-practical-2-instructions.pdf"}, {t: "Claim sheet", f: "assets/worksheets/myp1/rock-practical-2-claims.pdf"}]]}
       - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."], doc: "assets/worksheets/myp1/practice-test-earth-and-rocks-1-mid-unit.pdf"}
       - {k: sec, t: "1.4 Plates and the moving crust", n: 2, parts: ["First 20 minutes: you get your mid-unit test back."], ki: "materials/myp1/plates"}
@@ -85,7 +85,8 @@ units:
     lessons:
       - {k: sec, t: "2.1 Measuring distance and time", n: 2, skills: ["materials/myp1/measuring-distance-and-time"]}
       - {k: sec, t: "2.2 Speed", n: 2, ki: "materials/myp1/speed", skills: ["materials/myp1/measuring-distance-and-time"], parts: ["", "You measure your own walking speed."]}
-      - {k: prac, t: "Semi-open practical: How does ramp height affect the average speed of a toy car?", n: 4, f: "summative", skills: ["materials/myp1/planning-a-fair-test", "materials/myp1/measuring-distance-and-time", "materials/myp1/line-graphs"], parts: ["Practice: plan a fair test for a different question. You get your practical sheet.", "Assessed: write your own plan on the front of the lab report worksheet (criterion B). Bring your practical sheet.", "Assessed: do the practical in your group and collect your data. Bring your practical sheet and your plan.", "Assessed: process your data and write your report alone on the back of the lab report worksheet (criterion C)."], doc: "assets/worksheets/myp1/ramp-practical.pdf"}
+      - {k: nos, t: "Investigating: planning a fair test", ki: "materials/myp1/planning-a-fair-test", docs: [[{t: "Swing test sheet", f: "assets/worksheets/myp1/planning-a-fair-test-swing.pdf"}]]}
+      - {k: prac, t: "Semi-open practical: How does ramp height affect the average speed of a toy car?", n: 3, f: "summative", skills: ["materials/myp1/planning-a-fair-test", "materials/myp1/measuring-distance-and-time", "materials/myp1/line-graphs"], parts: ["Criterion B, assessed: you try the ramp and write your own plan. Another group tests your plan, and you repair it.", "Criterion C starts: you measure in your group, work out the average speeds and start your report.", "Criterion C, assessed: you finish your graph and your report alone."], doc: "assets/worksheets/myp1/ramp-practical.pdf"}
       - {k: sec, t: "2.3 Distance-time graphs", n: 2, ki: "materials/myp1/distance-time-graphs", skills: ["materials/myp1/line-graphs"]}
       - {k: sec, t: "2.4 Speeding up and slowing down", n: 2, ki: "materials/myp1/speeding-up-and-slowing-down"}
       - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."], doc: "assets/worksheets/myp1/practice-test-mechanics-1-mid-unit.pdf"}

@@ -35,7 +35,7 @@ Some people think a force always needs touch. That is wrong. Gravity and magneti
 
 ### Drawing a force
 
-Start with a box and a dot in the middle. Draw each force as an arrow from the dot. The arrow points the way of the force. Choose a scale, for example 1 cm for 20 N, and write it down.
+Start with a box and a dot in the middle. Draw each force as an arrow from the dot. The arrow points the way of the force. Choose a scale, for example 1 cm for 20 N, and write it down. The short way to write it is 1 cm ≙ 20 N. The sign ≙ means “stands for”.
 
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 256" font-size="16" fill="currentColor" role="img" aria-label="A box with a dot in the middle. From the dot an arrow of 4 cm points up, labelled normal force 80 N, and an arrow of 4 cm points down, labelled gravity 80 N." style="letter-spacing:0;word-spacing:0;display:block;width:100%;max-width:380px;height:auto;margin:16px 0"><rect x="92.0" y="108.0" width="56" height="44" fill="none" stroke="currentColor" stroke-width="2"/><line x1="120" y1="130" x2="120" y2="42" stroke="currentColor" stroke-width="2.4"/><polygon points="120,34 114,47 126,47"/><line x1="120" y1="130" x2="120" y2="218" stroke="currentColor" stroke-width="2.4"/><polygon points="120,226 114,213 126,213"/><text x="132" y="56">normal force 80 N</text><text x="132" y="218">gravity 80 N</text><circle cx="120" cy="130" r="4"/></svg><figcaption>A rucksack on a bench. Scale: 1 cm stands for 20 N. Both arrows are 80 ÷ 20 = 4 cm long, so they have the same length. Both start at the dot.</figcaption></figure>
 
