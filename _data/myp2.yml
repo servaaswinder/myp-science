@@ -51,7 +51,7 @@ units:
     lessons:
       - {k: sec, t: "1.1 Speed", n: 2, ki: "materials/myp2/speed"}
       - {k: sec, t: "1.2 Distance-time and speed-time graphs", n: 2, ki: "materials/myp2/motion-graphs"}
-      - {k: sec, t: "1.3 Acceleration", n: 2, ki: "materials/myp2/acceleration"}
+      - {k: sec, t: "1.3 Acceleration", n: 2, ki: "materials/myp2/acceleration", docs: [[], [{t: "Question words in a test", f: "assets/worksheets/myp2/question-words.pdf"}]]}
       - {k: sec, t: "1.4 Solving problems about motion", n: 2, ki: "materials/myp2/solving-motion-problems", parts: ["", "You do the practice test, check it and fill in your status sheet."]}
       - {k: test, t: "Mid-unit test", f: "formative", parts: ["The test takes 20 minutes. Then you work in groups on the same questions."], doc: "assets/worksheets/myp2/practice-test-motion-and-forces-2-mid-unit.pdf"}
       - {k: sec, t: "1.5 Forces", n: 2, ki: "materials/myp2/forces", parts: ["", "First 20 minutes: you get your mid-unit test back."]}
