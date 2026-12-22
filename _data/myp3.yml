@@ -51,7 +51,7 @@ units:
       - {k: sec, t: "1.4 Gravitational force and g", n: 2, ki: "materials/myp3/gravity-and-g"}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: buf, t: "Recap before the test", parts: ["You do the practice test and fill in your status sheet."], doc: "assets/worksheets/myp3/practice-test-classical-mechanics-1-end-of-unit.pdf"}
-      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], soi_link: "You use the steady-speed model and the constant-acceleration model to predict motions, and you decide where a model fits: a falling object with and without air, on Earth and on the Moon."}
+      - {k: test, t: "End-of-unit test", f: "summative", parts: ["The test takes 30 minutes."], doc: "assets/worksheets/myp3/practice-test-classical-mechanics-1-end-of-unit.pdf", soi_link: "You use the steady-speed model and the constant-acceleration model to predict motions, and you decide where a model fits: a falling object with and without air, on Earth and on the Moon."}
       - {k: buf, t: "Buffer: catch-up or extra practice"}
       - {k: rev, t: "Test review and feedback"}
   - kind: subj
