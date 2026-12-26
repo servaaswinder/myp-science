@@ -1,0 +1,95 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:03.612
+This plane has to reach seventy metres per second to take off.
+
+00:00:03.612 --> 00:00:05.242
+That takes thirty-five seconds.
+
+00:00:05.242 --> 00:00:07.978
+The runway is one thousand five hundred metres long.
+
+00:00:07.978 --> 00:00:09.180
+Is that long enough?
+
+00:00:14.380 --> 00:00:15.889
+Start with something simpler.
+
+00:00:15.889 --> 00:00:19.370
+A chair on a chairlift moves at a steady five metres per second.
+
+00:00:20.170 --> 00:00:22.312
+Every second, it moves five metres.
+
+00:00:22.312 --> 00:00:27.574
+In the graph, that is one thin strip, one second wide and five metres per second high.
+
+00:00:27.574 --> 00:00:29.560
+Five times one is five metres.
+
+00:00:30.560 --> 00:00:32.753
+After sixty seconds there are sixty strips.
+
+00:00:32.753 --> 00:00:35.047
+Together they stand for three hundred metres.
+
+00:00:35.047 --> 00:00:37.390
+So the area under the line is the distance.
+
+00:00:38.590 --> 00:00:39.314
+Now the plane.
+
+00:00:39.314 --> 00:00:43.340
+It starts from rest, and every second it goes two metres per second faster.
+
+00:00:44.140 --> 00:00:46.522
+So every strip is higher than the one before.
+
+00:00:46.522 --> 00:00:49.530
+After thirty-five seconds, the strips form a triangle.
+
+00:00:50.530 --> 00:00:52.961
+Many people multiply seventy by thirty-five.
+
+00:00:52.961 --> 00:00:55.945
+That gives two thousand four hundred and fifty metres.
+
+00:00:55.945 --> 00:00:58.360
+In the graph, it is this whole rectangle.
+
+00:00:59.160 --> 00:01:01.870
+Which part of the rectangle did the plane really travel?
+
+00:01:07.070 --> 00:01:08.134
+Only the triangle.
+
+00:01:08.134 --> 00:01:11.326
+Turn it around, and it fits exactly on the empty part.
+
+00:01:11.326 --> 00:01:13.900
+So the triangle is half of the rectangle.
+
+00:01:14.900 --> 00:01:19.570
+Half times thirty-five times seventy is one thousand two hundred and twenty-five metres.
+
+00:01:20.770 --> 00:01:25.154
+The empty half would only count if the plane did seventy from the very first second.
+
+00:01:25.154 --> 00:01:27.600
+But it only reached seventy at the very end.
+
+00:01:28.600 --> 00:01:30.018
+So the runway is long enough.
+
+00:01:30.018 --> 00:01:33.590
+The plane takes off with two hundred and seventy-five metres to spare.
+
+00:01:36.290 --> 00:01:36.769
+Now you.
+
+00:01:36.769 --> 00:01:41.378
+A bus slows down evenly, from ten metres per second to zero, in four seconds.
+
+00:01:41.378 --> 00:01:44.640
+Sketch the graph. How far does the bus still travel?
+
