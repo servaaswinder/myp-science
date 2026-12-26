@@ -8,6 +8,8 @@ why: "Your mass is the same on Earth and on the Moon, but your weight is not. Th
 photo: /assets/img/myp3/gravity-and-g-top.jpg
 photo_alt: "An astronaut in a white space suit salutes next to a flag on the grey surface of the Moon. Behind him stand the lunar lander and a rover."
 photo_caption: "On the Moon in 1971. This astronaut has the same mass as on Earth, but only one sixth of his weight. Photo: NASA / David Scott, public domain"
+video: /assets/video/myp3/gravity-and-g
+video_caption: "Why astronauts float, although gravity still pulls on them. 2 min, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Credits are at the end of the video."
 ---
 
 ## Key ideas
