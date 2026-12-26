@@ -8,6 +8,8 @@ why: "A compass works anywhere on Earth because the whole planet is a magnet. It
 photo: /assets/img/myp5/earths-magnetic-field-top.jpg
 photo_alt: "Green bands of northern lights in a dark sky full of stars, above a snowy landscape."
 photo_caption: "The northern lights appear where the field lines of the Earth come down into the air. Photo: Stan Platt-Jones, Pexels"
+video: /assets/video/myp5/earths-magnetic-field
+video_caption: "Which pole lies in the Arctic, why a needle dips and what declination is. 1 min 58 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Credits are at the end of the video."
 ---
 
 ## Key ideas
