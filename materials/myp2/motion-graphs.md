@@ -5,6 +5,8 @@ grade: MYP 2
 gid: myp2
 unit: "Mechanics: acceleration and friction"
 why: "One graph can tell the story of a whole trip: where you hurried and where you waited. You need these graphs for the rest of this unit."
+video: /assets/video/myp2/motion-graphs
+video_caption: "One trip in two graphs. 2 min 32 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
 
 ## Key ideas
