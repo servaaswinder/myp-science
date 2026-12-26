@@ -8,6 +8,8 @@ why: "Antibiotics turned deadly infections into illnesses that doctors can treat
 photo: /assets/img/myp2/antibiotics-top.jpg
 photo_alt: "A round dish with a dark jelly. About forty white and yellow round colonies of mould grow on it, each with a fluffy edge."
 photo_caption: "Colonies of a Penicillium mould on an agar plate. The mould that Fleming found belongs to this group. Photo: CDC, Merle J. Selin, 1963, public domain."
+video: /assets/video/myp2/antibiotics
+video_caption: "Does an antibiotic make bacteria resistant? 2 min 4 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
 
 ## Key ideas
