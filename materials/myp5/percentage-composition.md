@@ -61,7 +61,7 @@ Use your data sheet.
 
 ### Basic
 
-1. Calculate the percentage by mass of calcium in gypsum, CaSO<sub>4</sub>.
+1. Calculate the percentage by mass of calcium in the mineral anhydrite, CaSO<sub>4</sub>.
 2. Calculate the mass of sodium in 250 g of baking soda, NaHCO<sub>3</sub>.
 3. 4.60 g of sodium reacts with oxygen and forms 6.20 g of sodium oxide. Find the empirical formula of sodium oxide.
 

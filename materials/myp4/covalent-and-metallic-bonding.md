@@ -45,7 +45,7 @@ An oxygen atom needs 2 electrons, so the two atoms of O<sub>2</sub> share two pa
 
 ### Small molecules melt easily
 
-Candle wax, water and oxygen are made of small molecules. The covalent bonds inside each molecule are strong, but the forces between one molecule and the next are weak. When such a substance melts or boils, only those weak forces are overcome, which takes little energy. Oxygen already boils at −183 °C, yet every molecule in the gas is still O<sub>2</sub>.
+Candle wax, water and oxygen are made of separate molecules. Even the long chains in wax are small compared with a giant structure. The covalent bonds inside each molecule are strong, but the forces between one molecule and the next are weak. When such a substance melts or boils, only those weak forces are overcome, which takes little energy. Oxygen already boils at −183 °C, yet every molecule in the gas is still O<sub>2</sub>.
 
 It is tempting to say that these substances melt easily because covalent bonds are weak, but no covalent bond breaks when wax melts. Molecules have no charge and their electrons are fixed in bonds, so these substances do not conduct electricity either.
 

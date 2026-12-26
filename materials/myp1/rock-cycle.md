@@ -61,7 +61,7 @@ Energy from the Sun drives the weather. The Sun warms air and water, so there is
 
 ### Reading a rock
 
-You cannot watch a rock form. It takes far too long. So scientists use what a rock looks like now as evidence for its route. Crystals in all directions tell you that melted rock cooled. Grains in layers tell you that sediment was pressed and glued. Bands tell you about heat and pressure. How you write this as a conclusion: [writing a claim with evidence]({{ site.baseurl }}/materials/myp1/claim-and-evidence).
+You cannot watch a rock form. It takes far too long. So scientists use what a rock looks like now as evidence for its route. Crystals of different minerals in all directions are a clue that melted rock cooled. Grains in layers tell you that sediment was pressed and glued. Bands tell you about heat and pressure. How you write this as a conclusion: [writing a claim with evidence]({{ site.baseurl }}/materials/myp1/claim-and-evidence).
 
 ## Check your understanding
 

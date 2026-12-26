@@ -7,7 +7,7 @@ unit: "Human Body: microbes and disease"
 why: "A cut, a sore throat, a cold: your body fights microbes all the time, and it usually wins. White blood cells do the work. They also explain why you rarely get some diseases twice."
 photo: /assets/img/myp2/white-blood-cells-top.jpg
 photo_alt: "A yellow cell with a rough surface lies against several long orange rods. The picture is in false colour on a dark blue background."
-photo_caption: "A phagocyte (yellow) and bacteria (orange). Scanning electron micrograph in false colour. Volker Brinkmann, Wikimedia Commons, CC BY 2.5."
+photo_caption: "A phagocyte (yellow) and bacteria (orange). Scanning electron micrograph in false colour. Volker Brinkmann, <a href='https://commons.wikimedia.org/wiki/File:Neutrophil_with_anthrax_copy.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by/2.5/'>CC BY 2.5</a>."
 video: /assets/video/myp2/white-blood-cells
 video_caption: "2 min 7 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
@@ -35,7 +35,7 @@ Some white blood cells are **phagocytes**. A phagocyte catches a microbe by wrap
 
 ### Antibodies fit one kind of microbe
 
-Phagocytes are quick, but they miss many microbes. Other white blood cells, the **lymphocytes**, make **antibodies**. An antibody is a chemical, not a cell. One end of it fits one kind of microbe, as a key fits one lock. A key for measles does not open the lock of the flu.
+Phagocytes are quick, but they miss many microbes. Other white blood cells, the **lymphocytes**, make **antibodies**. An antibody is a chemical, not a cell. The ends of its two arms fit one kind of microbe, as a key fits one lock. A key for measles does not open the lock of the flu.
 
 When antibodies stick to microbes, the microbes **clump** together. Phagocytes catch a clump more easily than a single microbe.
 

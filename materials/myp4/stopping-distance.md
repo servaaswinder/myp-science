@@ -23,11 +23,11 @@ A driver needs much longer, about 1 s, because the danger is not expected and th
 
 ### Thinking distance
 
-While the driver reacts, the car keeps its speed. On a motorway at 110 km/h, which is 30.6 m/s, a reaction time of 1.0 s gives a thinking distance of 30.6 m/s × 1.0 s = 30.6 m.
+While the driver reacts, the car keeps its speed. On a motorway at 110 km/h, which is 30.56 m/s, or about 30.6 m/s, a reaction time of 1.0 s gives a thinking distance of 30.6 m/s × 1.0 s = 30.6 m.
 
 ### Braking distance
 
-Then the brakes slow the car down with a roughly constant acceleration until v = 0. On a dry road that acceleration is about −8.0 m/s². The time is not given and not needed, so v² = u² + 2as gives 0 = 30.6² + 2 × (−8.0) × s, and the braking distance is s = 58 m. Altogether the car needs 30.6 m + 58 m ≈ 89 m to come to a stop.
+Then the brakes slow the car down with a roughly constant acceleration until v = 0. On a dry road that acceleration is about −8.0 m/s². The time is not given and not needed, so v² = u² + 2as gives 0 = 30.56² + 2 × (−8.0) × s, and the braking distance is s = 58 m. Altogether the car needs 30.6 m + 58 m ≈ 89 m to come to a stop.
 
 Because u is squared, half the speed gives a quarter of the braking distance. At 55 km/h it is only about 15 m, a quarter of 58 m. The graph shows how both parts grow with the speed on a dry road.
 

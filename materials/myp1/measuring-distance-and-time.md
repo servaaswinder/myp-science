@@ -4,7 +4,7 @@ title: "Measuring: distance and time"
 grade: MYP 1
 gid: myp1
 unit: "Mechanics: speed and forces"
-why: "A javelin throw is measured to the centimetre. A sprint is timed to a tenth of a second. Pick the wrong tool or press the stopwatch badly, and the winner can be the wrong person."
+why: "A javelin throw is measured to the centimetre. A big sprint race is timed to a hundredth of a second. Pick the wrong tool or press the stopwatch badly, and the winner can be the wrong person."
 ---
 
 ## Key ideas
@@ -84,7 +84,7 @@ Example. A student times a 40 m dash three times: 6.8 s, 7.1 s and 6.9 s. The su
 ### Challenging
 
 {:start="7"}
-7. One coach times a swimmer over one length of a 25 m pool. Another coach times a swimmer over 200 m. Each coach presses the stopwatch about 0.2 s late. Explain who can trust the time more.
+7. One coach times a swimmer over one length of a 25 m pool. Another coach times a swimmer over 200 m. The time of each coach is wrong by about 0.2 s. Explain who can trust the time more.
 8. A runner starts 0.08 s after the gun. Explain why this counts as a false start in athletics.
 
 <details markdown="1">

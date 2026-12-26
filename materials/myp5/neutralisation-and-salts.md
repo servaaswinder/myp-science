@@ -10,7 +10,7 @@ why: "Neutralisation is how a lake is rescued from acid rain, how a farmer sweet
 ## Key ideas
 
 <div class="key" markdown="1">
-An acid reacts with a base, a carbonate or a metal and always forms a **salt**.
+An acid reacts with a base, a carbonate or a reactive metal, and each time a **salt** forms.
 
 The name of the salt is the metal of the base (or carbonate or metal) followed by the negative ion of the acid: chloride, sulfate, nitrate or ethanoate.
 
@@ -27,7 +27,7 @@ A **salt** is an ionic compound in which the hydrogen of an acid is replaced by 
 |---|---|---|
 | a base (hydroxide or oxide) | salt + water | lithium hydroxide + nitric acid → lithium nitrate + water |
 | a carbonate | salt + water + carbon dioxide | magnesium carbonate + hydrochloric acid → magnesium chloride + water + carbon dioxide |
-| a metal | salt + hydrogen | zinc + hydrochloric acid → zinc chloride + hydrogen |
+| a reactive metal (zinc or magnesium, not copper) | salt + hydrogen | zinc + hydrochloric acid → zinc chloride + hydrogen |
 
 The first reaction is the **neutralisation**: the acid and the base cancel each other. The second one fizzes, because carbon dioxide escapes as a gas, and a few drops of limewater show it by turning milky. In the third, the metal takes the place of the hydrogen, and the hydrogen leaves as a gas that burns with a pop.
 

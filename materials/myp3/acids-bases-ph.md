@@ -60,7 +60,7 @@ An acid makes extra H<sup>+</sup> ions in water, and the more of them, the lower
 
 When you mix an acid and a base, the H<sup>+</sup> ions and the OH<sup>−</sup> ions pair up and form water. Fewer of one kind are left over, and the pH moves towards 7. This is **neutralisation**.
 
-Southern Norway has seen it on a large scale. Acid rain made many lakes and rivers acidic, and salmon disappeared from dozens of rivers. Today lime, a base, is spread in lakes and added to rivers. The pH moves back up towards 7, and fish can live there again.
+Southern Norway has seen it on a large scale. Acid rain made many lakes and rivers acidic, and salmon disappeared from more than 20 rivers. Today lime, a base, is spread in lakes and added to rivers. The pH moves back up towards 7, and fish can live there again.
 
 Add too much base and the pH goes past 7, so the liquid becomes basic instead. That is why liming is done in small amounts, with the pH measured again and again.
 

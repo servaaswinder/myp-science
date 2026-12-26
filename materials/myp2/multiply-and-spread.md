@@ -10,7 +10,7 @@ why: "A jug of milk on the counter goes off in a day. One cough on a bus can sta
 ## Key ideas
 
 <div class="key" markdown="1">
-Bacteria multiply by dividing in two. In good conditions the number doubles about every 20 minutes.
+Bacteria multiply by dividing in two. In good conditions some bacteria double about every 20 minutes.
 Bacteria grow fastest when it is warm and moist and there is food.
 Microbes spread by touch, in droplets, in food and water, and by animals.
 Washing hands, covering coughs and clean water stop the spread.

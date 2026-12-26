@@ -10,7 +10,7 @@ why: "On a cleaning bottle you can read the words strong and concentrated, and t
 ## Key ideas
 
 <div class="key" markdown="1">
-**Concentrated** and **dilute** tell you how much acid is in each litre of water.
+**Concentrated** and **dilute** tell you how much acid is in each litre of the solution.
 
 **Strong** and **weak** tell you how many of the acid particles give H<sup>+</sup> ions. A strong acid gives H<sup>+</sup> ions from all its particles, a weak acid from only a few.
 
@@ -79,10 +79,10 @@ The pH of a cleaner is easily diluted away: 1000 litres of water make a big diff
 <details markdown="1">
 <summary>Answers</summary>
 
-1. It has a lot of acid in each litre of water.
+1. It has a lot of acid in each litre of the solution.
 2. The nitric acid. All its particles split into H<sup>+</sup> ions, but only a few of the citric acid particles do, so nitric acid has more H<sup>+</sup> ions in each litre and a lower pH.
 3. About 5. Ten times more dilute gives a pH of 4, and another ten times gives 5.
-4. Strong is about how many acid particles give H<sup>+</sup> ions: all of them. Concentrated is about how much acid is in each litre of water. A strong acid can be dilute, and a weak acid can be concentrated.
+4. Strong is about how many acid particles give H<sup>+</sup> ions: all of them. Concentrated is about how much acid is in each litre of the solution. A strong acid can be dilute, and a weak acid can be concentrated.
 5. Vinegar. It is an acid, so mixing it with the cleaner gives the toxic gas. Water only dilutes it, and baking soda solution is a base.
 6. The product is harmful to water life, such as fish and plants.
 7. The descaler with vinegar. Limescale reacts with acids, and vinegar is an acid. The oven cleaner is a base, so it does not remove limescale, and it is much more hazardous.

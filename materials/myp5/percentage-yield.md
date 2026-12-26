@@ -69,6 +69,6 @@ A low yield means that more raw material has to be mined, made and transported, 
 4. M of salicylic acid = 7 × 12.0 + 6 × 1.0 + 3 × 16.0 = 138.0 g/mol and M of aspirin = 180.0 g/mol. n = 2.76 ÷ 138.0 = 0.0200 mol. The ratio is 1 to 1, so the theoretical yield is 0.0200 × 180.0 = 3.60 g. Percentage yield = 2.52 ÷ 3.60 × 100 % = 70.0 %.
 5. The theoretical yield must be 5.00 ÷ 0.700 = 7.14 g of aspirin. That is 7.14 ÷ 180.0 = 0.0397 mol. The ratio is 1 to 1, so the student needs 0.0397 mol × 138.0 g/mol = 5.48 g of salicylic acid.
 6. 0.90 × 0.85 × 0.80 = 0.612, so 61.2 %. Every step loses some product, and the losses multiply. With fewer steps less raw material, energy and waste go into every kilogram of the medicine.
-7. The answer depends on where the energy comes from and what is lost. The first process wastes only 1 % of the product, but it uses five times the energy for every kilogram, so if that energy comes from fossil fuels it can do more harm than the 9 % extra raw material of the second process. A fair judgement compares both the raw material and the energy per kilogram of product.
+7. The answer depends on where the energy comes from and what is lost. The first process wastes only 1 % of the product, but it uses five times the energy for every kilogram, so if that energy comes from fossil fuels it can do more harm than the 10 % extra raw material (0.99 ÷ 0.90 = 1.10) of the second process. A fair judgement compares both the raw material and the energy per kilogram of product.
 
 </details>

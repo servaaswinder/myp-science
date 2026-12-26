@@ -7,7 +7,7 @@ unit: "Earth in Space: rocks and landscapes"
 why: "Deep inside a mountain, rock gets squashed and baked. It changes, and the change stays in the stone. You can learn to read it."
 photo: /assets/img/myp1/metamorphic-rocks-top.jpg
 photo_alt: "A piece of gneiss with wavy stripes of light and dark crystals running across it."
-photo_caption: "Gneiss. Its crystals sit in wavy bands. Photo: Siim Sepp, Wikimedia Commons, CC BY-SA 3.0"
+photo_caption: "Gneiss. Its crystals sit in wavy bands. Photo: Siim Sepp, <a href='https://commons.wikimedia.org/wiki/File:Gneiss.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/3.0/'>CC BY-SA 3.0</a>"
 video: /assets/video/myp1/metamorphic-rocks
 video_caption: "1 min 46 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
@@ -71,7 +71,7 @@ Colour is a poor clue: marble can be white, grey or pink. How you do the acid te
 {:start="3"}
 3. Heat and pressure change a rock into a metamorphic rock. Describe two things that can happen to its crystals. What would the rock become if it melted?
 4. A rock fizzes with acid. A coin scratches it. Which rocks can it be? Which rock from this page can you rule out?
-5. Look back at [the Earth’s layers, igneous and sedimentary rocks]({{ site.baseurl }}/materials/myp1/earth-layers-igneous-sedimentary). A rock has big crystals in all directions. It has no bands. Is it igneous or metamorphic? Say how fast it cooled.
+5. Look back at [the Earth’s layers, igneous and sedimentary rocks]({{ site.baseurl }}/materials/myp1/earth-layers-igneous-sedimentary). A rock has big crystals of different minerals in all directions. It has no bands and it does not fizz with acid. Is it igneous or metamorphic? Say how fast it cooled.
 
 ### Challenging
 
@@ -86,7 +86,7 @@ Colour is a poor clue: marble can be white, grey or pink. How you do the acid te
 2. Metamorphic. The wavy bands of crystals show that the rock was squashed. The sedimentary rocks on this page have grains, flat layers and fossils.
 3. Some crystals grow bigger, new minerals form, and flat crystals turn and line up. If the rock melted, it would cool into an igneous rock.
 4. It has calcite, so it can be limestone, chalk or marble. It is soft enough for a coin to scratch. Quartzite does not fizz, and it is too hard for a coin, so you can rule it out.
-5. Igneous. Crystals in all directions mean the crystals grew in melted rock. Big crystals mean it cooled slowly.
+5. Igneous. Crystals of different minerals in all directions, without bands, are a clue that they grew in melted rock. It does not fizz, so it is not marble. Big crystals mean it cooled slowly.
 6. No. Rounded grains and a shell are sedimentary clues. Gneiss has crystals in bands and no fossils. The stripes are layers.
 7. Where mountains are built, the limestone is pushed deep into the Earth. There it is hot, and the rock around it presses hard. The calcite crystals change and grow, but the rock does not melt. The limestone has become marble.
 

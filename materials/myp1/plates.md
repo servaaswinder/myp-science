@@ -51,7 +51,7 @@ Wegener used three kinds of evidence.
 
 **The same fossils.** The plant **Glossopteris** lived more than 250 million years ago. Its fossils are in South America, Africa, India, Australia and Antarctica. These lands are now far apart, with oceans in between. A plant cannot grow across an ocean.
 
-**The same rocks and mountains.** The old mountains of Norway are about 400 million years old. Scotland, Greenland and the east of North America have mountains of the same age and rock. The Atlantic Ocean now lies between them, but they were once one chain.
+**The same rocks and mountains.** The old mountains of Norway are about 400 million years old. Scotland, Greenland and the east of North America have mountains of the same age and rock. The Atlantic Ocean now lies between Scotland and the other two, but they were once one chain.
 
 All three clues say the same: the pieces were once joined.
 
@@ -79,7 +79,7 @@ The highest mountains form when two plates push together and neither sinks. The 
 
 ### Norway today
 
-Norway lies in the middle of the Eurasian plate. The nearest boundary is far away, in the Atlantic, and the ocean there keeps getting wider. So Norway and Greenland move apart about 2 cm a year. Because the boundary is far away, the mainland has no active volcanoes and mostly small earthquakes.
+Norway lies on the Eurasian plate, far from its edges. The nearest boundary is far away, in the Atlantic, and the ocean there keeps getting wider. So Norway and Greenland move apart about 2 cm a year. Because the boundary is far away, the mainland has no active volcanoes and mostly small earthquakes.
 
 ## Check your understanding
 

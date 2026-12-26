@@ -10,7 +10,7 @@ why: "Argon in a lamp never reacts, but chlorine in a swimming pool reacts with 
 ## Key ideas
 
 <div class="key" markdown="1">
-An atom has a small nucleus with protons and neutrons. The electrons move in **shells** around it. The shells hold 2, 8 and 8 electrons.
+An atom has a small nucleus with protons and neutrons. The electrons move in **shells** around it. In the first 20 elements the shells hold 2, 8 and 8 electrons.
 
 The electrons in the outer shell are the **valence electrons**. The group in the periodic table tells you how many there are.
 
@@ -23,7 +23,7 @@ You probably met atoms and the periodic table in grade 7. This page shows how th
 
 An atom is neutral, so it has as many electrons as protons, and that number is the atomic number. The electrons are not spread out at random, because they sit in shells at different distances from the nucleus and each shell holds a limited number.
 
-The first shell holds at most 2 electrons, the second at most 8 and the third at most 8. Electrons fill the shell nearest to the nucleus first, and the list of numbers is the **electron arrangement**.
+In the first 20 elements, the first shell holds at most 2 electrons, the second at most 8 and the third at most 8. Electrons fill the shell nearest to the nucleus first, and the list of numbers is the **electron arrangement**.
 
 Oxygen has atomic number 8, so it has 8 electrons. Two fill the first shell and the other 6 go into the second, which gives the arrangement 2, 6. Magnesium has 12 electrons: 2, 8, 2.
 
@@ -42,7 +42,7 @@ The electrons in the outer shell take part in reactions, and they are the **vale
 | 15 | 5 |
 | 16 | 6 |
 | 17 | 7 |
-| 18 | 8 |
+| 18 | 8 (helium: 2) |
 
 A common mistake is to think that the group number is the number of valence electrons for every group, but that only works for groups 1 and 2. From group 13 you subtract 10. Oxygen is in group 16 and 16 − 10 = 6, which matches the arrangement 2, 6.
 

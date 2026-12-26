@@ -7,7 +7,7 @@ unit: "Human Body: microbes and disease"
 why: "A microscope shows you cells that your eyes cannot see. To use it well, you need to know how much bigger it makes things."
 photo: /assets/img/myp2/looking-at-microbes-top.jpg
 photo_alt: "A round view through a microscope, full of oval yeast cells that touch each other. The cells are pale with dark outlines."
-photo_caption: "Baker's yeast seen through a microscope with a 40× objective. Photo: ~delta, Wikimedia Commons, CC BY-SA 4.0"
+photo_caption: "Baker's yeast seen through a microscope with a 40× objective. Photo: ~delta, <a href='https://commons.wikimedia.org/wiki/File:Baking_yeast_cells_under_40x_microscope_objective.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a>"
 ---
 
 ## Key ideas
@@ -31,7 +31,7 @@ You can also go the other way. Suppose a cell looks 3 mm wide at 400×. First ch
 
 Is more magnification always better? No. A higher magnification shows a smaller piece of the slide, and the picture gets darker. So you find the cells at the lowest magnification, and then you go up. [How to do this step by step]({{ site.baseurl }}/materials/myp2/using-a-microscope).
 
-A light microscope has a limit. It cannot show anything smaller than about 0.2 µm, however much it magnifies. Viruses are smaller than that. Scientists look at them with an electron microscope.
+A light microscope has a limit. It cannot show anything smaller than about 0.2 µm, however much it magnifies. Most viruses are smaller than that. Scientists look at them with an electron microscope.
 
 ### Drawing a cell
 

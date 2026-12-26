@@ -27,9 +27,9 @@ One thing can get more than one change. Each change needs a push or a pull.
 
 ### Touch or no touch
 
-Most forces need touch. A brake pad pushes on a bike wheel. This force is **friction**. It slows things that rub or slide. Air pushes against a kite: that is **air resistance**. The ground pushes up on your shoes. That push is the **normal force**. A fishing line pulls on a hook with **tension**: the pull in a rope or a line.
+Most forces need touch. A brake pad rubs along a bike wheel. The force that slows the wheel is **friction**. It slows things that rub or slide. Air pushes against a kite: that is **air resistance**. The ground pushes up on your shoes. That push is the **normal force**. A fishing line pulls on a hook with **tension**: the pull in a rope or a line.
 
-Two forces work at a distance. **Gravity** is the pull of the Earth on everything. A rain drop falls and nothing touches it. A **magnetic force** is the pull of a magnet on iron or steel. It turns a compass needle without touching it.
+Two forces work at a distance. **Gravity** is the pull of the Earth on everything. The Earth pulls a rain drop down without touching it. A **magnetic force** is the pull of a magnet on iron or steel. It turns a compass needle without touching it.
 
 Some people think a force always needs touch. That is wrong. Gravity and magnetic force act through empty space.
 
@@ -78,7 +78,7 @@ A line pulls a fish with 15 N to the right. With 1 cm for 10 N, the arrow is 15 
 4. a. Tension, a contact force: the cable touches the skier. b. Gravity, a non-contact force: the Earth pulls the leaf without touching it. c. Magnetic force, a non-contact force. d. Normal force, a contact force: the floor touches the dancer.
 5. A box with a dot in the middle. One arrow from the dot to the right. Its length is 25 ÷ 5 = 5 cm.
 6. A box with a dot in the middle. From the dot an arrow of 3 cm up (the shelf, 6 ÷ 2 = 3 cm) and an arrow of 3 cm down (gravity). Both arrows have the same length because both forces are 6 N.
-7. Gravity is a force without touch. The Earth pulls a falling leaf, and nothing touches the leaf. A magnet also pulls a paper clip from a distance.
+7. Gravity is a force without touch. The Earth pulls a falling leaf without touching it. A magnet also pulls a paper clip from a distance.
 8. The strings bend and the ball gets flatter: the shape changes. Then the ball flies off: the speed changes from slow to fast. If the ball comes from another side, the direction changes as well.
 
 </details>
