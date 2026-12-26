@@ -8,6 +8,8 @@ why: "Many Norwegian fjords look as if the sea dug them. They were shaped by ice
 photo: /assets/img/myp1/glaciers-and-fjords-top.jpg
 photo_alt: "Aerial view of a fjord in Lofoten, Norway. Steep mountains rise straight out of dark blue water, and a small village sits on a point of land."
 photo_caption: "A fjord in Lofoten, Norway. Photo: Leon Rohrwild, Unsplash"
+video: /assets/video/myp1/glaciers-and-fjords
+video_caption: "Did the sea dig the fjords? 1 min 53 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
 
 ## Key ideas
