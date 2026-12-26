@@ -5,6 +5,8 @@ grade: MYP 4
 gid: myp4
 unit: "Reactions: equations and bonding"
 why: "Candle wax melts above a small flame, a diamond is hard enough to cut glass and a copper wire carries a current. All three are held together by electrons, but in three different ways."
+video: /assets/video/myp4/covalent-and-metallic-bonding
+video_caption: "What holds wax, diamond and copper together. 1 min 54 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
 
 ## Key ideas
