@@ -9,7 +9,7 @@ photo: /assets/img/myp1/metamorphic-rocks-top.jpg
 photo_alt: "A piece of gneiss with wavy stripes of light and dark crystals running across it."
 photo_caption: "Gneiss. Its crystals sit in wavy bands. Photo: Siim Sepp, Wikimedia Commons, CC BY-SA 3.0"
 video: /assets/video/myp1/metamorphic-rocks
-video_caption: "1 min 44 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_caption: "1 min 46 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
 
 ## Key ideas

@@ -6,7 +6,7 @@ gid: myp3
 unit: "Matter: bonding, solutions and acids"
 why: "Road salt, the chalk in a classroom and many minerals in rocks are all made of ions. From the charges of the ions you can predict the formula and many properties of these substances."
 video: /assets/video/myp3/ionic-bonding
-video_caption: "2 min, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_caption: "2 min 2 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
 
 ## Key ideas
