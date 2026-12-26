@@ -5,6 +5,8 @@ grade: MYP 2
 gid: myp2
 unit: "Mechanics: acceleration and friction"
 why: "A bus, a skier and a snail all move. Speed tells you how fast, in one number. With it you can work out when you will arrive."
+video: /assets/video/myp2/speed
+video_caption: "Changing a formula around. 2 min 15 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
 
 ## Key ideas
