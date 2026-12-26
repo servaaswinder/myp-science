@@ -5,6 +5,8 @@ grade: MYP 4
 gid: myp4
 unit: "Reactions: equations and bonding"
 why: "Atoms do not vanish in a reaction and they do not appear from nowhere. That one rule lets you check any chemical equation, and it explains where the mass of a burning fuel goes."
+video: /assets/video/myp4/conservation-of-mass
+video_caption: "Where the gas goes when it burns. 2 min 12 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
 
 ## Key ideas
