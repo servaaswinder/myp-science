@@ -155,9 +155,12 @@ summary::-webkit-details-marker{display:none}
 <section class="know">
 {{ cparts[0] }}
 {%- if page.video %}
-{%- comment -%} video = path without extension of an mp4, a jpg (poster) and a vtt (subtitles) in assets/video {%- endcomment %}
+{%- comment -%} video = path without extension of an mp4, a jpg (poster) and a vtt (subtitles) in assets/video; video2 = optional second video {%- endcomment %}
 <h3 id="watch-again">Watch it again</h3>
 <figure class="vid"><video controls playsinline preload="none" poster="{{ page.video | append: '.jpg' | relative_url }}" aria-label="Video: {{ page.title | escape }}"><source src="{{ page.video | append: '.mp4' | relative_url }}" type="video/mp4"><track kind="captions" srclang="en" label="English" src="{{ page.video | append: '.vtt' | relative_url }}"></video><figcaption>{{ page.video_caption }}</figcaption></figure>
+{%- if page.video2 %}
+<figure class="vid"><video controls playsinline preload="none" poster="{{ page.video2 | append: '.jpg' | relative_url }}" aria-label="Second video: {{ page.title | escape }}"><source src="{{ page.video2 | append: '.mp4' | relative_url }}" type="video/mp4"><track kind="captions" srclang="en" label="English" src="{{ page.video2 | append: '.vtt' | relative_url }}"></video><figcaption>{{ page.video2_caption }}</figcaption></figure>
+{%- endif %}
 <details class="how"><summary>How these videos are made</summary><p>I make these videos with AI, step by step. I choose the topic and the storyline, and I watch and correct every video before it goes online. Spotted a mistake? Tell me!</p></details>
 {%- endif %}
 </section>
