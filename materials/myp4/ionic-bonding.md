@@ -5,6 +5,8 @@ grade: MYP 4
 gid: myp4
 unit: "Reactions: equations and bonding"
 why: "Table salt, limestone and rust are all built from ions. Once you know how ions form, you can work out the formula and the name of hundreds of compounds without learning them by heart."
+video: /assets/video/myp4/ionic-bonding
+video_caption: "How to work out the formula of an ionic compound. 2 min 7 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
 
 ## Key ideas
