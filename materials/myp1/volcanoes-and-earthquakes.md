@@ -8,6 +8,8 @@ why: "Earthquakes and volcanoes look wild, but they are not random. They follow 
 photo: /assets/img/myp1/volcanoes-and-earthquakes-top.jpg
 photo_alt: "An aerial view of an eruption in Iceland. Orange lava glows in a crater, steam rises, and a field of black lava lies around it."
 photo_caption: "An eruption in Iceland in 2022. Photo: Rino Adamo, Pexels"
+video: /assets/video/myp1/volcanoes-and-earthquakes
+video_caption: "Why a fence jumped in 1906, and why some volcanoes explode. 2 min 3 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
 
 ## Key ideas
