@@ -5,6 +5,8 @@ grade: MYP 5
 gid: myp5
 unit: "Electricity and Magnetism: resistance, power and magnets"
 why: "V = IR is the most used formula in electricity. With it you can work out which resistor protects an LED, whether a cable is up to its job, and why a lamp does not behave like a resistor."
+video: /assets/video/myp5/ohms-law
+video_caption: "Why a wire has resistance, and why a lamp does not use up electrons. 1 min 58 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Credits are at the end of the video."
 ---
 
 ## Key ideas
