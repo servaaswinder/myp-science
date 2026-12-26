@@ -5,6 +5,8 @@ grade: MYP 5
 gid: myp5
 unit: "Electricity and Magnetism: resistance, power and magnets"
 why: "A magnet that you can switch off holds fire doors open and lets a small current switch a large one. Run the idea backwards and you have the generator that supplies the grid."
+video: /assets/video/myp5/electromagnets
+video_caption: "Where the magnetism comes from when copper is not magnetic. 2 min 2 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Credits are at the end of the video."
 ---
 
 ## Key ideas
