@@ -9,7 +9,7 @@ photo: /assets/img/myp2/white-blood-cells-top.jpg
 photo_alt: "A yellow cell with a rough surface lies against several long orange rods. The picture is in false colour on a dark blue background."
 photo_caption: "A phagocyte (yellow) and bacteria (orange). Scanning electron micrograph in false colour. Volker Brinkmann, Wikimedia Commons, CC BY 2.5."
 video: /assets/video/myp2/white-blood-cells
-video_caption: "2 min 5 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_caption: "2 min 7 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
 
 ## Key ideas

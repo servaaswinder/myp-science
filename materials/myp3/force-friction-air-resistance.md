@@ -6,7 +6,7 @@ gid: myp3
 unit: "Mechanics: models of motion"
 why: "A curling stone glides on and on, but a scooter stops when you stop kicking. One idea about forces explains both. It also explains why hail does not fall faster and faster."
 video: /assets/video/myp3/force-friction-air-resistance
-video_caption: "A parachute jump, about air resistance and terminal speed. 1 min 54 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Credits are at the end of the video."
+video_caption: "A parachute jump, about air resistance and terminal speed. 1 min 56 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Credits are at the end of the video."
 ---
 
 ## Key ideas
