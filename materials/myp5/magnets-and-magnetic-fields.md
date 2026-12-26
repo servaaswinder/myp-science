@@ -8,6 +8,8 @@ why: "A magnet pulls on a steel can without touching it. Physicists describe tha
 photo: /assets/img/myp5/magnets-and-magnetic-fields-top.jpg
 photo_alt: "Iron filings on a sheet of paper above a bar magnet. The filings form curved lines that run from one end of the magnet to the other and crowd together at both ends."
 photo_caption: "Iron filings above a bar magnet line up along its field. Photo: Black and Davis, Practical Physics (1913), public domain, via Wikimedia Commons"
+video: /assets/video/myp5/magnets-and-magnetic-fields
+video_caption: "2 min 5 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 ---
 
 ## Key ideas
