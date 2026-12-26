@@ -4,6 +4,8 @@ title: "Newton’s first and third laws"
 grade: MYP 4
 gid: myp4
 unit: "Mechanics: Newton's laws and road safety"
+video: /assets/video/myp4/newtons-first-and-third-laws
+video_caption: "Two equal forces that look like a pair. 1 min 43 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 why: "A curling stone slides on for 30 metres after one push, and a seat belt can save your life in a crash. Both follow from two short laws that Isaac Newton published in 1687."
 ---
 
