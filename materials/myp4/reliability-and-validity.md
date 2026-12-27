@@ -6,8 +6,8 @@ gid: myp4
 unit: Introduction week
 why: "A new medicine is only approved after tests that are both valid and reliable. In every evaluation you judge your own method on the same two points."
 photo: /assets/img/myp4/reliability-and-validity-top.jpg
-photo_alt: "Four arrows close together in the yellow centre of an archery target, with holes from other shots around them."
-photo_caption: "Arrows that land close together are reliable; arrows that also land in the centre are accurate. Photo: Quilia, Unsplash"
+photo_alt: "Arrows with blue feathers close together in the yellow centre of an archery target."
+photo_caption: "Arrows that land close together are reliable; arrows that also land in the centre are accurate. Photo: Wacky1976, <a href='https://commons.wikimedia.org/wiki/File:Archery_Arrows_Target_WA_80z.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a>"
 ---
 
 ## Key ideas

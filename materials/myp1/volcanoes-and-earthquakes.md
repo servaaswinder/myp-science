@@ -6,8 +6,8 @@ gid: myp1
 unit: "Earth in Space: rocks and landscapes"
 why: "Earthquakes and volcanoes look wild, but they are not random. They follow a pattern that you can see on a map."
 photo: /assets/img/myp1/volcanoes-and-earthquakes-top.jpg
-photo_alt: "An aerial view of an eruption in Iceland. Orange lava glows in a crater, steam rises, and a field of black lava lies around it."
-photo_caption: "An eruption in Iceland in 2022. Photo: Rino Adamo, Pexels"
+photo_alt: "An eruption in Iceland in the evening. Orange lava spreads out from the vent, and a cloud of gas rises above it."
+photo_caption: "An eruption in Iceland in 2022. Photo: Drumstick21, <a href='https://commons.wikimedia.org/wiki/File:Meradalir_2022-08-04.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a>"
 video: /assets/video/myp1/volcanoes-and-earthquakes
 video_caption: "Why a fence jumped in 1906, and why some volcanoes explode. 2 min 3 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 video_answer: "The quiet part. The plates still move there, but the rock is stuck. The stress has been building up for a hundred years. When it lets go, the earthquake can be big. In the other part, small earthquakes let go of the stress every year."

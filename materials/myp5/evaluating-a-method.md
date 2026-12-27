@@ -6,8 +6,8 @@ gid: myp5
 unit: Introduction week
 why: "Criterion C asks you to evaluate your method, not just describe it. Naming the weakness that affected your result most, and how to remove it, is what lifts a report from average to strong."
 photo: /assets/img/myp5/evaluating-a-method-top.jpg
-photo_alt: "An effervescent tablet fizzes at the bottom of a glass of water while small bubbles rise."
-photo_caption: "Judging by eye when the tablet has completely gone is a source of random error. Photo: Engin Akyurt, Pexels"
+photo_alt: "An effervescent tablet fizzes at the bottom of a glass of water while bubbles rise."
+photo_caption: "Judging by eye when the tablet has completely gone is a source of random error. Photo: Stefanie Wulf, <a href='https://commons.wikimedia.org/wiki/File:Brausetablette.JPG'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/3.0/'>CC BY-SA 3.0</a>"
 ---
 
 ## Key ideas

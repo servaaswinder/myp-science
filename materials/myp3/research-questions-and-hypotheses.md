@@ -6,8 +6,8 @@ gid: myp3
 unit: Introduction week
 why: "Every investigation starts with a question. A vague question gives results that answer nothing, so a sharp one saves you work. It is also the first thing criterion B looks at."
 photo: /assets/img/myp3/research-questions-and-hypotheses-top.jpg
-photo_alt: "A smartwatch on a wrist shows a heart rate of 82 beats per minute."
-photo_caption: "How does the number of star jumps affect the number on this watch? Photo: Jens Mahnke, Pexels"
+photo_alt: "A smartwatch on a wrist. Next to a small heart it shows the number 68."
+photo_caption: "The number under the heart is the heart rate: 68 beats per minute. How do star jumps affect it? Photo: KKPCW (Kyu3), <a href='https://commons.wikimedia.org/wiki/File:Google_Pixel_Watch_-_1_(cropped).jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a>"
 ---
 
 ## Key ideas
