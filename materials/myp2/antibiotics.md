@@ -10,6 +10,7 @@ photo_alt: "A round dish with a dark jelly. About forty white and yellow round c
 photo_caption: "Colonies of a Penicillium mould on an agar plate. The mould that Fleming found belongs to this group. Photo: CDC, Merle J. Selin, 1963, public domain."
 video: /assets/video/myp2/antibiotics
 video_caption: "Does an antibiotic make bacteria resistant? 2 min 4 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_answer: "A few lice were already different, so the shampoo did not kill them. The other lice died. The survivors had young, and the young were different in the same way. After many years, most lice survive the shampoo. No single louse has changed."
 ---
 
 ## Key ideas

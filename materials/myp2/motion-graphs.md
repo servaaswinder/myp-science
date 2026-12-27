@@ -7,6 +7,7 @@ unit: "Mechanics: acceleration and friction"
 why: "One graph can tell the story of a whole trip: where you hurried and where you waited. You need these graphs for the rest of this unit."
 video: /assets/video/myp2/motion-graphs
 video_caption: "One trip in two graphs. 2 min 32 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_answer: "No. The distance does not get smaller, because the robot does not go back. The line still goes up, but less and less steeply. When the robot stands still, the line is flat."
 ---
 
 ## Key ideas

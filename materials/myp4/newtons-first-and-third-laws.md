@@ -6,6 +6,7 @@ gid: myp4
 unit: "Mechanics: Newton's laws and road safety"
 video: /assets/video/myp4/newtons-first-and-third-laws
 video_caption: "Two equal forces that look like a pair. 1 min 43 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_answer: "The two forces act on different objects, so they do not cancel. Look only at the carriage: the horse pulls it forwards. If that pull is larger than the friction on the carriage, the resultant force points forwards and the carriage starts to move. The horse moves too, because the ground pushes it forwards when its hooves push back."
 why: "A curling stone slides on for 30 metres after one push, and a seat belt can save your life in a crash. Both follow from two short laws that Isaac Newton published in 1687."
 ---
 

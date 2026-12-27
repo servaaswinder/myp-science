@@ -10,6 +10,7 @@ photo_alt: "An astronaut in a white space suit salutes next to a flag on the gre
 photo_caption: "On the Moon in 1971. This astronaut has the same mass as on Earth, but only one sixth of his weight. Photo: NASA / David Scott, public domain"
 video: /assets/video/myp3/gravity-and-g
 video_caption: "Why astronauts float, although gravity still pulls on them. 2 min, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Credits are at the end of the video."
+video_answer: "Straight on, in the direction it was moving at that moment, at a steady speed. Without a force nothing changes its motion. So it would not fly straight away from the Earth, and it would not stop."
 ---
 
 ## Key ideas

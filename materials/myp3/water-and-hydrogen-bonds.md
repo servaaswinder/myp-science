@@ -7,6 +7,7 @@ unit: "Matter: bonding, solutions and acids"
 why: "A water molecule is small, but water behaves in surprising ways: it boils high, it dissolves salt and it holds a drop together. One idea explains all of this."
 video: /assets/video/myp3/water-and-hydrogen-bonds
 video_caption: "Why a pond skater can stand on water, and which bonds break when water boils. 2 min 5 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Credits are at the end of the video."
+video_answer: "It sinks into the water. The soap weakens the surface tension, so the surface can no longer carry the weight of the pond skater. That is one reason why soap does not belong in a pond."
 ---
 
 ## Key ideas

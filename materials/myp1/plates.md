@@ -7,6 +7,7 @@ unit: "Earth in Space: rocks and landscapes"
 why: "Norway is moving away from Greenland right now. The speed is tiny, but over millions of years it moves whole oceans."
 video: /assets/video/myp1/plates
 video_caption: "Do the plates float on liquid rock, and how do mountains form? 1 min 49 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_answer: "The top of Mount Everest was once the floor of a sea. Sea animals died there and became part of the rock. Then two plates pushed together. The rock was folded and pushed up, with the remains still in it."
 ---
 
 ## Key ideas

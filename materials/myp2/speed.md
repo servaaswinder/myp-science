@@ -7,6 +7,7 @@ unit: "Mechanics: acceleration and friction"
 why: "A bus, a skier and a snail all move. Speed tells you how fast, in one number. With it you can work out when you will arrive."
 video: /assets/video/myp2/speed
 video_caption: "Changing a formula around. 2 min 17 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_answer: "mass = density × volume. Check it with easy numbers: 12 g in 2 cm³ is a density of 6 g/cm³. And 6 × 2 = 12, so it works."
 ---
 
 ## Key ideas

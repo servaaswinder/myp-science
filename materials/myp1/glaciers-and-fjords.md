@@ -10,6 +10,7 @@ photo_alt: "Aerial view of a fjord in Lofoten, Norway. Steep mountains rise stra
 photo_caption: "A fjord in Lofoten, Norway. Photo: Leon Rohrwild, Unsplash"
 video: /assets/video/myp1/glaciers-and-fjords
 video_caption: "Did the sea dig the fjords? 1 min 53 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_answer: "Near the open sea the valley ended. The ice could spread out there, so it was thinner. It pressed less hard and dug less deep. The ice also left rocks and sand near its end."
 ---
 
 ## Key ideas

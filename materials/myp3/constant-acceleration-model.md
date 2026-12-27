@@ -7,6 +7,7 @@ unit: "Mechanics: models of motion"
 why: "A plane on a runway and a sledge on a hill get faster in the same simple way. One model predicts how fast they go and how far they get."
 video: /assets/video/myp3/constant-acceleration-model
 video_caption: "Why the distance is the area under a speed-time line. 2 min, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Credits are at the end of the video."
+video_answer: "The graph is a straight line from 10 m/s down to 0 at 4 s. The distance is the area of the triangle under it: ½ × 4 s × 10 m/s = 20 m."
 ---
 
 ## Key ideas

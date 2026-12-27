@@ -7,8 +7,10 @@ unit: "Reactions: equations and bonding"
 why: "Atoms do not vanish in a reaction and they do not appear from nowhere. That one rule lets you check any chemical equation, and it explains where the mass of a burning fuel goes."
 video: /assets/video/myp4/conservation-of-mass
 video_caption: "Where the gas goes when it burns. 2 min 12 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_answer: "It goes up. Oxygen atoms from the air (and some water) join the iron atoms and stay on the nail as rust. No iron atom is lost, so the mass of the nail grows by exactly the mass of what joined it."
 video2: /assets/video/myp4/balancing-equations
 video2_caption: "How to balance an equation. 1 min 56 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video2_answer: "C<sub>3</sub>H<sub>8</sub> + 5O<sub>2</sub> → 3CO<sub>2</sub> + 4H<sub>2</sub>O. First the carbon (3), then the hydrogen (8, so 4 water molecules), and oxygen last: 6 + 4 = 10 atoms on the right, so 5 O<sub>2</sub>."
 ---
 
 ## Key ideas
