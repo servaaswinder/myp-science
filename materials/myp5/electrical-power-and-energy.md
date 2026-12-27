@@ -110,6 +110,6 @@ A frequent mistake is to put the 33 kV of the supply into V = IR for the line. T
 5. A year has 365 × 24 = 8760 hours. E = Pt = 0.080 kW × 8760 h = 701 kWh, so the cost is about 700 kr.
 6. A kilowatt is already energy per second, so “per hour” makes no sense. The heater has a power of 2 kW. In one hour it uses 2 kW × 1 h = 2 kWh of energy.
 7. a. I = P ÷ V = 2 000 000 W ÷ 20 000 V = 100 A. b. V = IR = 100 A × 5.0 Ω = 500 V. c. P = VI = 500 V × 100 A = 50 000 W = 50 kW. That is 50 kW ÷ 2000 kW = 0.025, or 2.5%. d. At 400 V the current would be I = P ÷ V = 2 000 000 W ÷ 400 V = 5000 A. The pd across the cable would then have to be V = IR = 5000 A × 5.0 Ω = 25 000 V, far more than the 400 V that is available. The grid cannot push 2.0 MW through this cable at such a low pd.
-8. a. In parallel the currents add up, and so do the powers: 1500 W + 1200 W = 2700 W. I = P ÷ V = 2700 W ÷ 230 V = 11.7 A. b. The current is larger than 10 A, so the fuse switches the group off. Without the fuse the cable in the wall would carry more current than it is made for and could overheat.
+8. a. In parallel the currents add up, and so do the powers: 1500 W + 1200 W = 2700 W. I = P ÷ V = 2700 W ÷ 230 V = 12 A. b. The current is larger than 10 A, so the fuse switches the group off. Without the fuse the cable in the wall would carry more current than it is made for and could overheat.
 
 </details>

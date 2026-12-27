@@ -66,7 +66,7 @@ Answer the research question with numbers from your data, then explain the patte
 
 The evaluation looks back twice. Was the hypothesis supported? And what in the method weakened the results, and how would you improve it? “It went well” evaluates nothing. An extension is a new question that you could investigate next.
 
-> The hypothesis is supported. The reaction gives off heat, so the strongest acid warmed up during the test. Part of the speed-up may come from that. A water bath would keep the temperature steady. Extension: investigate how the temperature of the acid affects the same reaction.
+> The hypothesis is supported. The reaction gives off heat, so the most concentrated acid warmed up most during the test. Part of the speed-up may come from that. A water bath would keep the temperature steady. Extension: investigate how the temperature of the acid affects the same reaction.
 {: .eg}
 
 ## Check your understanding

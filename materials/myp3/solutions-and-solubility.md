@@ -70,7 +70,7 @@ Gases behave the other way round. The solubility of a gas gets smaller when the 
 ### Advanced
 
 {:start="4"}
-4. A student stirs crystals of washing soda into water. They vanish. She says: “The crystals melted.” Explain why she is wrong.
+4. A student stirs crystals of washing soda into cold water. They vanish. She says: “The crystals melted.” Explain why she is wrong.
 5. Use the graph. Determine the solubility of potassium chloride at 80 °C and at 20 °C. Calculate the mass of crystals that appears when 100 g of water, saturated at 80 °C, cools to 20 °C.
 6. 100 g of water at 60 °C contains 40 g of potassium chloride. Use the graph to decide whether the solution is saturated. Explain your answer.
 
@@ -89,7 +89,7 @@ Gases behave the other way round. The solubility of a gas gets smaller when the 
 4. Melting needs heat, and the water was cold. The crystals vanished because the water molecules pulled the particles out of the crystals, so they are still in the liquid. If she boils the water away, the washing soda comes back.
 5. At 80 °C about 51 g, at 20 °C about 34 g (51.3 g and 34.2 g in a table). The crystals: 51 g − 34 g = 17 g.
 6. At 60 °C the solubility is about 46 g per 100 g of water. The water holds 40 g, which is less than 46 g, so it can still take about 6 g more. The solution is not saturated.
-7. Water leaves as steam, but the salt stays behind. The same mass of salt is then in less and less water. When a quarter of the water is left, that water holds four times as much salt in each 100 g as at the start. That is more than the solubility of salt, so the extra salt crystallises.
+7. Water leaves as steam, but the salt stays behind. The same mass of salt is then in less and less water. When a quarter of the water is left, that water would have to hold four times as much salt in each 100 g as at the start. That is more than the solubility of salt, so the extra salt crystallises.
 8. The solvent is gold, because there is most of it (75%). The solutes are copper and silver. Copper and silver atoms are mixed in between the gold atoms, one by one, and there is only one solid. That fits a solution: the solute particles are spread through the solvent particles.
 
 </details>

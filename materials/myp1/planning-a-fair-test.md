@@ -14,7 +14,7 @@ A **fair test** changes one thing, measures one thing and keeps everything else 
 A **plan** has five parts: a question, a prediction with a reason, the variables, a method and a results table.
 </div>
 
-A **variable** is something you can change or measure. It has a number and a unit, like the length of a string in cm. You met [science questions]({{ site.baseurl }}/materials/myp1/what-is-science-lab-safety) in your first weeks. Now you plan a whole investigation yourself.
+A **variable** is something you can change or measure. Many variables have a number and a unit, like the length of a string in cm. Others are a kind, like the kind of sugar. You met [science questions]({{ site.baseurl }}/materials/myp1/what-is-science-lab-safety) in your first weeks. Now you plan a whole investigation yourself.
 
 ### The five parts
 

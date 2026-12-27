@@ -23,7 +23,7 @@ Imagine a camera that takes a photo every second. Put all the photos on top of e
 
 <figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 128" font-size="15" fill="currentColor" role="img" aria-label="Three dot pictures: a horse with gaps that grow, a jogger with equal gaps, a kayak with gaps that shrink" style="display:block;width:100%;max-width:520px;height:auto;margin:16px 0;letter-spacing:normal;word-spacing:normal"><line x1="72" y1="24.0" x2="416.0" y2="24.0" stroke="currentColor" stroke-opacity="0.35" stroke-width="0.8"/><text x="66" y="29.2" text-anchor="end" font-weight="bold">Horse</text><circle cx="78.0" cy="24.0" r="5.0"/><circle cx="102.1" cy="24.0" r="5.0"/><circle cx="138.4" cy="24.0" r="5.0"/><circle cx="186.7" cy="24.0" r="5.0"/><circle cx="247.0" cy="24.0" r="5.0"/><circle cx="319.5" cy="24.0" r="5.0"/><circle cx="404.0" cy="24.0" r="5.0"/><line x1="72" y1="64.0" x2="308.3" y2="64.0" stroke="currentColor" stroke-opacity="0.35" stroke-width="0.8"/><text x="66" y="69.2" text-anchor="end" font-weight="bold">Jogger</text><circle cx="78.0" cy="64.0" r="5.0"/><circle cx="114.2" cy="64.0" r="5.0"/><circle cx="150.4" cy="64.0" r="5.0"/><circle cx="186.7" cy="64.0" r="5.0"/><circle cx="222.9" cy="64.0" r="5.0"/><circle cx="259.1" cy="64.0" r="5.0"/><circle cx="295.3" cy="64.0" r="5.0"/><line x1="72" y1="104.0" x2="221.4" y2="104.0" stroke="currentColor" stroke-opacity="0.35" stroke-width="0.8"/><text x="66" y="109.2" text-anchor="end" font-weight="bold">Kayak</text><circle cx="78.0" cy="104.0" r="5.0"/><circle cx="126.3" cy="104.0" r="5.0"/><circle cx="162.5" cy="104.0" r="5.0"/><circle cx="186.7" cy="104.0" r="5.0"/><circle cx="198.7" cy="104.0" r="5.0"/><circle cx="204.8" cy="104.0" r="5.0"/><circle cx="208.4" cy="104.0" r="5.0"/></svg><figcaption>The dots show the place every second. Each gap is the distance in one second.</figcaption></figure>
 
-The horse starts to gallop. The gaps grow: 2 m, 3 m, 4 m, and so on. In each second it goes further than in the second before, so it is **speeding up**.
+The horse starts to gallop. The first gap is 2 m, the next 3 m, then 4 m, and so on. The gaps grow. In each second it goes further than in the second before, so it is **speeding up**.
 
 The jogger has the same gap every time, 3 m. The jogger has a **constant speed**.
 
@@ -99,7 +99,7 @@ The sharp corners are a simple model. A real rower needs a moment to speed up, s
 <summary>Answers</summary>
 
 1. The object goes further in each second than in the second before. It is speeding up.
-2. The gaps are 8 m, 6 m, 4 m, 2 m and 1 m. They shrink, so the ball slows down. The last two dots lie in the same place, so the ball has stopped.
+2. The gaps get smaller and smaller, so the ball slows down. The last two dots lie in the same place, so the ball has stopped.
 3. Part A: the skateboarder speeds up from 0 to 8 m/s. Part B: a constant speed of 8 m/s. Part C: the skateboarder slows down until the speed is 0 m/s.
 4. The gaps grow for 3 s and then stay equal. For example 2 m, 4 m, 6 m, 6 m, 6 m, 6 m.
 

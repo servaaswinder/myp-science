@@ -31,7 +31,7 @@ Many people think that a moving object needs a force to keep moving, but a force
 
 Every object keeps its motion until a force changes it, and this is called **inertia**. When a sledge runs into a snowbank it stops at once, but no force stops the rider, so she flies on over the front.
 
-In a car crash the same thing happens within a fraction of a second. A **seat belt** gives your body the force backwards that slows it down together with the car. When a car is hit from behind, the seat pushes your back forwards but nothing pushes your head, so your neck bends backwards unless a **headrest** pushes the head along. Loose bags in the boot keep moving too: in a hard stop at 50 km/h they hit the back seats with 30 to 50 times their weight, which is why a **cargo net** holds them back.
+In a car crash the same thing happens within a fraction of a second. A **seat belt** gives your body the force backwards that slows it down together with the car. When a car is hit from behind, the seat pushes your back forwards but nothing pushes your head, so your neck bends backwards unless a **headrest** pushes the head along. Loose bags in the boot keep moving too: in a crash at 50 km/h they can hit the back seats with a force of 30 to 50 times their weight, which is why a **cargo net** holds them back.
 
 ### Forces come in pairs
 

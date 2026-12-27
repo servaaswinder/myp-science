@@ -12,7 +12,7 @@ why: "A heavy ice hockey player at full speed is very hard to stop, and a crash 
 <div class="key" markdown="1">
 **Momentum** p = mv, in kg m/s. It is a vector, so give it a sign for its direction.
 
-**Conservation of momentum**: when two objects collide or push apart, the total momentum before equals the total momentum after.
+**Conservation of momentum**: when two objects collide or push apart and no outside resultant force acts, the total momentum before equals the total momentum after.
 
 **Force and momentum**: F = Δp/Δt. The resultant force is the change in momentum per second. Crumple zones, airbags, seat belts and helmets make the stopping time longer, so the force on the body is smaller.
 </div>

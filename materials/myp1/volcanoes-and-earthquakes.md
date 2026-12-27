@@ -36,7 +36,7 @@ A few volcanoes are far from any boundary. Hawaii sits above a **hot spot**: a p
 
 A **fault** is a crack in the rock where two pieces can slide past each other. The plates keep moving, but the rock at a fault catches and sticks. The push builds up as **stress**. At last the rock slips and the stress is let go as shaking.
 
-The place where the rock slips underground is the **focus**. The spot on the ground right above it is the **epicentre**. Shaking spreads out from there.
+The place underground where the rock starts to slip is the **focus**. The spot on the ground right above it is the **epicentre**. Shaking spreads out from there.
 
 The **magnitude** of an earthquake tells you how strong it is. Each step up the scale means about 30 times more energy. So magnitude 6 is much stronger than 5.
 

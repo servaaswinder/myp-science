@@ -7,13 +7,13 @@ unit: "Human Body: microbes and disease"
 why: "Some of the things that make people ill are far too small to see. Before you can stop them, you have to know what they are and how big they are."
 photo: /assets/img/myp2/microbes-top.jpg
 photo_alt: "Many tiny green balls, the flu virus, sit on thick purple hairs from the lining of a nose. A bar in the corner shows 2 micrometres."
-photo_caption: "Flu viruses (green) on the hairs of cells in the nose. The colours were added afterwards. The bar is 2 µm. Photo: Phage1990, Wikimedia Commons, CC BY 4.0"
+photo_caption: "Flu viruses (green) on the hairs of cells in the nose. The colours were added afterwards. The bar is 2 µm. Photo: Connor Thompson, Jean Lab (UBC), <a href='https://commons.wikimedia.org/wiki/File:Influenza_A_virions_on_cilia_human_nasal_epithelium_SEM_high_magnification.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by/4.0/'>CC BY 4.0</a>"
 ---
 
 ## Key ideas
 
 <div class="key" markdown="1">
-A **microbe** is a living thing that is too small to see without a microscope.
+A **microbe** is a tiny thing that you can only see with a microscope. Most microbes are living cells. A virus is not a cell, but we call it a microbe too.
 There are three main kinds of microbe: **bacteria**, **fungi** and **viruses**.
 A **pathogen** is a microbe that causes disease. Most microbes are harmless.
 </div>
@@ -38,7 +38,7 @@ A **bacterium** is a living thing that is one cell. The plural is bacteria. Most
 
 A **fungus** can live on food, in soil or on skin. The plural is fungi. There are two main groups. A **yeast** is a fungus that is a single cell, about 5 to 10 µm wide. A **mould** is a fungus made of many cells, joined into thin threads. The fuzzy patch on old fruit is a mould.
 
-<figure><img src="{{ site.baseurl }}/assets/img/myp2/microbes-fungus.jpg" alt="Long, thin blue threads that cross and loop over a pale pink background. Thin lines cross some of the threads." style="max-width:480px"><figcaption>Threads of a fungus under a microscope, stained blue. Each thread is a row of cells. Photo: Microrao, Wikimedia Commons, CC BY-SA 4.0</figcaption></figure>
+<figure><img src="{{ site.baseurl }}/assets/img/myp2/microbes-fungus.jpg" alt="Long, thin blue threads that cross and loop over a pale pink background. Thin lines cross some of the threads." style="max-width:480px"><figcaption>Threads of a fungus under a microscope, stained blue. Each thread is a row of cells. Photo: Microrao, <a href='https://commons.wikimedia.org/wiki/File:Fungal_hyphae.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a></figcaption></figure>
 
 ### Viruses
 
@@ -85,7 +85,7 @@ Cholera spreads where the drinking water is not clean. A pathogen is only one pa
 <details markdown="1">
 <summary>Answers</summary>
 
-1. A microbe is a living thing that is too small to see without a microscope.
+1. A microbe is a tiny thing, such as a bacterium, that you can only see with a microscope.
 2. 0.3 mm = 0.3 × 1000 = 300 µm. 40 µm = 40 ÷ 1000 = 0.04 mm.
 3. First change the sheet to µm: 0.1 mm × 1000 = 100 µm. Then divide: 100 ÷ 3 = 33.3. So 33 whole bacteria fit.
 4. Bacteria, fungi and viruses. Viruses are not made of cells.

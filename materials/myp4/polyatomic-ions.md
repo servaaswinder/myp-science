@@ -29,7 +29,7 @@ Every ion in [Ionic bonding, formulas and names]({{ site.baseurl }}/materials/my
 | phosphate (challenge) | PO<sub>4</sub><sup>3−</sup> | 3− |
 | ammonium | NH<sub>4</sub><sup>+</sup> | 1+ |
 
-You have met several of them already. The limestone in your practical is calcium carbonate, baking soda is sodium hydrogencarbonate, and the blue solution in [Types of chemical reactions]({{ site.baseurl }}/materials/myp4/types-of-reactions) contained copper(II) sulfate.
+You have met several of them already. The calcium carbonate in your practical is also the main substance in limestone, baking soda is sodium hydrogencarbonate, and the blue solution in [Types of chemical reactions]({{ site.baseurl }}/materials/myp4/types-of-reactions) contained copper(II) sulfate.
 
 ### Formulas with brackets
 

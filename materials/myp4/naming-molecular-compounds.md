@@ -56,7 +56,7 @@ Take CuCO<sub>3</sub>, a green powder. Copper is a metal, so the compound is ion
 ### Basic
 
 1. State the prefix for three atoms and the prefix for five atoms.
-2. Name SiO<sub>2</sub>, NF<sub>3</sub> and S<sub>2</sub>Cl<sub>2</sub>.
+2. Name CS<sub>2</sub>, NF<sub>3</sub> and S<sub>2</sub>Cl<sub>2</sub>.
 3. Write the formula of nitrogen triiodide, xenon tetrafluoride and dinitrogen tetrafluoride.
 
 ### Advanced
@@ -76,7 +76,7 @@ Take CuCO<sub>3</sub>, a green powder. Copper is a metal, so the compound is ion
 <summary>Answers</summary>
 
 1. Tri and penta.
-2. Silicon dioxide, nitrogen trifluoride and disulfur dichloride.
+2. Sarbon disulfide, nitrogen trifluoride and disulfur dichloride.
 3. NI<sub>3</sub>, XeF<sub>4</sub> and N<sub>2</sub>F<sub>4</sub>.
 4. MgI<sub>2</sub> is ionic (magnesium is a metal): magnesium iodide. CBr<sub>4</sub> is molecular: carbon tetrabromide. Fe(OH)<sub>2</sub> is ionic: two OH<sup>−</sup> need Fe<sup>2+</sup>, so iron(II) hydroxide. NH<sub>4</sub>Br is ionic, with ammonium in the place of the metal: ammonium bromide. SeO<sub>3</sub> is molecular: selenium trioxide.
 5. Carbon and oxygen form more than one compound, so the name must count the oxygen atoms: carbon monoxide. Potassium sulfide is ionic. K<sup>+</sup> and S<sup>2−</sup> can only give K<sub>2</sub>S, so prefixes are not needed and not used.

@@ -71,7 +71,7 @@ Should cities ban them? A good answer uses evidence, and it also answers the oth
 {:start="4"}
 4. Mia pulls a crate across the floor at a steady speed. Her newton meter reads 18 N.
     1. Determine the friction on the crate. Explain how you know.
-    2. Mia puts a second crate on top of the first one. Describe what happens to the reading. Explain why.
+    2. Mia puts a second crate, just as heavy, on top of the first one. Describe what happens to the reading. Explain why.
 5. Is friction useful or a problem here? State your answer for each one.
     1. your hand on the lid of a jar
     2. a door that scrapes over the floor

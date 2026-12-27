@@ -42,7 +42,7 @@ Suppose the brakes give a force of 90 000 N. From 10 m/s the truck needs 900�
 
 ### A crash is like a fall
 
-A car that hits a wall at 50 km/h, which is 13.9 m/s, hits it just as hard as a car that falls from a height and lands at that speed. The height follows from mgh = ½mv², so h = v² ÷ 2g = 13.9² ÷ (2 × 9.8) = 9.8 m. That is a fall of about 10 m, from around the third floor of a building. At 100 km/h the speed is twice as high, so the fall would be four times as high, 39 m. The [crumple zones, seat belts and airbags]({{ site.baseurl }}/materials/myp4/momentum) can stretch out the stopping time, but they cannot take away this energy.
+A car that hits a wall at 50 km/h, which is 13.89 m/s, hits it just as hard as a car that falls from a height and lands at that speed. The height follows from mgh = ½mv², so h = v² ÷ 2g = 13.89² ÷ (2 × 9.8) = 9.8 m. That is a fall of about 10 m, from around the third floor of a building. At 100 km/h the speed is twice as high, so the fall would be four times as high, 39 m. The [crumple zones, seat belts and airbags]({{ site.baseurl }}/materials/myp4/momentum) can stretch out the stopping time, but they cannot take away this energy.
 
 ## Check your understanding
 

@@ -31,7 +31,7 @@ The pH scale runs from 0 to 14. A solution of pH 7 is **neutral**, a lower pH is
 | Litmus | red | blue |
 | Phenol&shy;phthalein | colourless | pink |
 
-In a neutral solution universal indicator is green and litmus is purple, while phenolphthalein stays colourless. Litmus and phenolphthalein only show which side of 7 a liquid is on, while universal indicator changes colour at every step and so gives a number.
+In a neutral solution universal indicator is green and litmus is purple, while phenolphthalein stays colourless. Litmus only shows which side of 7 a liquid is on. Phenolphthalein shows even less: pink means alkaline, but colourless can mean acidic or neutral. Universal indicator changes colour at every step and so gives a number.
 
 ### Protons move from acid to base
 

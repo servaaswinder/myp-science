@@ -48,7 +48,7 @@ Nothing lights after five seconds? Turn the gas off. Wait a little. Then start a
 
 ### The flames
 
-<figure><img src="{{ site.baseurl }}/assets/img/myp1/bunsen-flame-types.jpg" alt="Four flames of one Bunsen burner next to each other. Flame 1 is yellow and wavy. Flame 2 is orange with a white bottom. Flame 3 is purple-blue. Flame 4 is pale blue with a small bright blue cone at the bottom." style="max-width:480px"><figcaption>One burner, four flames. 1: air inlet closed. 2: almost closed. 3: half open. 4: fully open. Photo: Arthur Jan Fijałkowski, Wikimedia Commons, CC BY-SA 3.0</figcaption></figure>
+<figure><img src="{{ site.baseurl }}/assets/img/myp1/bunsen-flame-types.jpg" alt="Four flames of one Bunsen burner next to each other. Flame 1 is yellow and wavy. Flame 2 is orange with a white bottom. Flame 3 is purple-blue. Flame 4 is pale blue with a small bright blue cone at the bottom." style="max-width:480px"><figcaption>One burner, four flames. 1: air inlet closed. 2: almost closed. 3: half open. 4: fully open. Photo: Arthur Jan Fijałkowski, <a href='https://commons.wikimedia.org/wiki/File:Bunsen_burner_flame_types.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/3.0/'>CC BY-SA 3.0</a></figcaption></figure>
 
 The more you open the air inlet, the more air mixes with the gas. The flame turns blue and gets hotter.
 

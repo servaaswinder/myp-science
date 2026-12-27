@@ -14,7 +14,7 @@ A **newton meter** measures a force in newtons (N). Zero it first. Hold it strai
 
 **Mass** is how much stuff there is, in kg. **Weight** is the pull of gravity on a thing, in N.
 
-Gravity pulls on every kilogram with 10 N, so weight = mass × 10.
+On Earth, gravity pulls on every kilogram with about 10 N, so weight = mass × 10.
 </div>
 
 You met the newton as the unit of a [force]({{ site.baseurl }}/materials/myp1/forces). Now you measure one.
