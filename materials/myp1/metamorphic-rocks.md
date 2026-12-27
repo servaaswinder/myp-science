@@ -10,6 +10,7 @@ photo_alt: "A piece of gneiss with wavy stripes of light and dark crystals runni
 photo_caption: "Gneiss. Its crystals sit in wavy bands. Photo: Siim Sepp, <a href='https://commons.wikimedia.org/wiki/File:Gneiss.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/3.0/'>CC BY-SA 3.0</a>"
 video: /assets/video/myp1/metamorphic-rocks
 video_caption: "1 min 46 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_answer: "Sedimentary. You see shells and other fossils in loose-looking mud, and no crystals. Heat and pressure would have changed the shells."
 ---
 
 ## Key ideas

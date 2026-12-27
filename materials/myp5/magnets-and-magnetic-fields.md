@@ -10,6 +10,7 @@ photo_alt: "Iron filings on a sheet of paper above a bar magnet. The filings for
 photo_caption: "Iron filings above a bar magnet line up along its field. Photo: Black and Davis, Practical Physics (1913), public domain, via Wikimedia Commons"
 video: /assets/video/myp5/magnets-and-magnetic-fields
 video_caption: "2 min 7 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_answer: "It is attracted again. The domains in the iron turn round, so the end of the nail near the south pole becomes a north pole. Opposite poles attract, so unmagnetised iron is attracted by both poles."
 ---
 
 ## Key ideas

@@ -10,6 +10,7 @@ photo_alt: "A yellow cell with a rough surface lies against several long orange 
 photo_caption: "A phagocyte (yellow) and bacteria (orange). Scanning electron micrograph in false colour. Volker Brinkmann, <a href='https://commons.wikimedia.org/wiki/File:Neutrophil_with_anthrax_copy.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by/2.5/'>CC BY 2.5</a>."
 video: /assets/video/myp2/white-blood-cells
 video_caption: "2 min 7 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_answer: "No. Your memory cells make antibodies that fit the chickenpox virus. The flu virus has a different shape, so those antibodies do not fit it."
 ---
 
 ## Key ideas

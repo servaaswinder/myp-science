@@ -7,6 +7,7 @@ unit: "Electricity and Magnetism: resistance, power and magnets"
 why: "A magnet that you can switch off holds fire doors open and lets a small current switch a large one. Run the idea backwards and you have the generator that supplies the grid."
 video: /assets/video/myp5/electromagnets
 video_caption: "Where the magnetism comes from when copper is not magnetic. 2 min 2 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Credits are at the end of the video."
+video_answer: "They are attracted. The poles of the electromagnet swap, but the domains in the paper clips turn round as well. The near end of each clip is again the opposite pole, so it is pulled towards the electromagnet."
 ---
 
 ## Key ideas

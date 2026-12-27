@@ -10,6 +10,7 @@ photo_alt: "Two close-up photos of rock side by side. The left rock has big crys
 photo_caption: "Both rocks formed from melted rock. Why are the crystals so different? Left: granite. Right: basalt. Photos: Andrea R Bair, Wikimedia Commons (<a href='https://commons.wikimedia.org/wiki/File:Granite_closeup.jpg'>granite</a>, <a href='https://commons.wikimedia.org/wiki/File:Basalt_closeup_sample.jpg'>basalt</a>), <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a>, cropped and combined"
 video: /assets/video/myp1/earth-layers-igneous-sedimentary
 video_caption: "Is the Earth full of lava, and how do rocks form? 2 min 12 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_answer: "The stones broke off a mountain. A river rolled them along, and they hit each other. That made them round. Then the river dropped them. New layers pressed on them, and minerals glued them into rock."
 ---
 
 ## Key ideas

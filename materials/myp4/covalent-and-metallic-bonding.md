@@ -7,6 +7,7 @@ unit: "Reactions: equations and bonding"
 why: "Candle wax melts above a small flame, a diamond is hard enough to cut glass and a copper wire carries a current. All three are held together by electrons, but in three different ways."
 video: /assets/video/myp4/covalent-and-metallic-bonding
 video_caption: "What holds wax, diamond and copper together. 1 min 54 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
+video_answer: "In salt, plus and minus ions take turns. If a layer moves one place, ions with the same charge end up next to each other. They repel, and the crystal breaks. In copper all the ions are positive, and the free electrons are still around them after the shift. They keep attracting the ions, so the metal only bends."
 ---
 
 ## Key ideas

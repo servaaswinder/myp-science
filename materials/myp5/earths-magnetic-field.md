@@ -10,6 +10,7 @@ photo_alt: "Green bands of northern lights in a dark sky full of stars, above a 
 photo_caption: "The northern lights appear where the field lines of the Earth come down into the air. Photo: Stan Platt-Jones, Pexels"
 video: /assets/video/myp5/earths-magnetic-field
 video_caption: "Which pole lies in the Arctic, why a needle dips and what declination is. 1 min 58 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Credits are at the end of the video."
+video_answer: "Straight down. The field lines enter the Earth vertically there, and the needle turns along them. The red end is a north pole, and it is attracted by the magnetic south pole that lies below you in the Arctic."
 ---
 
 ## Key ideas
