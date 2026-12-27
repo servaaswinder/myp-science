@@ -6,8 +6,8 @@ gid: myp5
 unit: "Electricity and Magnetism: resistance, power and magnets"
 why: "A compass works anywhere on Earth because the whole planet is a magnet. Its field also guides particles from the Sun towards the poles, where they paint the northern lights."
 photo: /assets/img/myp5/earths-magnetic-field-top.jpg
-photo_alt: "Green bands of northern lights in a dark sky full of stars, above a snowy landscape."
-photo_caption: "The northern lights appear where the field lines of the Earth come down into the air. Photo: Stan Platt-Jones, Pexels"
+photo_alt: "Green bands of northern lights in a dark blue sky, above snowy mountains near Tromsø."
+photo_caption: "Northern lights near Tromsø. They appear where the field lines of the Earth come down into the air. Photo: Andi Gentsch, <a href='https://commons.wikimedia.org/wiki/File:Aurora_Borealis_Troms%C3%B8_Norway.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/2.0/'>CC BY-SA 2.0</a>"
 video: /assets/video/myp5/earths-magnetic-field
 video_caption: "Which pole lies in the Arctic, why a needle dips and what declination is. 1 min 58 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Credits are at the end of the video."
 video_answer: "Straight down. The field lines enter the Earth vertically there, and the needle turns along them. The red end is a north pole, and it is attracted by the magnetic south pole that lies below you in the Arctic."

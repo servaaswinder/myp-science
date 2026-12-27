@@ -6,8 +6,8 @@ gid: myp1
 unit: "Earth in Space: rocks and landscapes"
 why: "Many Norwegian fjords look as if the sea dug them. They were shaped by ice, and the same steep walls can drop rock into the water. Knowing how a fjord forms helps you judge how safe a fjord village is."
 photo: /assets/img/myp1/glaciers-and-fjords-top.jpg
-photo_alt: "Aerial view of a fjord in Lofoten, Norway. Steep mountains rise straight out of dark blue water, and a small village sits on a point of land."
-photo_caption: "A fjord in Lofoten, Norway. Photo: Leon Rohrwild, Unsplash"
+photo_alt: "A fjord in Lofoten, Norway. Steep, dark mountains rise out of the water on both sides."
+photo_caption: "A fjord in Lofoten, Norway. Photo: Ryan Hodnett, <a href='https://commons.wikimedia.org/wiki/File:Reinefjorden_-_Moskenes,_Norway_2023-07-18_(03).jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a>"
 video: /assets/video/myp1/glaciers-and-fjords
 video_caption: "Did the sea dig the fjords? 1 min 53 s, with subtitles. Pause when a question comes up. Made with AI, and the voice is made by a computer. Photo credits are at the end of the video."
 video_answer: "Near the open sea the valley ended. The ice could spread out there, so it was thinner. It pressed less hard and dug less deep. The ice also left rocks and sand near its end."
@@ -33,7 +33,7 @@ A river cuts down into the ground and makes a narrow, V-shaped valley. A glacier
 
 The last ice age was coldest about 20 000 years ago. Ice covered almost all of Norway. In places it was more than 2 km thick. The ice age ended about 11 700 years ago. A valley with no ice today keeps its U shape.
 
-<figure><img src="{{ '/assets/img/myp1/glaciers-and-fjords-u-valley.jpg' | relative_url }}" alt="A wide valley in California seen from a viewpoint. Bare granite walls rise steeply on both sides of a flat, forested valley floor."><figcaption>Yosemite Valley in California. Ice cut this U-shaped valley. Photo: Zoshua Colah, Unsplash</figcaption></figure>
+<figure><img src="{{ '/assets/img/myp1/glaciers-and-fjords-u-valley.jpg' | relative_url }}" alt="A wide green valley in Norway with steep sides and a flat floor. A river runs through the middle, and some snow lies on the slopes."><figcaption>Kvassdalen, a valley in Norway. Ice cut this U-shaped valley. Photo: Siri Spjelkavik, <a href='https://commons.wikimedia.org/wiki/File:Kvassdalen,_en_typisk_U-dal_(8968).jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/2.0/'>CC BY-SA 2.0</a></figcaption></figure>
 
 ### How a fjord forms
 

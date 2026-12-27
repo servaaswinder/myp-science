@@ -6,8 +6,8 @@ gid: myp3
 unit: Introduction week
 why: "Two results differ. Is that a real effect, or just chance? Repeats and a mean help you decide, in your own practicals and when you read claims in the news."
 photo: /assets/img/myp3/repeats-averages-anomalies-top.jpg
-photo_alt: "A long jumper lands in a sand pit, and sand sprays up around his legs."
-photo_caption: "No two jumps land in exactly the same place, so one jump does not tell you much. Photo: Elkhan Ganiyev, Pexels"
+photo_alt: "A long jumper has just landed in a sand pit, and sand sprays up around her legs."
+photo_caption: "No two jumps land in exactly the same place, so one jump does not tell you much. Photo: Adam Kerfoot-Roberts, <a href='https://commons.wikimedia.org/wiki/File:Jessica_Ennis_-_long_jump_-_4.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/2.0/'>CC BY-SA 2.0</a>"
 ---
 
 ## Key ideas

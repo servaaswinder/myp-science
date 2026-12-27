@@ -6,8 +6,8 @@ gid: myp4
 unit: Introduction week
 why: "No measurement is exact. If you know how far off a result could be, you can tell whether two results really differ, and your conclusion depends on exactly that."
 photo: /assets/img/myp4/uncertainties-top.jpg
-photo_alt: "A gloved hand places a sample on a laboratory balance whose display reads 0.0141 g."
-photo_caption: "This balance reads 0.0141 g, yet even its last digit could be one step off. Photo: ThisIsEngineering, Pexels"
+photo_alt: "A brass mass on an analytical balance inside a glass box. The display reads 200.0001 g."
+photo_caption: "This balance reads 200.0001 g, yet even its last digit could be one step off. Photo: PaulT (Gunther Tschuch), <a href='https://commons.wikimedia.org/wiki/File:Kern_ADB_200-4.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a>"
 ---
 
 ## Key ideas

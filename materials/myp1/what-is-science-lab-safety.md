@@ -6,8 +6,8 @@ gid: myp1
 unit: Introduction weeks
 why: "Scientists answer questions with evidence, not with opinions. In the lab you will heat, mix and pour. So you need to know how to stay safe."
 photo: /assets/img/myp1/what-is-science-lab-safety-top.jpg
-photo_alt: "A small flame burns under a glass beaker of water that stands on a wire gauze on a tripod."
-photo_caption: "A small flame heats water in a beaker. In our lab you use a Bunsen burner for this. Photo: Jahra Tasfia Reza, Pexels"
+photo_alt: "A blue flame under a glass flask with blue liquid. The flask stands on a gauze on a tripod."
+photo_caption: "A Bunsen burner heats a liquid in a flask. You will use a burner like this in our lab. Photo: Sally V, <a href='https://commons.wikimedia.org/wiki/File:Bunsen_burner_in_the_classroom.jpg'>Wikimedia Commons</a>, <a href='https://creativecommons.org/licenses/by-sa/4.0/'>CC BY-SA 4.0</a>"
 ---
 
 ## Key ideas
